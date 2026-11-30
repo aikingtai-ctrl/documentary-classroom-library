@@ -9,6 +9,7 @@
 ```powershell
 python scripts/collect_posters.py --limit 500 --workers 2
 python scripts/collect_posters.py --group wikidata --max-new 2000 --workers 2
+python scripts/collect_posters.py --group idfa --max-new 100 --workers 2
 python scripts/collect_posters.py --group non-wikidata --max-new 500 --workers 2
 ```
 

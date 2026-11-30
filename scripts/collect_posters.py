@@ -324,8 +324,8 @@ def main() -> int:
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument(
-        "--group", choices=("wikidata", "non-wikidata"),
-        help="Collect only Wikidata QID records or only other source-ID records",
+        "--group", choices=("wikidata", "idfa", "non-wikidata"),
+        help="Collect Wikidata QID records, direct IDFA records, or other source-ID records",
     )
     parser.add_argument("--limit", type=int, help="Process the first N catalogue films, for a sample run")
     parser.add_argument("--max-new", type=int, help="Stop cleanly after at most N new checks this run")
@@ -346,6 +346,8 @@ def main() -> int:
         films = json.load(handle)["films"]
     if args.group == "wikidata":
         films = [film for film in films if WD_ID.fullmatch(str(film.get("id", "")))]
+    elif args.group == "idfa":
+        films = [film for film in films if IDFA_ID.fullmatch(str(film.get("id", "")))]
     elif args.group == "non-wikidata":
         films = [film for film in films if not WD_ID.fullmatch(str(film.get("id", "")))]
     if args.ids:
