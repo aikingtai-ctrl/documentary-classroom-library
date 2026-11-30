@@ -1,0 +1,1358 @@
+{
+  "TH-DOC-EXT0114": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:57+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/a1579acf-cf6f-4a0b-a631-0efe310e6bbf/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/b4a529f4-f334-4cd1-8d2f-a68db287192a/",
+    "url": "https://my.idfa.nl/image-transforms/a1579acf-cf6f-4a0b-a631-0efe310e6bbf/400.jpeg"
+  },
+  "TH-DOC-EXT0239": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:27+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/909ff24a-1bcb-49f9-bb49-80e067762247/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/5039e9b3-5e04-4e47-b13f-9d96b014f809/",
+    "url": "https://my.idfa.nl/image-transforms/909ff24a-1bcb-49f9-bb49-80e067762247/400.jpeg"
+  },
+  "TH-DOC-EXT3398": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:09+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2e6810a7-7ff6-4372-a5bc-8f28d58e67e0/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0f2c8073-a21d-4c9b-be28-2dc30b262723/",
+    "url": "https://my.idfa.nl/image-transforms/2e6810a7-7ff6-4372-a5bc-8f28d58e67e0/400.jpeg"
+  },
+  "TH-DOC-EXT3411": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:46+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/5bc3c33d-95fc-49d5-877f-b608fe453e0a/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/480b8a6b-0c96-4e4b-84e4-58f1e34581f0/",
+    "url": "https://my.idfa.nl/image-transforms/5bc3c33d-95fc-49d5-877f-b608fe453e0a/400.jpeg"
+  },
+  "TH-DOC-EXT3499": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:11+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7aa17b7b-b576-4b59-aca7-b9dab79f4f44/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/fd9b70be-79f4-4c3b-ad25-973ae10fa741/",
+    "url": "https://my.idfa.nl/image-transforms/7aa17b7b-b576-4b59-aca7-b9dab79f4f44/400.jpeg"
+  },
+  "TH-DOC-EXT4486": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:17+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/6e0a89c4-5391-4e0c-8c9e-be585871b6b7/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4513f280-ba17-4517-a1f3-286c55794152/",
+    "url": "https://idfa-core.prod.oberon.dev/image-transforms/6e0a89c4-5391-4e0c-8c9e-be585871b6b7/400.jpeg"
+  },
+  "TH-DOC-EXT4642": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:11+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/cb516f45-5fe0-4ea1-9acf-083fc96f9d23/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/a0432ed1-5cf5-489d-a743-e0129dda4e73/",
+    "url": "https://my.idfa.nl/image-transforms/cb516f45-5fe0-4ea1-9acf-083fc96f9d23/400.jpeg"
+  },
+  "TH-DOC-EXT4740": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:15+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6412f35c-f6ce-4bce-9c6b-d971824f7394/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/3f093c78-60a1-4a39-960f-ac7215b17fa2/",
+    "url": "https://my.idfa.nl/image-transforms/6412f35c-f6ce-4bce-9c6b-d971824f7394/400.jpeg"
+  },
+  "TH-DOC-EXT4808": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:27+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d917bed7-08ae-4389-b311-47f2ce14e19d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/bcd26feb-a495-4f7e-80bb-9bc4375ec7e8/",
+    "url": "https://my.idfa.nl/image-transforms/d917bed7-08ae-4389-b311-47f2ce14e19d/400.jpeg"
+  },
+  "TH-DOC-EXT5413": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:57:02+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/16b7f3e5-a87a-4911-9a99-512e8791e603/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/6f3f49f5-8021-4edf-babf-1d9620c10634/",
+    "url": "https://my.idfa.nl/image-transforms/16b7f3e5-a87a-4911-9a99-512e8791e603/400.jpeg"
+  },
+  "TH-DOC-EXT5416": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:04+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9bb0fcaa-c909-48de-a65d-f4ff65bc9296/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/12606d33-2f58-415b-bd92-2066f7614fea/",
+    "url": "https://my.idfa.nl/image-transforms/9bb0fcaa-c909-48de-a65d-f4ff65bc9296/400.jpeg"
+  },
+  "TH-DOC-EXT5421": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:20+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/0328f1b3-47de-4590-9aff-20214170450f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/bf4d5cf3-d6a1-4d62-988a-f892c951c001/",
+    "url": "https://my.idfa.nl/image-transforms/0328f1b3-47de-4590-9aff-20214170450f/400.jpeg"
+  },
+  "TH-DOC-EXT5422": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:35+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/fd4b1f8f-8157-45e1-b7af-b0b65279db43/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/1680cd16-1dba-4cc5-b7c5-1fe88329c8aa/",
+    "url": "https://my.idfa.nl/image-transforms/fd4b1f8f-8157-45e1-b7af-b0b65279db43/400.jpeg"
+  },
+  "TH-DOC-IDFA-22bdda8a-bc04-4ae2-9125-14a8a402d3d3": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:03:05+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/1890d0e1-fe19-4f65-b1ec-984f0f52854a/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/22bdda8a-bc04-4ae2-9125-14a8a402d3d3/",
+    "url": "https://my.idfa.nl/image-transforms/1890d0e1-fe19-4f65-b1ec-984f0f52854a/400.jpeg"
+  },
+  "TH-DOC-IDFA-2da0db03-b9de-45d8-8240-74bcd04b7f07": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:03:06+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/2d60f4e7-170b-44ce-9e39-d955b1808445/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/2da0db03-b9de-45d8-8240-74bcd04b7f07/",
+    "url": "https://idfa-core.prod.oberon.dev/image-transforms/2d60f4e7-170b-44ce-9e39-d955b1808445/400.jpeg"
+  },
+  "TH-DOC-IDFA-4c62c61a-5d03-43f1-b3fd-1acc5fe74b2c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:03:09+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/46f92ce2-ceb6-4ac1-9bf5-e282aad3ff8e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4c62c61a-5d03-43f1-b3fd-1acc5fe74b2c/",
+    "url": "https://idfa-core.prod.oberon.dev/image-transforms/46f92ce2-ceb6-4ac1-9bf5-e282aad3ff8e/400.jpeg"
+  },
+  "TH-DOC-IDFA-6256a1d6-12fd-4a34-b585-4222d15d70f0": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:19+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f44319d7-110a-49ba-b64d-a1a861c32be3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/6256a1d6-12fd-4a34-b585-4222d15d70f0/",
+    "url": "https://my.idfa.nl/image-transforms/f44319d7-110a-49ba-b64d-a1a861c32be3/400.jpeg"
+  },
+  "TH-DOC-IDFA-7f8ee16f-6b89-49b2-a4f3-94475ef874df": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:48+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/ffe8d976-fac9-4698-8869-ba4a803b463a/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/7f8ee16f-6b89-49b2-a4f3-94475ef874df/",
+    "url": "https://idfa-core.prod.oberon.dev/image-transforms/ffe8d976-fac9-4698-8869-ba4a803b463a/400.jpeg"
+  },
+  "TH-DOC-IDFA-8b9f123f-8bb8-441d-a414-f3f44bb8c4f0": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:03:09+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/7c5c48f6-4f15-49af-b7ef-3d2fea8a9f86/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/8b9f123f-8bb8-441d-a414-f3f44bb8c4f0/",
+    "url": "https://idfa-core.prod.oberon.dev/image-transforms/7c5c48f6-4f15-49af-b7ef-3d2fea8a9f86/400.jpeg"
+  },
+  "TH-DOC-IDFA-8fb26fb3-938c-47e4-b753-74ef1cce4665": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:08+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/98a24ef2-bf36-4be7-a0dc-24b566c5aaff/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/8fb26fb3-938c-47e4-b753-74ef1cce4665/",
+    "url": "https://my.idfa.nl/image-transforms/98a24ef2-bf36-4be7-a0dc-24b566c5aaff/400.jpeg"
+  },
+  "TH-DOC-IDFA-a3c38cd2-c9a1-4a39-a2fb-77f67af49f12": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:54+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/481060c9-ccbe-443e-a21b-6f2b636ca4d5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/a3c38cd2-c9a1-4a39-a2fb-77f67af49f12/",
+    "url": "https://my.idfa.nl/image-transforms/481060c9-ccbe-443e-a21b-6f2b636ca4d5/400.jpeg"
+  },
+  "TH-DOC-IDFA-c0781cf1-ed95-4081-a06c-97baa76c529e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:03:02+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/36abbd5e-bdc9-4d52-aba8-179de42d794d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/c0781cf1-ed95-4081-a06c-97baa76c529e/",
+    "url": "https://my.idfa.nl/image-transforms/36abbd5e-bdc9-4d52-aba8-179de42d794d/400.jpeg"
+  },
+  "TH-DOC-IMDB-tt0021621": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:28+00:00",
+      "exactImdbId": "tt0021621",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": null
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0021621/",
+    "url": "https://m.media-amazon.com/images/M/MV5BZWE4ZjhjOTgtYTkyNC00YzhkLWExMDctYjljMjFmNjExYzMyXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q10298662": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:09+00:00",
+      "exactImdbId": "tt0430199",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q10298662"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0430199/",
+    "url": "https://m.media-amazon.com/images/M/MV5BYzgxNjAwYTktMzIwZi00ZjU1LWFhZjAtYTg4YTRkMjM5MWYzXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q10335876": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:03+00:00",
+      "exactImdbId": "tt0020211",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q10335876"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0020211/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNmM4ZTBkNjItZTYyMi00YjVkLWJhYjUtM2EyYjg4MDc2ZWFiXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q12057337": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:37+00:00",
+      "exactImdbId": "tt14376900",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q12057337"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt14376900/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMDE0NjM1N2ItNWFhYS00MzRhLWIwNWMtZWEzYTI2YzdkMjhkXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q1255638": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:56+00:00",
+      "exactImdbId": "tt1101637",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q1255638"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1101637/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMTkxMTA4MDg2N15BMl5BanBnXkFtZTcwMDk3ODQzNA@@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q12754268": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:43+00:00",
+      "exactImdbId": "tt0265272",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q12754268"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0265272/",
+    "url": "https://m.media-amazon.com/images/M/MV5BZDc3YjJlZjktZmUwNC00ZDQzLTljYTYtZDZjOTZjZTk3Y2FkXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q12805164": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:28+00:00",
+      "field": "P18",
+      "fileName": "Prizori iz filma v kraljestvu Zlatoroga.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q12805164"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q12805164",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prizori_iz_filma_v_kraljestvu_Zlatoroga.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q1438966": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:03+00:00",
+      "field": "P18",
+      "fileName": "Heksen (2).tif",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q1438966"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q1438966",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heksen_(2).tif?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q15043385": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:59+00:00",
+      "field": "P18",
+      "fileName": "Not My Life poster.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q15043385"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15043385",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Not_My_Life_poster.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q15227192": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:13+00:00",
+      "exactImdbId": "tt0013263",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q15227192"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0013263/",
+    "url": "https://m.media-amazon.com/images/M/MV5BZGY1NDViZjktNDY2Yi00MDJlLWI0NjctYTM0M2I0YjY5ZGQyXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q15708744": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:50+00:00",
+      "exactImdbId": "tt0194523",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q15708744"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0194523/",
+    "url": "https://m.media-amazon.com/images/M/MV5BOTk1MmFkNzMtZDFiNi00OWI4LTk2Y2ItZmQ1ZDYzODdhOGVlXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q15732838": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:49+00:00",
+      "exactImdbId": "tt0412751",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q15732838"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0412751/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMjBlMGIwZTEtNjM5OS00OWZhLThiMjctYTlhM2MzYTQwMGI5XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q16108247": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:43+00:00",
+      "exactImdbId": "tt0158697",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q16108247"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0158697/",
+    "url": "https://m.media-amazon.com/images/M/MV5BYzc0YTdjZmEtOThlNy00OTU2LTg4NzEtMDViNjY3MmJlODNhXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q16675890": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:38+00:00",
+      "exactImdbId": "tt2918248",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q16675890"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt2918248/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNTg2Y2I3ODMtOTJhYS00MjE1LTlmNjAtODFkYWE5MzEyNTY2XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q16708469": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:04+00:00",
+      "exactImdbId": "tt0226590",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q16708469"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0226590/",
+    "url": "https://m.media-amazon.com/images/M/MV5BYWM5ZDZlYzMtMjNjNS00NWYzLWI0ZDQtYTI5ODUwNTJhNmU0XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q17163416": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:14+00:00",
+      "exactImdbId": "tt0231528",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q17163416"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0231528/",
+    "url": "https://m.media-amazon.com/images/M/MV5BN2I1NjZiYTgtZjYzYS00MDY2LTlkMGEtYzIzOGE5YzRiZmM3XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q1722396": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:21+00:00",
+      "exactImdbId": "tt0020594",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q1722396"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0020594/",
+    "url": "https://m.media-amazon.com/images/M/MV5BODNkZDA4YjMtMDQzMS00ZmEzLTljYWItYmY2YzYzOGIzYjFiXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q18199415": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:39+00:00",
+      "exactImdbId": "tt0347357",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q18199415"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0347357/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNWM5YzdlYTItYjM0NS00MDllLTlkZTAtZTM5YzRmMjFjNWU0XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q18244308": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:23+00:00",
+      "exactImdbId": "tt0312957",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q18244308"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0312957/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMDIzZWY0ZGMtODkwYy00MzBhLTgyODAtZTQ1NjIwNDIzMjM3XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q18292271": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:51+00:00",
+      "exactImdbId": "tt0499147",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q18292271"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0499147/",
+    "url": "https://m.media-amazon.com/images/M/MV5BYTNlNDdjZjctNzFkMi00ZDBlLTgxYzMtNzA0ODczOTA0NGQxXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q18332387": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:24+00:00",
+      "exactImdbId": "tt1634302",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q18332387"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1634302/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMTU4ZGRlN2YtZjA3Ni00MTI0LWJmYTAtYjE3MjEwMWY4MzNiXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q18332777": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:23+00:00",
+      "exactImdbId": "tt1634307",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q18332777"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1634307/",
+    "url": "https://m.media-amazon.com/images/M/MV5BY2Q4YThhYzYtNDEzZC00OGQ5LTkxMjctNmEzZTJmNTdhMDVlXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q18584256": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:52+00:00",
+      "exactImdbId": "tt9237500",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q18584256"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt9237500/",
+    "url": "https://m.media-amazon.com/images/M/MV5BYmZmYWZiNzMtMmIxMS00OTMyLWE5MjQtZTRlMzlhY2U3YzE5XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q18691215": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:15+00:00",
+      "exactImdbId": "tt0144983",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q18691215"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0144983/",
+    "url": "https://m.media-amazon.com/images/M/MV5BYTg1NjEzMDEtODQ5Yy00ZGJmLTk4YjQtYTc0NzNlMDJlNjdhXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q18708886": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:52+00:00",
+      "field": "P18",
+      "fileName": "Pompei1.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q18708886"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q18708886",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pompei1.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q18708938": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:54+00:00",
+      "exactImdbId": "tt1123908",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q18708938"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1123908/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMGUzY2RlZmYtM2I1Zi00YjNhLWE3ZTctYjgzOGU5YzJkZTI1XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q18708955": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:55+00:00",
+      "exactImdbId": "tt1098331",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q18708955"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1098331/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMTY1YjkyZGUtOWQxYi00MzBiLWI2ZWYtMThmZTYxOWQ1MDVmXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q19570765": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:21+00:00",
+      "exactImdbId": "tt0312476",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q19570765"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0312476/",
+    "url": "https://m.media-amazon.com/images/M/MV5BZGJjMzk4OTUtNDQ2NS00OGFmLTljZGQtYjVmNjQ1MzA4OThlXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q19609052": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:05+00:00",
+      "exactImdbId": "tt0346178",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q19609052"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0346178/",
+    "url": "https://m.media-amazon.com/images/M/MV5BODY0ZmJmODQtNzFjZS00YTYzLThiNGQtNzc3ZmI4YmNiNjE3XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q19841098": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:31+00:00",
+      "exactImdbId": "tt0016558",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q19841098"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0016558/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMDgwNWY5ODEtMWRhMi00NWMwLTk2YzctZTU2Mzg5YzRiNjRhXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q19865361": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:59+00:00",
+      "exactImdbId": "tt1863335",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q19865361"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1863335/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMTU3MDQxNzA3N15BMl5BanBnXkFtZTgwODI0MDYyMTE@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q20494520": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:47+00:00",
+      "field": "P18",
+      "fileName": "Julifest i Fredericia.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q20494520"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q20494520",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julifest_i_Fredericia.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q20494664": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:58+00:00",
+      "field": "P18",
+      "fileName": "Livets Løgn.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q20494664"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q20494664",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Livets_L%C3%B8gn.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q20496021": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:40+00:00",
+      "field": "P18",
+      "fileName": "Sct. Clemensbro i Aarhus 01.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q20496021"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q20496021",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sct._Clemensbro_i_Aarhus_01.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q20563606": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:43+00:00",
+      "exactImdbId": "tt2977208",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q20563606"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt2977208/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNThiYWY0ZGItM2FhMS00NWM4LTg2ZTItMTI0MDZjN2UyMzI2XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q20649153": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:29+00:00",
+      "exactImdbId": "tt0262413",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q20649153"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0262413/",
+    "url": "https://m.media-amazon.com/images/M/MV5BZTRlYWZlOTUtYjU1MC00OTM5LWEzY2QtNmIxMzJhY2U2M2U2XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q20649300": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:38+00:00",
+      "exactImdbId": "tt0475150",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q20649300"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0475150/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNWY4MTZjMjYtZGI5OC00MmE2LTlmZTgtMTgwMzk3ZTk1MmZkXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q20649751": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:40+00:00",
+      "exactImdbId": "tt2603956",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q20649751"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt2603956/",
+    "url": "https://m.media-amazon.com/images/M/MV5BOTkwYTdjMTAtNDQ2Ny00MWE5LTkzMDYtNTZmZDFiNjhkMWE5XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q20653123": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:58+00:00",
+      "field": "P18",
+      "fileName": "Hansa over København.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q20653123"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q20653123",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hansa_over_K%C3%B8benhavn.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q20757255": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:58+00:00",
+      "exactImdbId": "tt1555100",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q20757255"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1555100/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMTQ0ODU2NTMxMl5BMl5BanBnXkFtZTgwOTIzNTgwNzE@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q20757306": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:55+00:00",
+      "exactImdbId": "tt1592579",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q20757306"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1592579/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMDZjZThhZDAtZDdlNC00MjIwLThlZjYtZDJmZDkxMzllNTU2XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q21086295": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:03:00+00:00",
+      "exactImdbId": "tt2781718",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q21086295"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt2781718/",
+    "url": "https://m.media-amazon.com/images/M/MV5BOTE2NWVkMTQtOTJiZC00ZjRkLWFiODktYzhmODkxN2M3YzQ2XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q21427737": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:57:08+00:00",
+      "exactImdbId": "tt3195964",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q21427737"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt3195964/",
+    "url": "https://m.media-amazon.com/images/M/MV5BOWQ2ZTc5OTgtOWNhNy00ZDAxLTk0M2ItMDkzMWRhNzY0MmQzXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q21869203": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:58+00:00",
+      "field": "P18",
+      "fileName": "Kinemacolor Britain Prepared.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q21869203"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q21869203",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinemacolor_Britain_Prepared.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q2190912": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:58:00+00:00",
+      "field": "P18",
+      "fileName": "TEDxAMS Valentijn2 (cropped).jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q2190912"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q2190912",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TEDxAMS_Valentijn2_(cropped).jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q22081649": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:45+00:00",
+      "exactImdbId": "tt0079445",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q22081649"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0079445/",
+    "url": "https://m.media-amazon.com/images/M/MV5BODI1ZTg0MmQtMWQxYy00ZDA2LTliMDgtNTRiYWY0N2RjODgxXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q2347617": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:21+00:00",
+      "field": "P18",
+      "fileName": "Salt for svanetia.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q2347617"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q2347617",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salt_for_svanetia.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q25477665": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:57:03+00:00",
+      "exactImdbId": "tt0477266",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q25477665"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0477266/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMThmY2ZlOTEtOWQ4NS00MGI0LTgxMjYtYWMzOWIxMDdjYTNkXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q27958869": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:51+00:00",
+      "exactImdbId": "tt0194154",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q27958869"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0194154/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNDBhYjNkMTEtNzM1Zi00ZjI2LWI2MjMtMzU2NTgzZGM1ZmNlXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q3015630": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:40+00:00",
+      "exactImdbId": "tt0223109",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q3015630"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0223109/",
+    "url": "https://m.media-amazon.com/images/M/MV5BOGIwZjA0MTctNWY1Ni00ZDVmLTlmOTktMjhkNDU2ZWE4OWE4XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q3057986": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:36+00:00",
+      "exactImdbId": "tt1740494",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q3057986"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1740494/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMDEzYzgxMjAtZmM4Zi00MDI3LTg2ZTctOWZmNDBlY2I1OWU5XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q3058362": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:44+00:00",
+      "exactImdbId": "tt1649324",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q3058362"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1649324/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNWU4ZmZhMmItMjEwMC00OGQ1LTlhZTgtMGQ1NzMzZTFmNGM1XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q3061860": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:39+00:00",
+      "field": "P18",
+      "fileName": "Paris-Meulan 1896.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q3061860"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q3061860",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris-Meulan_1896.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q30729321": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:35+00:00",
+      "exactImdbId": "tt0017780",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q30729321"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0017780/",
+    "url": "https://m.media-amazon.com/images/M/MV5BYWY3MzY4YjUtYjY5NS00OTk1LTlhZjYtODY1ZTNkMTljMGVjXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q3418957": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:30+00:00",
+      "exactImdbId": "tt0173105",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q3418957"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0173105/",
+    "url": "https://m.media-amazon.com/images/M/MV5BZjA4OTA2ZjUtOTI5ZC00Njk3LTliYzUtYjA4MTc0YmU5MjRiXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q3704997": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:58+00:00",
+      "field": "P18",
+      "fileName": "Delhi Durbar, 1911.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q3704997"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q3704997",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delhi_Durbar%2C_1911.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q3704998": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:58+00:00",
+      "field": "P18",
+      "fileName": "Delhi durbar 1911 2.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q3704998"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q3704998",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delhi_durbar_1911_2.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q4173122": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:40+00:00",
+      "field": "P18",
+      "fileName": "1928 LYuB editing film.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q4173122"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q4173122",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1928_LYuB_editing_film.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q4220870": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:26+00:00",
+      "exactImdbId": "tt0015039",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q4220870"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0015039/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMjAwNjQ4MjIwNF5BMl5BanBnXkFtZTgwMDMyODg5MTE@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q4384256": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:58+00:00",
+      "field": "P18",
+      "fileName": "Путешествие Акакия Церетели в Рача-Лечхуми.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q4384256"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q4384256",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D1%83%D1%82%D0%B5%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D0%B5_%D0%90%D0%BA%D0%B0%D0%BA%D0%B8%D1%8F_%D0%A6%D0%B5%D1%80%D0%B5%D1%82%D0%B5%D0%BB%D0%B8_%D0%B2_%D0%A0%D0%B0%D1%87%D0%B0-%D0%9B%D0%B5%D1%87%D1%85%D1%83%D0%BC%D0%B8.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q45034161": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:37+00:00",
+      "exactImdbId": "tt2460664",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q45034161"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt2460664/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMDRmNTEzNjItZTk1OC00ZDUxLWI3M2EtNmZjZGE2NjkyZDZkXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q4532119": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:21+00:00",
+      "field": "P18",
+      "fileName": "Enthusiasm 1.png",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q4532119"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q4532119",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Enthusiasm_1.png?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q5505523": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:22+00:00",
+      "exactImdbId": "tt0347027",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q5505523"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0347027/",
+    "url": "https://m.media-amazon.com/images/M/MV5BY2I4ZWY0NTgtOTIxYi00YWFjLTliMmItZDAwNTdmZDI5MGJlXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q55423993": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:36+00:00",
+      "exactImdbId": "tt0245687",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q55423993"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0245687/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNTJiOGRkMzktZTRkOC00N2QxLTg2ZGYtN2Y4ZWQ2NzFkZTkyXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q56517049": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:30+00:00",
+      "exactImdbId": "tt0219928",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q56517049"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0219928/",
+    "url": "https://m.media-amazon.com/images/M/MV5BOWNkNjRjZGQtYzVmZi00YmE3LWFiYzQtZTk1NTQ4YjY0ZmQ1XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q57079275": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:48+00:00",
+      "exactImdbId": "tt0176508",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q57079275"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0176508/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNGNmODI3ZmQtN2NiZS00NDg0LWIxYjUtMzgxZTI5ODkzNmNlXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q57235842": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:36+00:00",
+      "field": "P18",
+      "fileName": "Repas en famille (1897).png",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q57235842"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q57235842",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Repas_en_famille_(1897).png?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q5743319": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:52+00:00",
+      "exactImdbId": "tt7642684",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q5743319"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt7642684/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMmNjZDNjYmItN2MyNC00MWYyLTgxMGEtY2U5NGU0NGUxNDA2XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q59507010": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:33+00:00",
+      "exactImdbId": "tt0228425",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q59507010"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0228425/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMTc1MDE4Njk1OF5BMl5BanBnXkFtZTcwMzA3MDA4Mg@@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q59729088": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:40+00:00",
+      "field": "P18",
+      "fileName": "Mounties posing for Policing the Plains.png",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q59729088"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q59729088",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mounties_posing_for_Policing_the_Plains.png?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q60034716": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:35+00:00",
+      "exactImdbId": "tt0312370",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q60034716"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0312370/",
+    "url": "https://m.media-amazon.com/images/M/MV5BNTNmMTdiN2MtMmQ0Mi00MTg2LTgzZmMtNWFhOTFhNWY4Y2U3XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q60181133": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:36+00:00",
+      "field": "P18",
+      "fileName": "Frame from \"Un célebre especialista sacando muelas en el gran Hotel Europa\".jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q60181133"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q60181133",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frame_from_%22Un_c%C3%A9lebre_especialista_sacando_muelas_en_el_gran_Hotel_Europa%22.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q60792328": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:59+00:00",
+      "field": "P18",
+      "fileName": "Whaling ADKean.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q60792328"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q60792328",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whaling_ADKean.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q60854317": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:57:11+00:00",
+      "exactImdbId": "tt1186209",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q60854317"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1186209/",
+    "url": "https://m.media-amazon.com/images/M/MV5BM2I1NzhiMzQtNzNkNC00N2ZhLWI0MzEtMmY4NTAyZGRjY2VmXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q61043293": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:34+00:00",
+      "exactImdbId": "tt0144159",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q61043293"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0144159/",
+    "url": "https://m.media-amazon.com/images/M/MV5BM2RlMjU1ZWEtNDlkMS00YTg4LWI2YjYtNzBjYzYyZTgyM2EwXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q6111320": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:02:59+00:00",
+      "exactImdbId": "tt2120179",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q6111320"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt2120179/",
+    "url": "https://m.media-amazon.com/images/M/MV5BOTA5NDFhOWQtNGViMC00ZWRjLWE2MzItZWRhYmZlZTY0YjU1XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q6804599": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:36+00:00",
+      "exactImdbId": "tt0209143",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q6804599"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0209143/",
+    "url": "https://m.media-amazon.com/images/M/MV5BOWE0ZjZhMzQtZTgxZC00NjM3LWI1NmYtNzMyNTk0NjkyMjgzXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q7044759": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:23+00:00",
+      "exactImdbId": "tt0138660",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q7044759"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0138660/",
+    "url": "https://m.media-amazon.com/images/M/MV5BZDBhMTRhYzYtODlmMy00OGRlLWJkMTktNWU1YmMxMGFkZjc1XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q7517400": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:52+00:00",
+      "exactImdbId": "tt0019385",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q7517400"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0019385/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMmUzMGEwYzEtZDJiNy00MzRlLWIyODYtMzg1MTE4MjM5MzcxXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q7737994": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:27+00:00",
+      "exactImdbId": "tt1764657",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q7737994"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt1764657/",
+    "url": "https://m.media-amazon.com/images/M/MV5BMmRjZjZkODQtMDhlNy00NjMyLTlkMjgtMTdlYzY3ZWU1YTcxXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q7752307": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:06+00:00",
+      "exactImdbId": "tt0019651",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q7752307"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0019651/",
+    "url": "https://m.media-amazon.com/images/M/MV5BYmQ0YjU2MWEtODZhOS00NGZiLWI5NTAtYmJkMDZiODdjZmJjXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q7756240": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:00:37+00:00",
+      "exactImdbId": "tt0455674",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q7756240"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt0455674/",
+    "url": "https://m.media-amazon.com/images/M/MV5BZGQ2MDFhMDgtOTZmOS00NjBhLWFjOGEtNDNjMGIzYzdkMjAyXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q8206504": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T01:59:58+00:00",
+      "field": "P18",
+      "fileName": "Asesinato Jose Canalejas.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q8206504"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q8206504",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asesinato_Jose_Canalejas.jpg?width=400"
+  },
+  "TH-DOC-WD-NEXT-Q8775706": {
+    "kind": "wikidata_commons_image",
+    "provenance": {
+      "checkedAt": "2026-11-30T02:01:35+00:00",
+      "field": "P18",
+      "fileName": "En el infierno del chaco- póster 02.jpg",
+      "note": "Wikidata item image; may be a still rather than a theatrical poster.",
+      "provider": "Wikidata / Wikimedia Commons",
+      "wikidataId": "Q8775706"
+    },
+    "sourceUrl": "https://www.wikidata.org/wiki/Q8775706",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/En_el_infierno_del_chaco-_p%C3%B3ster_02.jpg?width=400"
+  }
+}
