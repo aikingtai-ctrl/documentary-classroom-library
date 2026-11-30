@@ -22,11 +22,9 @@ from datetime import datetime, timezone
 from urllib import error, parse, request
 
 
-DEFAULT_INPUT = Path(
-    r"C:\Users\KingT\Documents\Claude产出\2026-10-30_四大网站国内直连部署"
-    r"\02_documentary-classroom-library\data\library_full.json.gz"
-)
-DEFAULT_OUTPUT = Path(__file__).resolve().parent / "poster_catalog.json"
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DEFAULT_INPUT = DATA_DIR / "library_full.json.gz"
+DEFAULT_OUTPUT = DATA_DIR / "poster_catalog.json"
 UPSTREAM = "https://documentary-classroom-library.fondcream1.chatgpt.site"
 USER_AGENT = "JintaiDocumentaryPosterCollector/1.0 (catalogue source verification)"
 IDFA_ID = re.compile(r"^TH-DOC-IDFA-([0-9a-fA-F-]{36})$")
@@ -366,18 +364,30 @@ def main() -> int:
         existing = json.loads(args.output.read_text(encoding="utf-8"))
         if isinstance(existing, dict):
             catalog.update(existing)
+    protected = {
+        film_id for film_id, entry in catalog.items()
+        if isinstance(entry, dict) and entry.get("kind") == "poster"
+    }
     for film_id, event in progress.items():
+        if film_id in protected:
+            continue
         if event["status"] == "found":
-            catalog[film_id] = event["entry"]
-        else:
-            catalog.pop(film_id, None)
+            catalog.setdefault(film_id, event["entry"])
 
     pending = [
         film for film in films
-        if args.refresh
-        or film.get("id") not in progress
-        or progress[film["id"]]["status"] == "error"
-        or (args.retry_missing and progress[film["id"]]["status"] == "missing")
+        if film.get("id") not in protected
+        and (
+            args.refresh
+            or (
+                film.get("id") not in catalog
+                and (
+                    film.get("id") not in progress
+                    or progress[film["id"]]["status"] == "error"
+                    or (args.retry_missing and progress[film["id"]]["status"] == "missing")
+                )
+            )
+        )
     ]
     if args.max_new is not None:
         pending = pending[: args.max_new]
@@ -399,7 +409,7 @@ def main() -> int:
                         counts[event["status"]] += 1
                         if event["status"] == "found":
                             catalog[event["id"]] = event["entry"]
-                        else:
+                        elif args.refresh:
                             catalog.pop(event["id"], None)
                     os.fsync(handle.fileno())
                     write_catalog(args.output, catalog)
