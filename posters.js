@@ -143,8 +143,39 @@
     onList: function (films) { pageFilms = Array.isArray(films) ? films : []; schedule(); },
     onDetail: function (film) { detailFilm = film || null; schedule(); }
   };
+  // The source site has no mirror shim; capture its own catalogue responses.
+  if (!document.getElementById('jintai-doc-shim') && typeof window.fetch === 'function') {
+    var siteFetch = window.fetch.bind(window);
+    window.fetch = function (input, init) {
+      var response = siteFetch(input, init);
+      try {
+        var raw = typeof input === 'string' ? input : input && input.url;
+        var url = new URL(raw, location.href);
+        var method = ((init && init.method) || (input && input.method) || 'GET').toUpperCase();
+        if (url.origin === location.origin && url.pathname.indexOf('/api/library') !== -1 && method === 'GET' && !url.searchParams.has('export')) {
+          response.then(function (result) {
+            if (!result.ok) return;
+            result.clone().json().then(function (data) {
+              if (Array.isArray(data.films)) window.__JT_DOC_POSTERS__.onList(data.films);
+              if (data.film && data.film.id) window.__JT_DOC_POSTERS__.onDetail(data.film);
+            }).catch(function () {});
+          }).catch(function () {});
+        }
+      } catch (_) {}
+      return response;
+    };
+    var findInitialList = function () {
+      setTimeout(function () {
+        if (!pageFilms.length && document.querySelector('.film-grid .film-card')) {
+          window.fetch(new URL('api/library', location.origin).href).catch(function () {});
+        }
+      }, 1000);
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', findInitialList, { once: true });
+    else findInitialList();
+  }
   new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
-  fetch(BASE + 'data/poster_catalog.json?v=20261130', { cache: 'no-cache' })
+  fetch(BASE + 'data/poster_catalog.json?v=20261130p2', { cache: 'no-cache' })
     .then(function (response) { if (!response.ok) throw Error('poster catalog unavailable'); return response.json(); })
     .then(function (data) { catalog = data.posters || data; schedule(); })
     .catch(function () { schedule(); });

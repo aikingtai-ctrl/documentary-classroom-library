@@ -31,6 +31,10 @@ WD_ID = re.compile(r"^TH-DOC-WD-NEXT-(Q[1-9][0-9]*)$")
 IMDB_ID = re.compile(r"tt[0-9]{7,10}")
 
 
+class RateLimited(RuntimeError):
+    """Stop the entire collection run when a source responds with HTTP 429."""
+
+
 def now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
@@ -47,13 +51,20 @@ class RequestGate:
         self.interval = max(0.0, interval)
         self.lock = threading.Lock()
         self.next_at = 0.0
+        self.rate_limited = False
 
     def wait(self):
         with self.lock:
+            if self.rate_limited:
+                raise RateLimited("HTTP 429 received; no further requests will be sent")
             delay = self.next_at - time.monotonic()
             if delay > 0:
                 time.sleep(delay)
             self.next_at = time.monotonic() + self.interval
+
+    def stop_for_rate_limit(self):
+        with self.lock:
+            self.rate_limited = True
 
 
 def fetch(url: str, gate: RequestGate, *, method: str = "GET", max_bytes: int = 2_000_000) -> bytes:
@@ -72,6 +83,9 @@ def fetch(url: str, gate: RequestGate, *, method: str = "GET", max_bytes: int = 
                 return body
         except error.HTTPError as exc:
             last_error = exc
+            if exc.code == 429:
+                gate.stop_for_rate_limit()
+                raise RateLimited(f"HTTP 429 from {parse.urlparse(url).hostname}") from exc
             if exc.code not in (429, 500, 502, 503, 504) or attempt == 3:
                 break
             retry_after = exc.headers.get("Retry-After", "")
@@ -193,6 +207,8 @@ def wikidata_batches(films: list[dict], gate: RequestGate) -> dict[str, tuple[di
             for qid in batch:
                 entity = entities.get(qid) or {}
                 lookups[id_map[qid]] = ((entity.get("claims") or {}), "")
+        except RateLimited:
+            raise
         except Exception as exc:
             for qid in batch:
                 lookups[id_map[qid]] = (None, f"Wikidata {type(exc).__name__}: {exc}")
@@ -274,6 +290,8 @@ def process_film(film: dict, wd: dict[str, tuple[dict | None, str]], gate: Reque
             event.update(status="found", entry=entry)
         else:
             event.update(status="missing", reason=reason)
+    except RateLimited:
+        raise
     except Exception as exc:
         event.update(status="error", reason=f"{type(exc).__name__}: {exc}")
     return event
@@ -304,6 +322,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--group", choices=("wikidata",), help="Only collect Wikidata QID catalogue records")
     parser.add_argument("--limit", type=int, help="Process the first N catalogue films, for a sample run")
     parser.add_argument("--id", action="append", dest="ids", help="Only process this exact film ID; repeatable")
     parser.add_argument("--workers", type=int, default=2, choices=(1, 2))
@@ -318,6 +337,8 @@ def main() -> int:
 
     with gzip.open(args.input, "rt", encoding="utf-8") as handle:
         films = json.load(handle)["films"]
+    if args.group == "wikidata":
+        films = [film for film in films if WD_ID.fullmatch(str(film.get("id", "")))]
     if args.ids:
         wanted = set(args.ids)
         films = [film for film in films if film.get("id") in wanted]
@@ -348,14 +369,14 @@ def main() -> int:
         or (args.retry_missing and progress[film["id"]]["status"] == "missing")
     ]
     gate = RequestGate(args.min_interval)
-    wd_films = [film for film in pending if WD_ID.fullmatch(str(film.get("id", "")))]
-    wd = wikidata_batches(wd_films, gate) if wd_films else {}
 
     counts = {"found": 0, "missing": 0, "error": 0}
     try:
         with progress_path.open("a", encoding="utf-8") as handle:
             with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
                 for batch in chunks(pending, 50):
+                    wd_batch = [film for film in batch if WD_ID.fullmatch(str(film.get("id", "")))]
+                    wd = wikidata_batches(wd_batch, gate) if wd_batch else {}
                     futures = [pool.submit(process_film, film, wd, gate) for film in batch]
                     for future in concurrent.futures.as_completed(futures):
                         event = future.result()
@@ -370,6 +391,9 @@ def main() -> int:
                     os.fsync(handle.fileno())
                     write_catalog(args.output, catalog)
                     print(f"checked={sum(counts.values())}/{len(pending)} found={counts['found']} missing={counts['missing']} error={counts['error']}", flush=True)
+    except RateLimited as exc:
+        print(f"RATE_LIMITED: {exc}", flush=True)
+        return 3
     finally:
         write_catalog(args.output, catalog)
     print(f"catalog_entries={len(catalog)} output={args.output}")
