@@ -9,6 +9,7 @@
 ```powershell
 python scripts/collect_posters.py --limit 500 --workers 2
 python scripts/collect_posters.py --group wikidata --max-new 2000 --workers 2
+python scripts/collect_posters.py --group non-wikidata --max-new 500 --workers 2
 ```
 
 采集器仅使用精确作品 ID：IDFA 官方档案页、Wikidata QID 及其 IMDb ID。它记录图片来源，避免按片名模糊搜索而串图。断点存于本地 `data/poster_progress.jsonl`，再次执行会跳过已检查片目。若要覆盖整个目录，省略 `--limit`；此操作会产生大量外站请求，应监测站点限流并分批执行。

@@ -22,8 +22,11 @@ from datetime import datetime, timezone
 from urllib import error, parse, request
 
 
-DEFAULT_INPUT = Path(__file__).resolve().parents[1] / "data" / "library_full.json.gz"
-DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "data" / "poster_catalog.json"
+DEFAULT_INPUT = Path(
+    r"C:\Users\KingT\Documents\Claude产出\2026-10-30_四大网站国内直连部署"
+    r"\02_documentary-classroom-library\data\library_full.json.gz"
+)
+DEFAULT_OUTPUT = Path(__file__).resolve().parent / "poster_catalog.json"
 UPSTREAM = "https://documentary-classroom-library.fondcream1.chatgpt.site"
 USER_AGENT = "JintaiDocumentaryPosterCollector/1.0 (catalogue source verification)"
 IDFA_ID = re.compile(r"^TH-DOC-IDFA-([0-9a-fA-F-]{36})$")
@@ -322,7 +325,10 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
-    parser.add_argument("--group", choices=("wikidata",), help="Only collect Wikidata QID catalogue records")
+    parser.add_argument(
+        "--group", choices=("wikidata", "non-wikidata"),
+        help="Collect only Wikidata QID records or only other source-ID records",
+    )
     parser.add_argument("--limit", type=int, help="Process the first N catalogue films, for a sample run")
     parser.add_argument("--max-new", type=int, help="Stop cleanly after at most N new checks this run")
     parser.add_argument("--id", action="append", dest="ids", help="Only process this exact film ID; repeatable")
@@ -342,6 +348,8 @@ def main() -> int:
         films = json.load(handle)["films"]
     if args.group == "wikidata":
         films = [film for film in films if WD_ID.fullmatch(str(film.get("id", "")))]
+    elif args.group == "non-wikidata":
+        films = [film for film in films if not WD_ID.fullmatch(str(film.get("id", "")))]
     if args.ids:
         wanted = set(args.ids)
         films = [film for film in films if film.get("id") in wanted]
