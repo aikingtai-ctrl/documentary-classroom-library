@@ -324,6 +324,7 @@ def main() -> int:
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--group", choices=("wikidata",), help="Only collect Wikidata QID catalogue records")
     parser.add_argument("--limit", type=int, help="Process the first N catalogue films, for a sample run")
+    parser.add_argument("--max-new", type=int, help="Stop cleanly after at most N new checks this run")
     parser.add_argument("--id", action="append", dest="ids", help="Only process this exact film ID; repeatable")
     parser.add_argument("--workers", type=int, default=2, choices=(1, 2))
     parser.add_argument("--min-interval", type=float, default=0.45, help="Minimum seconds between any HTTP requests")
@@ -332,6 +333,8 @@ def main() -> int:
     args = parser.parse_args()
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
+    if args.max_new is not None and args.max_new < 1:
+        parser.error("--max-new must be positive")
     if args.min_interval < 0:
         parser.error("--min-interval must not be negative")
 
@@ -368,6 +371,8 @@ def main() -> int:
         or progress[film["id"]]["status"] == "error"
         or (args.retry_missing and progress[film["id"]]["status"] == "missing")
     ]
+    if args.max_new is not None:
+        pending = pending[: args.max_new]
     gate = RequestGate(args.min_interval)
 
     counts = {"found": 0, "missing": 0, "error": 0}

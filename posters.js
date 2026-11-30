@@ -25,6 +25,13 @@
     return hash >>> 0;
   }
 
+  function imageLabel(record) {
+    if (record.kind === 'poster') return '海报';
+    if (record.kind === 'wikidata_commons_image') return '条目图像';
+    if (record.kind === 'imdb_title_image') return '作品图像';
+    return '档案影像';
+  }
+
   function addArchiveCover(cover, film, record) {
     var id = String(film.id || '');
     if (cover.dataset.jtFilmId === id && cover.dataset.jtArtwork === (record && record.url || '') && cover.querySelector('.jt-poster-title')) return;
@@ -48,14 +55,18 @@
     if (!imageUrl) return;
     var image = document.createElement('img');
     image.className = 'jt-poster-image';
-    image.alt = (film.title || film.originalTitle || '作品') + '的' + (record.kind === 'poster' ? '海报' : '档案影像');
+    image.alt = (film.title || film.originalTitle || '作品') + '的' + imageLabel(record);
     image.loading = 'lazy';
     image.decoding = 'async';
     image.referrerPolicy = 'no-referrer';
     image.addEventListener('load', function () {
-      if (image.naturalWidth < 80 || image.naturalHeight < 80) return;
+      if (image.naturalWidth < 80 || image.naturalHeight < 80) {
+        image.remove();
+        kind.textContent = '档案封面 · 图片分辨率不足';
+        return;
+      }
       cover.classList.add('jt-has-image');
-      kind.textContent = record.kind === 'poster' ? '作品海报' : '档案影像';
+      kind.textContent = imageLabel(record);
     });
     image.addEventListener('error', function () {
       image.remove();
@@ -94,7 +105,7 @@
     var caption = document.createElement('figcaption');
     if (url) {
       var image = document.createElement('img');
-      image.alt = (detailFilm.title || '作品') + '的' + (record.kind === 'poster' ? '海报' : '档案影像');
+      image.alt = (detailFilm.title || '作品') + '的' + imageLabel(record);
       image.loading = 'lazy';
       image.referrerPolicy = 'no-referrer';
       image.addEventListener('error', function () {
@@ -175,7 +186,7 @@
     else findInitialList();
   }
   new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
-  fetch(BASE + 'data/poster_catalog.json?v=20261130p2', { cache: 'no-cache' })
+  fetch(BASE + 'data/poster_catalog.json?v=20261130p3', { cache: 'no-cache' })
     .then(function (response) { if (!response.ok) throw Error('poster catalog unavailable'); return response.json(); })
     .then(function (data) { catalog = data.posters || data; schedule(); })
     .catch(function () { schedule(); });
