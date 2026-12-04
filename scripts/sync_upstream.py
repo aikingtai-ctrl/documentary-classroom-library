@@ -350,7 +350,7 @@ def git_push_if_changed(repo_dir: Path, repo_name: str, msg: str, auto_push: boo
 # ------------------------------------------------------------------------------
 # 1. Shengcang Incremental Sync
 # ------------------------------------------------------------------------------
-SHIM_REV = "20261204-dark-theme1"
+SHIM_REV = "20261204-dark-theme2"
 SC_SHIM_REV = "20261124finder6"
 ZH_SHIM_REV = "20261124i1"
 SC_SHIM = """<style>a[href*="signin-with-chatgpt"]{display:none!important}</style><script id="jintai-shengcang-shim">(function(){
@@ -719,7 +719,7 @@ def sync_documentary(site_dir: Path, auto_push: bool = True) -> dict:
         lib_legacy_p.unlink(missing_ok=True)
 
     final_html = rewrite_vinext_html(clean_html, make_gate_script("金泰 AI · 纪录片教学资源库"), DOC_SHIM)
-    theme_tag = '<link rel="stylesheet" href="./dark-theme.css?v=20261204dark1"/>'
+    theme_tag = '<link rel="stylesheet" href="./dark-theme.css?v=20261204dark2"/>'
     if final_html.lower().count("</head>") != 1:
         raise RuntimeError("Missing documentary head close")
     final_html = re.sub(r"</head>", theme_tag + "</head>", final_html, count=1, flags=re.I)
