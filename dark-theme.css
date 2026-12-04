@@ -66,6 +66,7 @@ button.primary:hover, a.login:hover { background: #fff; color: #101010; }
 .results-heading h2 span { color: #f05a3b; }
 .active-filters button { color: #f3eee7; background: #24201e; border-color: #4a332d; }
 .active-filters button:hover { background: #35241f; }
+.match-badge { color: #ff8a6e; background: #33231f; }
 
 .film-card, .team-panel {
   color: var(--ink);
@@ -89,6 +90,7 @@ button.primary:hover, a.login:hover { background: #fff; color: #101010; }
 .film-cover .jt-poster-image { background: #151515; }
 .film-cover .jt-poster-kind { color: #eeeae2; }
 .film-cover.jt-has-image .jt-poster-kind { background: #121212d9; }
+.film-region { color: #bab7af; }
 .film-info h3 { color: #f0ede7; }
 .original-title, .film-summary { color: #aaa7a1; }
 .director { color: #d6d1c9; }
@@ -112,6 +114,10 @@ button.primary:hover, a.login:hover { background: #fff; color: #101010; }
 .dialog-tabs button[aria-selected=true] { border-bottom-color: #f05a3b; }
 .dialog-body { background: #171717; }
 .record-evidence, .relation-card, .audit > div { border-color: var(--line); }
+.record-evidence { background: #222622; }
+.record-evidence p, .prose { color: #c3c0b9; }
+.relation { color: var(--ink); background: #20201f; border-color: var(--line); }
+.danger { color: #ff8a6e; }
 .dialog-body input, .dialog-body select, .dialog-body textarea { background: #101010; }
 .relation-heading button, .jt-detail-artwork a { color: #ff785d; }
 .jt-detail-artwork img { background: #101010; }
