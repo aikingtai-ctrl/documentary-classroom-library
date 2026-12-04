@@ -1,5 +1,20 @@
 # 纪录片片目封面
 
+## 2026-12-04 归档概念海报恢复
+
+从 A 机 `2026-12-01_gpu7_output迁移` 归档的 `发布交接包-前260-2026-11-30.zip` 核验 SHA-256 后，按 `app/posters.json` 的精确 `TH-DOC-*` 片目 ID 接入 260 张 WebP。原生 PNG 留在 A 机归档；网页使用压缩预览。它们是原创**概念海报**，不是影片官方海报或真实剧照。
+
+这 260 条中 114 条覆盖此前的公开档案替代影像，146 条原先没有图片；`data/poster_catalog.json` 现有 3,104 个精确 ID 图片映射，其中 260 条为概念海报。其他 20,273 部尚无这批原创概念图，继续显示片名档案封面。归档的 20,533 行进度台账明确只有 260 条 `mapped`，不能把全量顺序表当成已生成海报。
+
+重复核验或接入后续同格式交接包：
+
+```powershell
+python scripts/import_concept_posters.py <交接包完整路径> --dry-run
+python scripts/import_concept_posters.py <交接包完整路径>
+```
+
+导入器先核验 ZIP 清单、每个文件的 SHA-256、片目 ID 与现有正式海报，再原子写入图片和目录；已接入同一文件时可重复运行。
+
 `posters.js` 为每条已发布片目显示封面。`data/poster_catalog.json` 按片目 ID 保存有来源记录的图片链接；无可核实图片时，用该片片名制作档案封面，并明确标注「原版海报待收录」。官方档案影像、IMDb 作品图和原版海报不能混称。
 
 图片从记录的来源网站加载；来源站点暂时不可达时，卡片自动保留片名封面。详情页显示图片出处链接。
@@ -13,9 +28,9 @@ python scripts/collect_posters.py --group idfa --max-new 100 --workers 2
 python scripts/collect_posters.py --group non-wikidata --max-new 500 --workers 2
 ```
 
-采集器默认读取本仓 `data/library_full.json.gz` 并写入 `data/poster_catalog.json`。它仅使用精确作品 ID：IDFA 官方档案页、Wikidata QID 及其 IMDb ID，避免按片名模糊搜索而串图。断点存于本地 `data/poster_progress.jsonl`，再次执行会跳过已检查及已收录的片目；`kind: poster` 的原海报映射始终优先，不会被公开来源采集覆盖。若要覆盖整个目录，省略 `--limit`；此操作会产生大量外站请求，应监测站点限流并分批执行。
+采集器默认读取本仓 `data/library_full.json.gz` 并写入 `data/poster_catalog.json`。它仅使用精确作品 ID：IDFA 官方档案页、Wikidata QID 及其 IMDb ID，避免按片名模糊搜索而串图。断点存于本地 `data/poster_progress.jsonl`，再次执行会跳过已检查及已收录的片目；`kind: poster` 与 `kind: concept_poster` 的映射始终优先，不会被公开来源采集覆盖。若要覆盖整个目录，省略 `--limit`；此操作会产生大量外站请求，应监测站点限流并分批执行。
 
-现有公开来源映射只是一批可核实的替代影像，不代表此前生成的原版海报。用户回忆旧图由 ChatGPT 生图生成，优先从当时的 ChatGPT 对话、「我的图像」或该账号的导出包找回原图；镜像仓历史和当前原站片目接口均未包含旧海报字段，也需核对原 Site 所属账户的历史版本或对象存储。找回后按 `TH-DOC-*` 片目 ID 校对，再接入两个站点。
+公开来源映射只是一批可核实的替代影像，不代表原创概念海报。A 机迁移归档已找回前 260 张及其源码交接包；其余作品继续查旧 ChatGPT 账号、其他备份与后续交接包，找到后按 `TH-DOC-*` 片目 ID 校对。当前原站片目接口不含图片字段；更新原站仍需该 Site 的所有者或编辑者权限，不能把镜像上线等同于原站上线。
 
 同步脚本 `scripts/sync_upstream.py` 中的 `DOC_SHIM` 会在每次上游更新后继续加载独立的 `posters.css`、`posters.js` 和图片映射表，不依赖上游编译产物的文件名。
 
