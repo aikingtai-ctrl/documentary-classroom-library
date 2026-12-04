@@ -368,7 +368,7 @@ def main() -> int:
             catalog.update(existing)
     protected = {
         film_id for film_id, entry in catalog.items()
-        if isinstance(entry, dict) and entry.get("kind") in {"poster", "concept_poster"}
+        if isinstance(entry, dict) and entry.get("kind") in {"poster", "concept_poster", "film_frame"}
     }
     for film_id, event in progress.items():
         if film_id in protected:

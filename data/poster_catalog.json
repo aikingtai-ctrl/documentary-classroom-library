@@ -316,14 +316,16 @@
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-EXT0640.webp"
   },
   "TH-DOC-EXT0641": {
-    "kind": "concept_poster",
+    "displayLabel": "真实影片画面 · 来源可查",
+    "kind": "film_frame",
     "provenance": {
       "assetSha256": "6ca267d9942f4c4c8beec924e89d4500981fb7256c1b08aaf56a5f2f236081e0",
       "bundle": "发布交接包-前260-2026-11-30.zip",
       "bundleCreatedAtUtc": "2026-11-30T03:51:30.7649199Z",
-      "note": "AI concept artwork, not an official film poster or film frame."
+      "note": "Source-labelled film image in the archive, not AI concept artwork."
     },
-    "provider": "本项目原创概念海报",
+    "provider": "Wikimedia Commons《Manhatta》数字拷贝 02:30 截帧",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manhatta_(1921).webm",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-EXT0641.webp"
   },
   "TH-DOC-EXT0642": {
@@ -1052,14 +1054,15 @@
     "url": "https://my.idfa.nl/image-transforms/3abb7361-feff-4506-aa3f-20b89ce442b4/400.jpeg"
   },
   "TH-DOC-EXT4641": {
+    "displayLabel": "剧情片概念海报 · 待复核",
     "kind": "concept_poster",
     "provenance": {
       "assetSha256": "8c84786ddbdb36820645fd41665a4f413eb9c767535eb854ceb30ec1172e1fbc",
       "bundle": "发布交接包-前260-2026-11-30.zip",
       "bundleCreatedAtUtc": "2026-11-30T03:51:30.7649199Z",
-      "note": "AI concept artwork, not an official film poster or film frame."
+      "note": "Archive flags this as a fiction-film concept poster pending catalogue review."
     },
-    "provider": "本项目原创概念海报",
+    "provider": "本项目概念海报（题材待复核）",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-EXT4641-v2.webp"
   },
   "TH-DOC-EXT4642": {
@@ -1310,14 +1313,16 @@
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-EXT5414.webp"
   },
   "TH-DOC-EXT5415": {
-    "kind": "concept_poster",
+    "displayLabel": "影片关联剧照 · CC0",
+    "kind": "film_frame",
     "provenance": {
       "assetSha256": "90a035abf6f5176149e9bee8c31146b0210312a91f76fe6007581dc4815c7e98",
       "bundle": "发布交接包-前260-2026-11-30.zip",
       "bundleCreatedAtUtc": "2026-11-30T03:51:30.7649199Z",
-      "note": "AI concept artwork, not an official film poster or film frame."
+      "note": "Source-labelled film image in the archive, not AI concept artwork."
     },
-    "provider": "本项目原创概念海报",
+    "provider": "Wikimedia Commons CC0 影片关联照片",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ivens_Joris_1912_De_Wigwam.jpg",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-EXT5415.webp"
   },
   "TH-DOC-EXT5416": {
@@ -15474,14 +15479,16 @@
     "url": "https://m.media-amazon.com/images/M/MV5BNGM1NTViYzItMGQ1ZS00NTNhLWJhZTMtNWYyNGZmODgxZmRkXkEyXkFqcGc@._V1_.jpg"
   },
   "TH-DOC-WD-NEXT-Q20496021": {
-    "kind": "concept_poster",
+    "displayLabel": "真实影片剧照 · 公有领域",
+    "kind": "film_frame",
     "provenance": {
       "assetSha256": "558f0b09a3f67706f69d1ebbc48dbd78d493ea93073684c8c0fa5b8e0fbe49a4",
       "bundle": "发布交接包-前260-2026-11-30.zip",
       "bundleCreatedAtUtc": "2026-11-30T03:51:30.7649199Z",
-      "note": "AI concept artwork, not an official film poster or film frame."
+      "note": "Source-labelled film image in the archive, not AI concept artwork."
     },
-    "provider": "本项目原创概念海报",
+    "provider": "Wikimedia Commons 原片画面",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sct._Clemensbro_i_Aarhus_01.jpg",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20496021.webp"
   },
   "TH-DOC-WD-NEXT-Q20496087": {
@@ -25789,14 +25796,16 @@
     "url": "https://m.media-amazon.com/images/M/MV5BMjE0MzQ5MjYzNV5BMl5BanBnXkFtZTcwMTY5MzIzMQ@@._V1_.jpg"
   },
   "TH-DOC-WD-NEXT-Q4220870": {
-    "kind": "concept_poster",
+    "displayLabel": "真实影片画面 · 来源可查",
+    "kind": "film_frame",
     "provenance": {
       "assetSha256": "6affe2d662f3af8133d9234ba9e5b1025d91841bc2bf7bdcbe20aae4e51d6473",
       "bundle": "发布交接包-前260-2026-11-30.zip",
       "bundleCreatedAtUtc": "2026-11-30T03:51:30.7649199Z",
-      "note": "AI concept artwork, not an official film poster or film frame."
+      "note": "Source-labelled film image in the archive, not AI concept artwork."
     },
-    "provider": "本项目原创概念海报",
+    "provider": "Wikimedia Commons《Kino-Eye》数字拷贝 10:00 截帧",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%BD%D0%BE%D0%B3%D0%BB%D0%B0%D0%B7_-_Kino-eye_(1924)_%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC.webm",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q4220870.webp"
   },
   "TH-DOC-WD-NEXT-Q4220888": {

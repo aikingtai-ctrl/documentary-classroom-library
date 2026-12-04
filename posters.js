@@ -26,7 +26,9 @@
   }
 
   function imageLabel(record) {
+    if (record.displayLabel) return record.displayLabel;
     if (record.kind === 'concept_poster') return '原创概念海报';
+    if (record.kind === 'film_frame') return '真实影片画面';
     if (record.kind === 'poster') return '海报';
     if (record.kind === 'wikidata_commons_image') return '条目图像';
     if (record.kind === 'imdb_title_image') return '作品图像';
@@ -187,7 +189,7 @@
     else findInitialList();
   }
   new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
-  fetch(BASE + 'data/poster_catalog.json?v=20261204c260', { cache: 'no-cache' })
+  fetch(BASE + 'data/poster_catalog.json?v=20261204c260r1', { cache: 'no-cache' })
     .then(function (response) { if (!response.ok) throw Error('poster catalog unavailable'); return response.json(); })
     .then(function (data) { catalog = data.posters || data; schedule(); })
     .catch(function () { schedule(); });

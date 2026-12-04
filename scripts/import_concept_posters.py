@@ -17,6 +17,37 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://aikingtai-ctrl.github.io/documentary-classroom-library/"
+SPECIAL_ARTWORK = {
+    "TH-DOC-WD-NEXT-Q20496021": {
+        "kind": "film_frame",
+        "displayLabel": "真实影片剧照 · 公有领域",
+        "provider": "Wikimedia Commons 原片画面",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sct._Clemensbro_i_Aarhus_01.jpg",
+    },
+    "TH-DOC-EXT5415": {
+        "kind": "film_frame",
+        "displayLabel": "影片关联剧照 · CC0",
+        "provider": "Wikimedia Commons CC0 影片关联照片",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ivens_Joris_1912_De_Wigwam.jpg",
+    },
+    "TH-DOC-EXT0641": {
+        "kind": "film_frame",
+        "displayLabel": "真实影片画面 · 来源可查",
+        "provider": "Wikimedia Commons《Manhatta》数字拷贝 02:30 截帧",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manhatta_(1921).webm",
+    },
+    "TH-DOC-WD-NEXT-Q4220870": {
+        "kind": "film_frame",
+        "displayLabel": "真实影片画面 · 来源可查",
+        "provider": "Wikimedia Commons《Kino-Eye》数字拷贝 10:00 截帧",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%BD%D0%BE%D0%B3%D0%BB%D0%B0%D0%B7_-_Kino-eye_(1924)_%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC.webm",
+    },
+    "TH-DOC-EXT4641": {
+        "kind": "concept_poster",
+        "displayLabel": "剧情片概念海报 · 待复核",
+        "provider": "本项目概念海报（题材待复核）",
+    },
+}
 
 
 def digest(data: bytes) -> str:
@@ -82,11 +113,12 @@ def main() -> int:
         else:
             to_copy.append((target, data))
         previous = catalog.get(film_id)
-        if isinstance(previous, dict) and previous.get("kind") in {"poster", "concept_poster"}:
+        if isinstance(previous, dict) and previous.get("kind") in {"poster", "concept_poster", "film_frame"}:
             if previous.get("url") != SITE_URL + "posters/" + filename:
                 raise ValueError(f"Existing original poster would be replaced: {film_id}")
         if film_id in catalog:
             overlap += 1
+        special = SPECIAL_ARTWORK.get(film_id)
         updated[film_id] = {
             "kind": "concept_poster",
             "provider": "本项目原创概念海报",
@@ -94,10 +126,18 @@ def main() -> int:
                 "assetSha256": digest(data),
                 "bundle": args.bundle.name,
                 "bundleCreatedAtUtc": manifest["createdAtUtc"],
-                "note": "AI concept artwork, not an official film poster or film frame.",
+                "note": (
+                    "Source-labelled film image in the archive, not AI concept artwork."
+                    if special and special["kind"] == "film_frame"
+                    else "Archive flags this as a fiction-film concept poster pending catalogue review."
+                    if film_id == "TH-DOC-EXT4641"
+                    else "AI concept artwork, not an official film poster or film frame."
+                ),
             },
             "url": SITE_URL + "posters/" + filename,
         }
+        if special:
+            updated[film_id].update(special)
 
     print(json.dumps({
         "mapped": len(mapping),
