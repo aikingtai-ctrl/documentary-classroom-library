@@ -30,7 +30,13 @@ USER_AGENT = "JintaiDocumentaryPosterCollector/1.0 (catalogue source verificatio
 IDFA_ID = re.compile(r"^TH-DOC-IDFA-([0-9a-fA-F-]{36})$")
 WD_ID = re.compile(r"^TH-DOC-WD-NEXT-(Q[1-9][0-9]*)$")
 IMDB_ID = re.compile(r"tt[0-9]{7,10}")
-IDFA_GENERIC_IMAGE_IDS = {"52eee587-9bd4-4c1f-93c0-bff06e2ba4fd"}
+IDFA_GENERIC_IMAGE_IDS = {
+    "52eee587-9bd4-4c1f-93c0-bff06e2ba4fd",  # IDFA brand placeholder
+    "8c57494e-8f83-47c5-bef2-59dba217f37e",  # The One Minutes sponsor card
+    "720af39d-bde7-4250-a3d2-402dd1db04d8",  # The One Minutes sponsor card
+    "627c2075-bf0d-4545-8c28-e6a50bd864c3",  # The One Minutes sponsor card
+    "2cf89053-009c-47ba-b74a-c75df2d882bf",  # The One Minutes sponsor card
+}
 
 
 class RateLimited(RuntimeError):
