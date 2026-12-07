@@ -141,6 +141,47 @@ def idfa_url_from_record(film: dict) -> str | None:
     return None
 
 
+def idfa_favorite_image(page: str, expected_uuid: str) -> tuple[str, str] | None:
+    """Read the exact film's official card image when og:image is malformed."""
+    match = re.search(r'<script\b[^>]*\bid="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S | re.I)
+    if not match:
+        return None
+    try:
+        data = json.loads(match.group(1))
+    except (json.JSONDecodeError, TypeError):
+        return None
+    queries = (((data.get("props") or {}).get("pageProps") or {}).get("dehydratedState") or {}).get("queries") or []
+    for query in queries:
+        film = (((query.get("state") or {}).get("data") or {}).get("film"))
+        if not isinstance(film, dict):
+            continue
+        if str(film.get("id", "")).lower() != expected_uuid.lower():
+            raise ValueError("official IDFA page film ID differs from the requested UUID")
+        favorite = ((film.get("publications") or {}).get("favoriteImage") or {})
+        if not isinstance(favorite, dict):
+            return None
+        for image_format in ("webp", "jpeg"):
+            variants = favorite.get(image_format) or []
+            valid = []
+            for item in variants:
+                if not isinstance(item, dict):
+                    continue
+                url = item.get("url")
+                width = item.get("width")
+                parsed = parse.urlparse(url or "")
+                if (isinstance(width, int) and width >= 300
+                        and parsed.scheme == "https" and parsed.hostname == "my.idfa.nl"
+                        and parsed.path.startswith("/image-transforms/")
+                        and parsed.path.lower().endswith((".webp", ".jpeg", ".jpg"))):
+                    valid.append((width, url))
+            if valid:
+                card = min(valid, key=lambda item: abs(item[0] - 400))[1]
+                original = max(valid, key=lambda item: item[0])[1]
+                return card, original
+        return None
+    return None
+
+
 def idfa_image(film: dict, gate: RequestGate) -> tuple[dict | None, str]:
     film_id = str(film.get("id", ""))
     direct = IDFA_ID.fullmatch(film_id)
@@ -156,26 +197,46 @@ def idfa_image(film: dict, gate: RequestGate) -> tuple[dict | None, str]:
         return None, "no IDFA source URL"
 
     page = fetch(source_url, gate).decode("utf-8", errors="replace")
-    parser = MetaImages()
-    parser.feed(page)
-    if not parser.images:
-        return None, "official IDFA page has no usable image metadata"
-    original_image = parser.images[0]
-    card_image = original_image
-    if re.search(r"/2500\.jpe?g(?:\?|$)", original_image, re.I):
-        small_image = re.sub(r"/2500(\.jpe?g)(?=\?|$)", r"/400\1", original_image, flags=re.I)
+    source_uuid = re.search(r"/film/([0-9a-fA-F-]{36})(?:/|$)", parse.urlparse(source_url).path)
+    if not source_uuid:
+        return None, "official IDFA source URL has no film UUID"
+    structured = idfa_favorite_image(page, source_uuid.group(1))
+    if structured:
+        card_image, original_image = structured
         try:
-            fetch(small_image, gate, method="HEAD")
-            card_image = small_image
+            fetch(card_image, gate, method="HEAD")
         except (error.HTTPError, error.URLError, TimeoutError, OSError):
-            pass
+            structured = None
+    if structured:
+        field = "__NEXT_DATA__.film.publications.favoriteImage"
+    else:
+        parser = MetaImages()
+        parser.feed(page)
+        if not parser.images:
+            return None, "official IDFA page has no usable image metadata"
+        original_image = parser.images[0]
+        parsed_image = parse.urlparse(original_image)
+        if parsed_image.hostname == "idfa-core.prod.oberon.dev":
+            card_image = parse.urlunparse(parsed_image._replace(netloc="my.idfa.nl"))
+        elif parsed_image.hostname == "my.idfa.nl":
+            card_image = original_image
+        else:
+            return None, "official IDFA image metadata points outside its known media hosts"
+        if re.search(r"/2500\.jpe?g(?:\?|$)", card_image, re.I):
+            small_image = re.sub(r"/2500(\.jpe?g)(?=\?|$)", r"/400\1", card_image, flags=re.I)
+            try:
+                fetch(small_image, gate, method="HEAD")
+                card_image = small_image
+            except (error.HTTPError, error.URLError, TimeoutError, OSError):
+                pass
+        field = "og:image or twitter:image"
     entry = {
         "url": card_image,
         "sourceUrl": source_url,
         "kind": "idfa_archive_image",
         "provenance": {
             "provider": "IDFA",
-            "field": "og:image or twitter:image",
+            "field": field,
             "originalImageUrl": original_image,
             "checkedAt": now(),
             "note": "Official archive image; not independently verified as an original poster.",

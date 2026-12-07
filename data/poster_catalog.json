@@ -89,6 +89,22 @@
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-EXT0042.webp"
   },
+  "TH-DOC-EXT0043": {
+    "displayLabel": "原创概念图 · 非原片",
+    "kind": "concept_poster",
+    "provenance": {
+      "archiveCrosscheckUrl": "https://www.archives.gov/research/motion-pictures/highlights/the-river",
+      "assetSha256": "0458b0e5b7efba8344def152cd722b0a0b6582a35ae1ddfe64db8b5b27f1effa",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/3558a4d6-2404-421c-8781-bf8fc638d4db/the-river/",
+      "note": "Reused archived AI concept art. Original generation prompt and model were not preserved; not an official poster, archival photo or original film frame.",
+      "sourcePngSha256": "d25644a4716775b1f6d8e55099085d9a56930e77e0e3d849e9172268a83f16af",
+      "visualBasis": "Mississippi River erosion, deforestation, floods and public dam works as described by IDFA; conceptual scene, not a film still.",
+      "yearNote": "Site and IDFA use 1938; US National Archives uses 1937."
+    },
+    "provider": "本项目旧归档概念图",
+    "sourceUrl": "https://www.idfa.nl/en/film/3558a4d6-2404-421c-8781-bf8fc638d4db/the-river/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-EXT0043.webp"
+  },
   "TH-DOC-EXT0112": {
     "kind": "concept_poster",
     "provenance": {
@@ -1928,6 +1944,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/06982229-8bb5-48a3-a6e1-c94ee753490a/",
     "url": "https://my.idfa.nl/image-transforms/bea27935-b5fe-4848-a7f5-71df364757aa/400.jpeg"
   },
+  "TH-DOC-IDFA-00e770a0-5818-43b4-ba04-bf9cfeb85552": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:25+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/a93293e7-e4d8-4053-8381-fb622d179579/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/00e770a0-5818-43b4-ba04-bf9cfeb85552/",
+    "url": "https://my.idfa.nl/image-transforms/a93293e7-e4d8-4053-8381-fb622d179579/400.jpeg"
+  },
   "TH-DOC-IDFA-02075b33-6481-4cb1-8da4-6923f4806bdf": {
     "kind": "concept_poster",
     "provenance": {
@@ -1951,6 +1979,90 @@
     "sourceUrl": "https://www.idfa.nl/en/film/029fab40-d402-4cb5-9108-c5130d3311bf/",
     "url": "https://my.idfa.nl/image-transforms/8bd53f91-27e1-4117-8425-0440c8effe4f/400.jpeg"
   },
+  "TH-DOC-IDFA-034199d5-b8da-4d5f-a54a-df890abcd3d6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:25+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b9c71613-64c6-44a5-a604-926a76a4805a/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/034199d5-b8da-4d5f-a54a-df890abcd3d6/",
+    "url": "https://my.idfa.nl/image-transforms/b9c71613-64c6-44a5-a604-926a76a4805a/400.jpeg"
+  },
+  "TH-DOC-IDFA-03977b17-ffaf-4989-abf0-8a0ed4afe59e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:28+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6f53e36d-febe-4f0f-a722-1a9b132d341a/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/03977b17-ffaf-4989-abf0-8a0ed4afe59e/",
+    "url": "https://my.idfa.nl/image-transforms/6f53e36d-febe-4f0f-a722-1a9b132d341a/400.jpeg"
+  },
+  "TH-DOC-IDFA-03d8591b-c361-4242-b39b-67ff2e212a93": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:43+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7fdecc4b-2167-4b4c-89cb-5aa4972710e0/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/03d8591b-c361-4242-b39b-67ff2e212a93/",
+    "url": "https://my.idfa.nl/image-transforms/7fdecc4b-2167-4b4c-89cb-5aa4972710e0/400.jpeg"
+  },
+  "TH-DOC-IDFA-0403f067-a5ec-4e34-bea6-1a37eadbefaf": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:44+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/af3ea9a3-3ae3-47de-b417-8e774bacecdb/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0403f067-a5ec-4e34-bea6-1a37eadbefaf/",
+    "url": "https://my.idfa.nl/image-transforms/af3ea9a3-3ae3-47de-b417-8e774bacecdb/400.jpeg"
+  },
+  "TH-DOC-IDFA-048bcdc9-47f5-4279-aa90-ebcc8db1e5b7": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:46+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/70edb898-2377-4fee-ac76-430a26aa478f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/048bcdc9-47f5-4279-aa90-ebcc8db1e5b7/",
+    "url": "https://my.idfa.nl/image-transforms/70edb898-2377-4fee-ac76-430a26aa478f/400.jpeg"
+  },
+  "TH-DOC-IDFA-04a716a4-1e3c-498a-bfa1-dcf92b3ad94a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:29+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/77af2a54-5133-45aa-80cd-2de9de6614cc/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/04a716a4-1e3c-498a-bfa1-dcf92b3ad94a/",
+    "url": "https://my.idfa.nl/image-transforms/77af2a54-5133-45aa-80cd-2de9de6614cc/400.jpeg"
+  },
+  "TH-DOC-IDFA-0515b805-5153-4a33-84a4-6489ea36b9eb": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:48+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f0bce08a-b87b-46db-8e98-1e86cd8f88f0/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0515b805-5153-4a33-84a4-6489ea36b9eb/",
+    "url": "https://my.idfa.nl/image-transforms/f0bce08a-b87b-46db-8e98-1e86cd8f88f0/400.jpeg"
+  },
   "TH-DOC-IDFA-05a4eec7-3b59-48f1-bf31-33d60eeab991": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -1963,6 +2075,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/05a4eec7-3b59-48f1-bf31-33d60eeab991/",
     "url": "https://my.idfa.nl/image-transforms/f186b22e-d52b-47a1-8077-eae16d3483e1/400.jpeg"
   },
+  "TH-DOC-IDFA-06544c1d-1442-49c0-b907-ab44e4b459b7": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:49+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/e353bebb-2b9e-42b0-9c9e-0e582417e315/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/06544c1d-1442-49c0-b907-ab44e4b459b7/",
+    "url": "https://my.idfa.nl/image-transforms/e353bebb-2b9e-42b0-9c9e-0e582417e315/400.jpeg"
+  },
+  "TH-DOC-IDFA-06885464-1866-4363-976b-266e327ece2d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:51+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/4e8f2ae0-2eff-42b3-9368-6a1a4707fb93/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/06885464-1866-4363-976b-266e327ece2d/",
+    "url": "https://my.idfa.nl/image-transforms/4e8f2ae0-2eff-42b3-9368-6a1a4707fb93/400.jpeg"
+  },
   "TH-DOC-IDFA-06cc25c3-3123-46b8-a576-a2d12a4b37c1": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -1974,6 +2110,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/06cc25c3-3123-46b8-a576-a2d12a4b37c1/",
     "url": "https://my.idfa.nl/image-transforms/dacb72fa-9c83-4ec2-a32e-b1ca2d32cd72/400.jpeg"
+  },
+  "TH-DOC-IDFA-06ffaab7-0483-4b74-b381-60ea6a47912a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:32+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d9a5ca62-eb9f-42eb-9980-ef750a4047ea/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/06ffaab7-0483-4b74-b381-60ea6a47912a/",
+    "url": "https://my.idfa.nl/image-transforms/d9a5ca62-eb9f-42eb-9980-ef750a4047ea/400.jpeg"
   },
   "TH-DOC-IDFA-07400e4b-8406-4e1a-9858-e0b03ff24740": {
     "kind": "idfa_archive_image",
@@ -1999,6 +2147,22 @@
     "sourceUrl": "https://www.idfa.nl/en/film/07d83caa-de1f-4827-94b7-033be4d74b79/",
     "url": "https://my.idfa.nl/image-transforms/10f327af-eea0-469e-9a77-70ab8eb107e4/400.jpeg"
   },
+  "TH-DOC-IDFA-08c09247-3450-4a98-b966-249e35d89eac": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "f20259f1d703d59ecf0ccf00862f2ab275abaab21f8b406582f73317b3e5da97",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/08c09247-3450-4a98-b966-249e35d89eac/",
+      "generatedAtUtc": "2026-12-07T09:28:35+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "d3574cc278fe816545bd15c07298c28fc0cedd363d91588aab39727186014b50",
+      "sourcePngSha256": "b147554e7560a5d3336c2b23fa6887d5ae3ede087a884b09153537640fa8838b",
+      "visualBasis": "IDFA describes a 2015 Dutch experimental portrait of two performers playing a couple, intercut with family video, microscopic cells and medical CT imagery."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/08c09247-3450-4a98-b966-249e35d89eac/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-08c09247-3450-4a98-b966-249e35d89eac.webp"
+  },
   "TH-DOC-IDFA-08dfd673-ea14-4d86-940d-79e0169e6872": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2010,6 +2174,42 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/08dfd673-ea14-4d86-940d-79e0169e6872/",
     "url": "https://my.idfa.nl/image-transforms/0811d831-6578-4dac-b293-9b004d55e91e/400.jpeg"
+  },
+  "TH-DOC-IDFA-0a1e8112-a809-4b2f-8d07-b1dd4e6a076c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:53+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d5cb56cc-b3e3-4a08-95e5-1461d32b6c77/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0a1e8112-a809-4b2f-8d07-b1dd4e6a076c/",
+    "url": "https://my.idfa.nl/image-transforms/d5cb56cc-b3e3-4a08-95e5-1461d32b6c77/400.jpeg"
+  },
+  "TH-DOC-IDFA-0aa2bf7a-a081-4b51-9935-6c2ea5e0f092": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:35+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2347c560-a868-4749-b51d-296eda8661ef/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0aa2bf7a-a081-4b51-9935-6c2ea5e0f092/",
+    "url": "https://my.idfa.nl/image-transforms/2347c560-a868-4749-b51d-296eda8661ef/400.jpeg"
+  },
+  "TH-DOC-IDFA-0b3b5649-78b6-4308-bc3a-13ce63f59e94": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:55+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/49f56d51-3de1-46e0-9519-358585d4195a/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0b3b5649-78b6-4308-bc3a-13ce63f59e94/",
+    "url": "https://my.idfa.nl/image-transforms/49f56d51-3de1-46e0-9519-358585d4195a/400.jpeg"
   },
   "TH-DOC-IDFA-0b3cb5d0-8c8f-4dae-bc03-c00cb0607f20": {
     "kind": "idfa_archive_image",
@@ -2023,6 +2223,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/0b3cb5d0-8c8f-4dae-bc03-c00cb0607f20/",
     "url": "https://my.idfa.nl/image-transforms/abd121c3-346f-4fcc-918f-048cade40881/400.jpeg"
   },
+  "TH-DOC-IDFA-0c33ab81-c260-418a-a17e-108048f390ed": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:56+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/97a319ff-a41c-4c48-a234-287b7a8d0d59/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0c33ab81-c260-418a-a17e-108048f390ed/",
+    "url": "https://my.idfa.nl/image-transforms/97a319ff-a41c-4c48-a234-287b7a8d0d59/400.jpeg"
+  },
   "TH-DOC-IDFA-0da6d4ec-f873-4adb-abbe-399a60fcab47": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2034,6 +2246,90 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/0da6d4ec-f873-4adb-abbe-399a60fcab47/",
     "url": "https://my.idfa.nl/image-transforms/79c327f8-cf84-43fc-833c-7b2079f893f6/400.jpeg"
+  },
+  "TH-DOC-IDFA-0dc0ba97-8acb-48e0-83c5-971b590651bb": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:19:11+00:00",
+      "field": "__NEXT_DATA__.film.publications.favoriteImage",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/284f4cf9-5890-4b84-9863-fed38dad09b1/2500.webp",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0dc0ba97-8acb-48e0-83c5-971b590651bb/",
+    "url": "https://my.idfa.nl/image-transforms/284f4cf9-5890-4b84-9863-fed38dad09b1/400.webp"
+  },
+  "TH-DOC-IDFA-0dcaa7c0-4ad3-47f5-b798-fbcae1d823fe": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:37+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/cf925dd7-075a-4de0-8e57-2970771102e0/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0dcaa7c0-4ad3-47f5-b798-fbcae1d823fe/",
+    "url": "https://my.idfa.nl/image-transforms/cf925dd7-075a-4de0-8e57-2970771102e0/400.jpeg"
+  },
+  "TH-DOC-IDFA-0e2466b4-b1cf-47fa-85e0-30a5fa0f1ae6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:16:00+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b3026502-2d8a-4f67-8e48-8e386375a804/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0e2466b4-b1cf-47fa-85e0-30a5fa0f1ae6/",
+    "url": "https://my.idfa.nl/image-transforms/b3026502-2d8a-4f67-8e48-8e386375a804/400.jpeg"
+  },
+  "TH-DOC-IDFA-0e4a6660-ae88-4e31-ad72-265906b7eb57": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:38+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d6d0b1fd-866f-4e6a-933a-8fb3a5284d02/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0e4a6660-ae88-4e31-ad72-265906b7eb57/",
+    "url": "https://my.idfa.nl/image-transforms/d6d0b1fd-866f-4e6a-933a-8fb3a5284d02/400.jpeg"
+  },
+  "TH-DOC-IDFA-0eb96e0c-32cf-4fdc-9fd1-2e6e874ef0a2": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:41+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7a8c0037-10e3-4380-b59f-74fff2594e8e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0eb96e0c-32cf-4fdc-9fd1-2e6e874ef0a2/",
+    "url": "https://my.idfa.nl/image-transforms/7a8c0037-10e3-4380-b59f-74fff2594e8e/400.jpeg"
+  },
+  "TH-DOC-IDFA-0ec199a5-a2ba-466a-925f-52d71800c85a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:16:04+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/a4a1ea7a-b02e-4800-9daa-6abfbad4ef84/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0ec199a5-a2ba-466a-925f-52d71800c85a/",
+    "url": "https://my.idfa.nl/image-transforms/a4a1ea7a-b02e-4800-9daa-6abfbad4ef84/400.jpeg"
+  },
+  "TH-DOC-IDFA-0f6fcdd2-684a-4301-ba13-4b4d81f01524": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:19:12+00:00",
+      "field": "__NEXT_DATA__.film.publications.favoriteImage",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/cf821276-13bf-4d78-bc36-fcc102a1e2c5/2500.webp",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/0f6fcdd2-684a-4301-ba13-4b4d81f01524/",
+    "url": "https://my.idfa.nl/image-transforms/cf821276-13bf-4d78-bc36-fcc102a1e2c5/400.webp"
   },
   "TH-DOC-IDFA-0ffd4b58-0e51-4cef-b881-e9a250f40313": {
     "kind": "idfa_archive_image",
@@ -2047,6 +2343,114 @@
     "sourceUrl": "https://www.idfa.nl/en/film/0ffd4b58-0e51-4cef-b881-e9a250f40313/",
     "url": "https://my.idfa.nl/image-transforms/e21fd2f4-055a-4681-8c9c-f64f629bd103/400.jpeg"
   },
+  "TH-DOC-IDFA-105937ad-5e39-4837-a004-e5c02156e2da": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:44+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/532e69b9-117b-4a10-a91a-0e862cd22c9c/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/105937ad-5e39-4837-a004-e5c02156e2da/",
+    "url": "https://my.idfa.nl/image-transforms/532e69b9-117b-4a10-a91a-0e862cd22c9c/400.jpeg"
+  },
+  "TH-DOC-IDFA-10c5b8e4-3b09-4398-adef-c5e40be0c33a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:44+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/300eff63-ea19-4b40-8713-523bcd1024ad/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/10c5b8e4-3b09-4398-adef-c5e40be0c33a/",
+    "url": "https://my.idfa.nl/image-transforms/300eff63-ea19-4b40-8713-523bcd1024ad/400.jpeg"
+  },
+  "TH-DOC-IDFA-10e45adf-269e-40d2-90cb-4663061d42cb": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:16:04+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d68f1de5-b45b-46b2-aae5-bf6df75554e8/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/10e45adf-269e-40d2-90cb-4663061d42cb/",
+    "url": "https://my.idfa.nl/image-transforms/d68f1de5-b45b-46b2-aae5-bf6df75554e8/400.jpeg"
+  },
+  "TH-DOC-IDFA-121f87a8-5451-4a7a-be6b-ad498305dc7c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:19:14+00:00",
+      "field": "__NEXT_DATA__.film.publications.favoriteImage",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/0fc52562-dd3c-4836-abc4-fe2ae3065048/2500.webp",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/121f87a8-5451-4a7a-be6b-ad498305dc7c/",
+    "url": "https://my.idfa.nl/image-transforms/0fc52562-dd3c-4836-abc4-fe2ae3065048/400.webp"
+  },
+  "TH-DOC-IDFA-124192a1-0e7c-4464-9af4-802a82a94ca3": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:48+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/4697740e-ef07-4d6e-ac7f-db3ff64acad1/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/124192a1-0e7c-4464-9af4-802a82a94ca3/",
+    "url": "https://my.idfa.nl/image-transforms/4697740e-ef07-4d6e-ac7f-db3ff64acad1/400.jpeg"
+  },
+  "TH-DOC-IDFA-1262b191-d863-475f-84da-24789b285c24": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:50+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/cbeac619-978d-4c59-9054-852198f38a0f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/1262b191-d863-475f-84da-24789b285c24/",
+    "url": "https://my.idfa.nl/image-transforms/cbeac619-978d-4c59-9054-852198f38a0f/400.jpeg"
+  },
+  "TH-DOC-IDFA-1281bd77-a26e-417d-a6a3-0fb00333d7d5": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:16:08+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/968c4c9f-49a4-480c-ab2b-170f68a6c9a5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/1281bd77-a26e-417d-a6a3-0fb00333d7d5/",
+    "url": "https://my.idfa.nl/image-transforms/968c4c9f-49a4-480c-ab2b-170f68a6c9a5/400.jpeg"
+  },
+  "TH-DOC-IDFA-12ef3208-94f5-4776-8b5b-a9a2f0c56de6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:16:08+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/9d0f51bb-9a33-4f8f-8a8b-ddff9479bf8b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/12ef3208-94f5-4776-8b5b-a9a2f0c56de6/",
+    "url": "https://my.idfa.nl/image-transforms/9d0f51bb-9a33-4f8f-8a8b-ddff9479bf8b/400.jpeg"
+  },
+  "TH-DOC-IDFA-135d2e91-d25a-4c4d-9574-ea3831bcd28d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:52+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7ba8e836-d775-4260-823f-e19b4f328e7b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/135d2e91-d25a-4c4d-9574-ea3831bcd28d/",
+    "url": "https://my.idfa.nl/image-transforms/7ba8e836-d775-4260-823f-e19b4f328e7b/400.jpeg"
+  },
   "TH-DOC-IDFA-1436fac7-f61f-4043-a2c0-13c8adb602c6": {
     "kind": "concept_poster",
     "provenance": {
@@ -2057,6 +2461,18 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-1436fac7-f61f-4043-a2c0-13c8adb602c6-v2.webp"
+  },
+  "TH-DOC-IDFA-14d81251-1254-4669-9846-e45710d0918e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:53+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/80b803ef-c42a-4154-999c-02338f1b25c8/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/14d81251-1254-4669-9846-e45710d0918e/",
+    "url": "https://my.idfa.nl/image-transforms/80b803ef-c42a-4154-999c-02338f1b25c8/400.jpeg"
   },
   "TH-DOC-IDFA-15481386-98ad-4540-b8c1-4389b37ec477": {
     "kind": "idfa_archive_image",
@@ -2070,6 +2486,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/15481386-98ad-4540-b8c1-4389b37ec477/",
     "url": "https://my.idfa.nl/image-transforms/4bcd9fef-d55f-49a9-897e-824e9f7e8879/400.jpeg"
   },
+  "TH-DOC-IDFA-18621017-d85f-4b7f-8d61-09c968f8615a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:55+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/62ca871b-9251-41f5-8544-52f6343e3a18/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/18621017-d85f-4b7f-8d61-09c968f8615a/",
+    "url": "https://my.idfa.nl/image-transforms/62ca871b-9251-41f5-8544-52f6343e3a18/400.jpeg"
+  },
+  "TH-DOC-IDFA-18ece2a0-d9b6-4575-bd32-0f8beb572c52": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:56+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7888a475-0443-4fb7-9135-362e4cbc2c69/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/18ece2a0-d9b6-4575-bd32-0f8beb572c52/",
+    "url": "https://my.idfa.nl/image-transforms/7888a475-0443-4fb7-9135-362e4cbc2c69/400.jpeg"
+  },
   "TH-DOC-IDFA-19b0f3bb-c3e6-4392-859a-3a385ad4e8cf": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2082,6 +2522,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/19b0f3bb-c3e6-4392-859a-3a385ad4e8cf/",
     "url": "https://my.idfa.nl/image-transforms/a085f97a-a237-4514-8bb2-cc618988e44d/400.jpeg"
   },
+  "TH-DOC-IDFA-1a3d45be-cc67-4fd6-8c72-acf02da67300": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:09:58+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f400a4d7-fb41-4d8e-814f-37fbd6b02b0f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/1a3d45be-cc67-4fd6-8c72-acf02da67300/",
+    "url": "https://my.idfa.nl/image-transforms/f400a4d7-fb41-4d8e-814f-37fbd6b02b0f/400.jpeg"
+  },
   "TH-DOC-IDFA-1aacbe85-8e09-4126-ab02-365be31e1da8": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2093,6 +2545,42 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/1aacbe85-8e09-4126-ab02-365be31e1da8/",
     "url": "https://my.idfa.nl/image-transforms/812ace33-d131-49fd-a663-cf8416461238/400.jpeg"
+  },
+  "TH-DOC-IDFA-1ab08c6a-bc98-488c-8966-062abc12b7db": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:00+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/76643354-db3b-4268-9286-294e1c3b8392/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/1ab08c6a-bc98-488c-8966-062abc12b7db/",
+    "url": "https://my.idfa.nl/image-transforms/76643354-db3b-4268-9286-294e1c3b8392/400.jpeg"
+  },
+  "TH-DOC-IDFA-1be00ac8-e75f-459e-b598-1efbc6944b55": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:02+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/50261d75-8528-4b11-af3e-50a3554363cc/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/1be00ac8-e75f-459e-b598-1efbc6944b55/",
+    "url": "https://my.idfa.nl/image-transforms/50261d75-8528-4b11-af3e-50a3554363cc/400.jpeg"
+  },
+  "TH-DOC-IDFA-1d5786ed-2bf6-483c-971f-298052576398": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:03+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/c900f240-6de0-4165-8a65-b888a3fb9b0b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/1d5786ed-2bf6-483c-971f-298052576398/",
+    "url": "https://my.idfa.nl/image-transforms/c900f240-6de0-4165-8a65-b888a3fb9b0b/400.jpeg"
   },
   "TH-DOC-IDFA-1e31e37e-c0ee-4448-b23c-469ed2f9aae8": {
     "kind": "idfa_archive_image",
@@ -2142,6 +2630,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/23d2ee26-f0d3-445a-9557-ac0cbce978ef/",
     "url": "https://my.idfa.nl/image-transforms/181ab6a9-0def-4f8c-abcc-82430b3831ff/400.jpeg"
   },
+  "TH-DOC-IDFA-2489c865-6c8a-4e88-87b9-0fc5be7a3f60": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:05+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/ac77f388-0d4b-4eb8-8743-31aad1d97f74/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/2489c865-6c8a-4e88-87b9-0fc5be7a3f60/",
+    "url": "https://my.idfa.nl/image-transforms/ac77f388-0d4b-4eb8-8743-31aad1d97f74/400.jpeg"
+  },
   "TH-DOC-IDFA-25ac7b10-d4ab-4010-99e8-82bc04d7cdc0": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2153,6 +2653,30 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/25ac7b10-d4ab-4010-99e8-82bc04d7cdc0/",
     "url": "https://my.idfa.nl/image-transforms/bf38dce2-0565-45c2-bd37-659eea3c1e58/400.jpeg"
+  },
+  "TH-DOC-IDFA-25d79727-9af0-4362-a14c-38ad5dc5be0a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:07+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/e7fc2fa9-5724-49e1-8a83-b875530d8ccc/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/25d79727-9af0-4362-a14c-38ad5dc5be0a/",
+    "url": "https://my.idfa.nl/image-transforms/e7fc2fa9-5724-49e1-8a83-b875530d8ccc/400.jpeg"
+  },
+  "TH-DOC-IDFA-27a93153-8a44-4227-a463-e208ddce4558": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:08+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/ce5efac3-1740-4738-88ea-7acf71e069d5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/27a93153-8a44-4227-a463-e208ddce4558/",
+    "url": "https://my.idfa.nl/image-transforms/ce5efac3-1740-4738-88ea-7acf71e069d5/400.jpeg"
   },
   "TH-DOC-IDFA-2ab82f71-ad33-4dad-95e6-bd6d04b23347": {
     "kind": "idfa_archive_image",
@@ -2166,6 +2690,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/2ab82f71-ad33-4dad-95e6-bd6d04b23347/",
     "url": "https://my.idfa.nl/image-transforms/8c70c610-4385-4523-83a9-dbea536fe711/400.jpeg"
   },
+  "TH-DOC-IDFA-2b0ec5c7-9570-48af-9396-e86b1de0b7cb": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:10+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/8cf73d19-eda5-4988-97a4-f55631384198/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/2b0ec5c7-9570-48af-9396-e86b1de0b7cb/",
+    "url": "https://my.idfa.nl/image-transforms/8cf73d19-eda5-4988-97a4-f55631384198/400.jpeg"
+  },
   "TH-DOC-IDFA-2b4386ab-26ae-4d93-b239-acf894281e84": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2177,6 +2713,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/2b4386ab-26ae-4d93-b239-acf894281e84/",
     "url": "https://my.idfa.nl/image-transforms/858368d8-fbd6-423e-9070-afe758f5079d/400.jpeg"
+  },
+  "TH-DOC-IDFA-2b55795b-b4bd-413b-b1ce-df8bb30c72e6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:12+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/89940e81-793e-4b54-8736-e1bb7ec53d8e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/2b55795b-b4bd-413b-b1ce-df8bb30c72e6/",
+    "url": "https://my.idfa.nl/image-transforms/89940e81-793e-4b54-8736-e1bb7ec53d8e/400.jpeg"
   },
   "TH-DOC-IDFA-2b5c6a08-b544-4b59-bbf4-48f9aca78a88": {
     "kind": "idfa_archive_image",
@@ -2214,6 +2762,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/2c1818bb-82ba-4977-b037-0aadd482e77d/",
     "url": "https://my.idfa.nl/image-transforms/50390ada-9afc-4a5d-b977-d5bafb6f6561/400.jpeg"
   },
+  "TH-DOC-IDFA-2c206591-c65f-44db-9580-e37f4b142879": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:14+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9127ddec-be76-4aa5-8da1-1d6ec8af2c49/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/2c206591-c65f-44db-9580-e37f4b142879/",
+    "url": "https://my.idfa.nl/image-transforms/9127ddec-be76-4aa5-8da1-1d6ec8af2c49/400.jpeg"
+  },
   "TH-DOC-IDFA-2cbb2db6-71f5-49d6-9c38-95587d40ff45": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2250,6 +2810,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/2db6e143-67bf-49a8-852f-d741e2b41552/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/25ca0e22-a7fb-46ac-82e1-3b3c7d92d9a0/400.jpeg"
   },
+  "TH-DOC-IDFA-2dc03afa-6f93-42a0-a6c9-f35880f58b82": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:15+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9dc6f97a-a490-4a27-9d72-3bfc7b41a4b1/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/2dc03afa-6f93-42a0-a6c9-f35880f58b82/",
+    "url": "https://my.idfa.nl/image-transforms/9dc6f97a-a490-4a27-9d72-3bfc7b41a4b1/400.jpeg"
+  },
+  "TH-DOC-IDFA-3457b552-5ee6-46e2-867e-1a74059c14eb": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:17+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/0048e2f8-8338-4695-9cfc-f52841f7b97b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/3457b552-5ee6-46e2-867e-1a74059c14eb/",
+    "url": "https://my.idfa.nl/image-transforms/0048e2f8-8338-4695-9cfc-f52841f7b97b/400.jpeg"
+  },
   "TH-DOC-IDFA-3476532e-80ba-4eaf-bbc0-1f1d8dbd8de1": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2273,6 +2857,66 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/34bfde5d-025a-4065-81e3-0df2a77b4320/",
     "url": "https://my.idfa.nl/image-transforms/bdbd29c8-aa02-47ae-add5-8057b732eee0/400.jpeg"
+  },
+  "TH-DOC-IDFA-34d44e48-0092-4d5e-abdf-d501b5247d6c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:19+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/12751ecf-60a7-4553-8b4e-8954add942ce/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/34d44e48-0092-4d5e-abdf-d501b5247d6c/",
+    "url": "https://my.idfa.nl/image-transforms/12751ecf-60a7-4553-8b4e-8954add942ce/400.jpeg"
+  },
+  "TH-DOC-IDFA-34fb01a5-d395-49f0-93b7-3c51428b0ae2": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:20+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/71c9fbbc-3e8a-4d88-b3b7-2915243c30a3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/34fb01a5-d395-49f0-93b7-3c51428b0ae2/",
+    "url": "https://my.idfa.nl/image-transforms/71c9fbbc-3e8a-4d88-b3b7-2915243c30a3/400.jpeg"
+  },
+  "TH-DOC-IDFA-35167690-7923-4c6a-b077-57fb82f8524a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:22+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f7d2b663-477f-40aa-83f6-8e5b8c950e99/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/35167690-7923-4c6a-b077-57fb82f8524a/",
+    "url": "https://my.idfa.nl/image-transforms/f7d2b663-477f-40aa-83f6-8e5b8c950e99/400.jpeg"
+  },
+  "TH-DOC-IDFA-35ddffbf-8593-419f-8ef7-dc440eaa3cff": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:24+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/358de63c-0f73-41d2-9a60-7d103c19a9f0/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/35ddffbf-8593-419f-8ef7-dc440eaa3cff/",
+    "url": "https://my.idfa.nl/image-transforms/358de63c-0f73-41d2-9a60-7d103c19a9f0/400.jpeg"
+  },
+  "TH-DOC-IDFA-36ed036a-4629-4007-9369-22b3986b14f7": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:26+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6f656285-bded-431d-8720-c041d70713cc/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/36ed036a-4629-4007-9369-22b3986b14f7/",
+    "url": "https://my.idfa.nl/image-transforms/6f656285-bded-431d-8720-c041d70713cc/400.jpeg"
   },
   "TH-DOC-IDFA-3a0d535c-6e39-4d41-97f7-db7ab68af1f1": {
     "kind": "idfa_archive_image",
@@ -2309,6 +2953,18 @@
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-3a879bbd-f271-4c6b-8c94-2dd27131f45b.webp"
   },
+  "TH-DOC-IDFA-3b94f1f9-10e7-4636-be20-45cec4efed9f": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:28+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/e5b1843e-16b4-420f-a17a-1d8d2a4ecd4f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/3b94f1f9-10e7-4636-be20-45cec4efed9f/",
+    "url": "https://my.idfa.nl/image-transforms/e5b1843e-16b4-420f-a17a-1d8d2a4ecd4f/400.jpeg"
+  },
   "TH-DOC-IDFA-3bd59fe3-ef04-433a-8509-0b3885f7555b": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2320,6 +2976,42 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/3bd59fe3-ef04-433a-8509-0b3885f7555b/",
     "url": "https://my.idfa.nl/image-transforms/9f1080fd-8312-4768-9768-cde766a3f576/400.jpeg"
+  },
+  "TH-DOC-IDFA-3c26cb76-89ad-4e92-ba9c-31d786684cf1": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:29+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/5071f399-0b97-4198-ab71-52371c886668/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/3c26cb76-89ad-4e92-ba9c-31d786684cf1/",
+    "url": "https://my.idfa.nl/image-transforms/5071f399-0b97-4198-ab71-52371c886668/400.jpeg"
+  },
+  "TH-DOC-IDFA-3c4af16f-51da-4f5d-af3f-cb7de167be44": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:31+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/543472f3-1d97-4c0c-9396-62bf61de30a7/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/3c4af16f-51da-4f5d-af3f-cb7de167be44/",
+    "url": "https://my.idfa.nl/image-transforms/543472f3-1d97-4c0c-9396-62bf61de30a7/400.jpeg"
+  },
+  "TH-DOC-IDFA-3d0b1c76-f441-433a-8fbe-bc996c81fd36": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:33+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/16353996-2ba8-4181-9efe-48859c15063c/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/3d0b1c76-f441-433a-8fbe-bc996c81fd36/",
+    "url": "https://my.idfa.nl/image-transforms/16353996-2ba8-4181-9efe-48859c15063c/400.jpeg"
   },
   "TH-DOC-IDFA-3f5005c9-982d-494a-ba55-a1b1686149ee": {
     "kind": "idfa_archive_image",
@@ -2333,6 +3025,42 @@
     "sourceUrl": "https://www.idfa.nl/en/film/3f5005c9-982d-494a-ba55-a1b1686149ee/",
     "url": "https://my.idfa.nl/image-transforms/d5d40e29-0ef2-4ce7-994b-51bf47540646/400.jpeg"
   },
+  "TH-DOC-IDFA-3f68932d-9ad3-4103-b230-7273b1a4e4c6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:35+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/e5bce69a-c1fc-47b4-ae85-2790c60e26b2/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/3f68932d-9ad3-4103-b230-7273b1a4e4c6/",
+    "url": "https://my.idfa.nl/image-transforms/e5bce69a-c1fc-47b4-ae85-2790c60e26b2/400.jpeg"
+  },
+  "TH-DOC-IDFA-3f6a099f-8fba-49a4-b52f-270050525e08": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:36+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/cc0a856b-0e0a-45af-b677-29cab8cb151c/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/3f6a099f-8fba-49a4-b52f-270050525e08/",
+    "url": "https://my.idfa.nl/image-transforms/cc0a856b-0e0a-45af-b677-29cab8cb151c/400.jpeg"
+  },
+  "TH-DOC-IDFA-4022a812-b26f-4217-91ed-e084cf74e861": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:38+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/e35bb69b-02f0-407c-8c9f-c0a9d9cf2ed7/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4022a812-b26f-4217-91ed-e084cf74e861/",
+    "url": "https://my.idfa.nl/image-transforms/e35bb69b-02f0-407c-8c9f-c0a9d9cf2ed7/400.jpeg"
+  },
   "TH-DOC-IDFA-40d4aea9-9a71-473c-ae17-66552cd5c81f": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2344,6 +3072,54 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/40d4aea9-9a71-473c-ae17-66552cd5c81f/",
     "url": "https://my.idfa.nl/image-transforms/815c1ea7-4e70-4825-90b5-29becf2d47c6/400.jpeg"
+  },
+  "TH-DOC-IDFA-4118954c-048a-4b3a-9480-1746d6227e53": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:40+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/71e00e04-6db3-4990-a2ee-5b34b8223064/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4118954c-048a-4b3a-9480-1746d6227e53/",
+    "url": "https://my.idfa.nl/image-transforms/71e00e04-6db3-4990-a2ee-5b34b8223064/400.jpeg"
+  },
+  "TH-DOC-IDFA-412a348d-b388-4257-bfb8-1c7b572af487": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:19:15+00:00",
+      "field": "__NEXT_DATA__.film.publications.favoriteImage",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/642005ad-b0dd-4972-bcb0-f9c491e2afeb/2500.webp",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/412a348d-b388-4257-bfb8-1c7b572af487/",
+    "url": "https://my.idfa.nl/image-transforms/642005ad-b0dd-4972-bcb0-f9c491e2afeb/400.webp"
+  },
+  "TH-DOC-IDFA-41ce0a17-880c-4b93-86ba-dd4e8b6551f5": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:43+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/dffee898-9939-4fd0-8b0f-14d81a566c02/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/41ce0a17-880c-4b93-86ba-dd4e8b6551f5/",
+    "url": "https://my.idfa.nl/image-transforms/dffee898-9939-4fd0-8b0f-14d81a566c02/400.jpeg"
+  },
+  "TH-DOC-IDFA-4243fb8f-26cf-4f77-a344-cd191937d1a4": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:44+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b9cb8e4a-87ac-40f5-ac11-411415ea8de5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4243fb8f-26cf-4f77-a344-cd191937d1a4/",
+    "url": "https://my.idfa.nl/image-transforms/b9cb8e4a-87ac-40f5-ac11-411415ea8de5/400.jpeg"
   },
   "TH-DOC-IDFA-42612eae-962f-4073-9fe9-282dc181ecbb": {
     "kind": "idfa_archive_image",
@@ -2369,6 +3145,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/429c29bc-bc55-49a3-b3fd-6c4447682751/",
     "url": "https://my.idfa.nl/image-transforms/8bff3113-1119-47af-ae35-fe9932823ce5/400.jpeg"
   },
+  "TH-DOC-IDFA-44c1dd5c-1c03-4394-bd15-46d26ca3dfa6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:47+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2fd467ed-22bf-49fb-8903-24435a007de6/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/44c1dd5c-1c03-4394-bd15-46d26ca3dfa6/",
+    "url": "https://my.idfa.nl/image-transforms/2fd467ed-22bf-49fb-8903-24435a007de6/400.jpeg"
+  },
   "TH-DOC-IDFA-44d1effc-4d18-476b-af98-312ca93b152d": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2381,6 +3169,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/44d1effc-4d18-476b-af98-312ca93b152d/",
     "url": "https://my.idfa.nl/image-transforms/969a623b-53d5-4c9e-9802-ac7c5ea57048/400.jpeg"
   },
+  "TH-DOC-IDFA-4564f227-7dc9-4e07-bd3e-6adde2d4dcc8": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:50+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d2267fca-0474-433c-b5bf-5aa41a1cd875/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4564f227-7dc9-4e07-bd3e-6adde2d4dcc8/",
+    "url": "https://my.idfa.nl/image-transforms/d2267fca-0474-433c-b5bf-5aa41a1cd875/400.jpeg"
+  },
+  "TH-DOC-IDFA-45c04822-1ebf-4392-aaa7-81b67897e367": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:50+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/1dae57bd-4732-4904-a822-dd78f75a9827/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/45c04822-1ebf-4392-aaa7-81b67897e367/",
+    "url": "https://my.idfa.nl/image-transforms/1dae57bd-4732-4904-a822-dd78f75a9827/400.jpeg"
+  },
   "TH-DOC-IDFA-4759805a-68ea-4e88-b1d5-ba1c40eff3d8": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2392,6 +3204,66 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/4759805a-68ea-4e88-b1d5-ba1c40eff3d8/",
     "url": "https://my.idfa.nl/image-transforms/3e9d8f05-1762-4743-a62e-1231ed4e4549/400.jpeg"
+  },
+  "TH-DOC-IDFA-48c9bfc6-802a-4b5b-91c5-47c0b3b9c457": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:54+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2168e378-a497-418e-8958-174e5e295224/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/48c9bfc6-802a-4b5b-91c5-47c0b3b9c457/",
+    "url": "https://my.idfa.nl/image-transforms/2168e378-a497-418e-8958-174e5e295224/400.jpeg"
+  },
+  "TH-DOC-IDFA-48ff6ac8-81de-4569-a232-e52bb548244d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:54+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/67cc5277-53b6-4cb4-b760-28b4a46a5cb1/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/48ff6ac8-81de-4569-a232-e52bb548244d/",
+    "url": "https://my.idfa.nl/image-transforms/67cc5277-53b6-4cb4-b760-28b4a46a5cb1/400.jpeg"
+  },
+  "TH-DOC-IDFA-4a8c1783-57ce-449c-a5e4-f9d7d2540f9e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:57+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/bee03a4a-acee-426e-8f1a-db463c5a0e9b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4a8c1783-57ce-449c-a5e4-f9d7d2540f9e/",
+    "url": "https://my.idfa.nl/image-transforms/bee03a4a-acee-426e-8f1a-db463c5a0e9b/400.jpeg"
+  },
+  "TH-DOC-IDFA-4b9c8742-6a40-4108-94cc-d19b2eca9447": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:10:58+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9a81bf91-8fef-4397-a3ad-641dbc3280ab/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4b9c8742-6a40-4108-94cc-d19b2eca9447/",
+    "url": "https://my.idfa.nl/image-transforms/9a81bf91-8fef-4397-a3ad-641dbc3280ab/400.jpeg"
+  },
+  "TH-DOC-IDFA-4c5e4370-fe2e-477d-819c-94457aee816d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:00+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d73fbf17-f435-49a9-a2fd-c673888b47e2/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4c5e4370-fe2e-477d-819c-94457aee816d/",
+    "url": "https://my.idfa.nl/image-transforms/d73fbf17-f435-49a9-a2fd-c673888b47e2/400.jpeg"
   },
   "TH-DOC-IDFA-4c62c61a-5d03-43f1-b3fd-1acc5fe74b2c": {
     "kind": "idfa_archive_image",
@@ -2416,6 +3288,42 @@
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-4c97ba3b-fad2-427f-b3db-ce6a8699b710.webp"
   },
+  "TH-DOC-IDFA-4d04f388-6d36-4bd1-80c9-8b7d405077ba": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:01+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f8a68553-ef55-45b1-8109-5db4fb6c4eb4/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4d04f388-6d36-4bd1-80c9-8b7d405077ba/",
+    "url": "https://my.idfa.nl/image-transforms/f8a68553-ef55-45b1-8109-5db4fb6c4eb4/400.jpeg"
+  },
+  "TH-DOC-IDFA-4d1f69ec-f583-416c-b1a9-c1f43aa886f5": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:04+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/34261127-e5ae-4909-86fe-1b4713b88d6e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4d1f69ec-f583-416c-b1a9-c1f43aa886f5/",
+    "url": "https://my.idfa.nl/image-transforms/34261127-e5ae-4909-86fe-1b4713b88d6e/400.jpeg"
+  },
+  "TH-DOC-IDFA-4e4bc68a-d3c5-4ba9-8487-20cbe9ba56b7": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:05+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/262662c7-1c19-4f76-a582-390c770c82b7/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4e4bc68a-d3c5-4ba9-8487-20cbe9ba56b7/",
+    "url": "https://my.idfa.nl/image-transforms/262662c7-1c19-4f76-a582-390c770c82b7/400.jpeg"
+  },
   "TH-DOC-IDFA-4e62037c-bee9-4082-b3cc-50b708e475e7": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2427,6 +3335,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/4e62037c-bee9-4082-b3cc-50b708e475e7/",
     "url": "https://my.idfa.nl/image-transforms/2663a6c6-6121-43c2-805d-8cf291d1fb9c/400.jpeg"
+  },
+  "TH-DOC-IDFA-4e9549f6-2dff-4af5-aa03-ae03850e4c0a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:07+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/cf5145bf-4ff6-4bf6-a807-890bbdd9317d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4e9549f6-2dff-4af5-aa03-ae03850e4c0a/",
+    "url": "https://my.idfa.nl/image-transforms/cf5145bf-4ff6-4bf6-a807-890bbdd9317d/400.jpeg"
   },
   "TH-DOC-IDFA-4ebe9d9c-9991-417b-bed8-2fbd050e893b": {
     "kind": "idfa_archive_image",
@@ -2440,6 +3360,126 @@
     "sourceUrl": "https://www.idfa.nl/en/film/4ebe9d9c-9991-417b-bed8-2fbd050e893b/",
     "url": "https://my.idfa.nl/image-transforms/4515c87a-a995-457d-b552-7f08e11ec5c6/400.jpeg"
   },
+  "TH-DOC-IDFA-4eedf8b0-f8e3-4d09-bf7d-e96308566e02": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:08+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f9ef87e1-714d-403b-9790-d3aa1f6fd71b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4eedf8b0-f8e3-4d09-bf7d-e96308566e02/",
+    "url": "https://my.idfa.nl/image-transforms/f9ef87e1-714d-403b-9790-d3aa1f6fd71b/400.jpeg"
+  },
+  "TH-DOC-IDFA-4f628a16-2b33-4869-b77d-fc022ce0bb86": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:11+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/56021475-8fcc-4639-957d-281c13a64005/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4f628a16-2b33-4869-b77d-fc022ce0bb86/",
+    "url": "https://my.idfa.nl/image-transforms/56021475-8fcc-4639-957d-281c13a64005/400.jpeg"
+  },
+  "TH-DOC-IDFA-4fceb7ee-6442-4c70-81c0-ff938635836d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:11+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/ac3fd55a-83e6-4674-b48b-3119033cc6a1/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/4fceb7ee-6442-4c70-81c0-ff938635836d/",
+    "url": "https://my.idfa.nl/image-transforms/ac3fd55a-83e6-4674-b48b-3119033cc6a1/400.jpeg"
+  },
+  "TH-DOC-IDFA-508158d3-6f8a-4065-ac63-71d48d605f6a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:14+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/fe81d8ba-9721-46d0-928d-c90815e143ed/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/508158d3-6f8a-4065-ac63-71d48d605f6a/",
+    "url": "https://my.idfa.nl/image-transforms/fe81d8ba-9721-46d0-928d-c90815e143ed/400.jpeg"
+  },
+  "TH-DOC-IDFA-508c5f0b-d488-4d9c-ab5d-c9c67e3e5500": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:15+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/4df47ecc-6eaf-4a42-9ac8-b6ca7d5125ab/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/508c5f0b-d488-4d9c-ab5d-c9c67e3e5500/",
+    "url": "https://my.idfa.nl/image-transforms/4df47ecc-6eaf-4a42-9ac8-b6ca7d5125ab/400.jpeg"
+  },
+  "TH-DOC-IDFA-50909445-51ed-4b63-9432-8f8911c12a15": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:18+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/318abf86-daf3-404f-967e-c64b64363497/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/50909445-51ed-4b63-9432-8f8911c12a15/",
+    "url": "https://my.idfa.nl/image-transforms/318abf86-daf3-404f-967e-c64b64363497/400.jpeg"
+  },
+  "TH-DOC-IDFA-521ebd67-111f-46d0-ad4c-0b9dc60110cf": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:18+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/a5ec7091-55b2-4b98-9b5e-a6a819731f3b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/521ebd67-111f-46d0-ad4c-0b9dc60110cf/",
+    "url": "https://my.idfa.nl/image-transforms/a5ec7091-55b2-4b98-9b5e-a6a819731f3b/400.jpeg"
+  },
+  "TH-DOC-IDFA-525d6d65-abf4-4688-9f70-a5abd84fd0b5": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:21+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/51a824bc-bc6f-4f76-b57d-9a66d4b3b7b5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/525d6d65-abf4-4688-9f70-a5abd84fd0b5/",
+    "url": "https://my.idfa.nl/image-transforms/51a824bc-bc6f-4f76-b57d-9a66d4b3b7b5/400.jpeg"
+  },
+  "TH-DOC-IDFA-52723bf1-5b68-4cfe-afc8-8e6d9b5e329c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:22+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/506d4e99-5e31-4153-a7db-090bff6b9845/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/52723bf1-5b68-4cfe-afc8-8e6d9b5e329c/",
+    "url": "https://my.idfa.nl/image-transforms/506d4e99-5e31-4153-a7db-090bff6b9845/400.jpeg"
+  },
+  "TH-DOC-IDFA-52e49e01-3648-44de-8164-4bd650c3f06e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:25+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/272e2900-013b-4407-8c8f-70b91296ab57/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/52e49e01-3648-44de-8164-4bd650c3f06e/",
+    "url": "https://my.idfa.nl/image-transforms/272e2900-013b-4407-8c8f-70b91296ab57/400.jpeg"
+  },
   "TH-DOC-IDFA-533b001a-3fa7-4783-a5c4-48555323c097": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2451,6 +3491,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/533b001a-3fa7-4783-a5c4-48555323c097/",
     "url": "https://my.idfa.nl/image-transforms/1fb833f8-3529-4b40-bb39-023f0ef65604/400.jpeg"
+  },
+  "TH-DOC-IDFA-53c45bc4-f393-4559-ad40-7ff81746b346": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:25+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7bd01e19-cfa7-42ba-8227-4d51effb24cd/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/53c45bc4-f393-4559-ad40-7ff81746b346/",
+    "url": "https://my.idfa.nl/image-transforms/7bd01e19-cfa7-42ba-8227-4d51effb24cd/400.jpeg"
   },
   "TH-DOC-IDFA-54f77f00-6462-4e24-8c1d-4edc1e67ddec": {
     "kind": "idfa_archive_image",
@@ -2464,6 +3516,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/54f77f00-6462-4e24-8c1d-4edc1e67ddec/",
     "url": "https://my.idfa.nl/image-transforms/55da1e69-30ec-4785-9186-58abff727b33/400.jpeg"
   },
+  "TH-DOC-IDFA-55221304-547e-476b-98a9-33f6da82b8fc": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:29+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/80e6912f-f4a7-494b-b296-72c32a36e568/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/55221304-547e-476b-98a9-33f6da82b8fc/",
+    "url": "https://my.idfa.nl/image-transforms/80e6912f-f4a7-494b-b296-72c32a36e568/400.jpeg"
+  },
+  "TH-DOC-IDFA-56c0c3ef-4463-483f-a2a2-500f664292fe": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:29+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f59e5f06-8edd-4190-86ee-94b49f5b50f5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/56c0c3ef-4463-483f-a2a2-500f664292fe/",
+    "url": "https://my.idfa.nl/image-transforms/f59e5f06-8edd-4190-86ee-94b49f5b50f5/400.jpeg"
+  },
   "TH-DOC-IDFA-58868856-15a7-4ce9-aefb-caaefc98354f": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2475,6 +3551,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/58868856-15a7-4ce9-aefb-caaefc98354f/",
     "url": "https://my.idfa.nl/image-transforms/30f9e4e1-4adf-471b-899e-ae866fb057c5/400.jpeg"
+  },
+  "TH-DOC-IDFA-593a98cd-2a8d-446a-b2b2-f88571614b01": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:32+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2531e954-f217-4370-adfb-882e8d76eea8/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/593a98cd-2a8d-446a-b2b2-f88571614b01/",
+    "url": "https://my.idfa.nl/image-transforms/2531e954-f217-4370-adfb-882e8d76eea8/400.jpeg"
   },
   "TH-DOC-IDFA-59a2b7ef-7347-4e91-a854-767937c84bd5": {
     "kind": "idfa_archive_image",
@@ -2488,6 +3576,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/59a2b7ef-7347-4e91-a854-767937c84bd5/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/8780e499-5fa4-426f-9a7f-96321bf26dfd/400.jpeg"
   },
+  "TH-DOC-IDFA-5a98fee7-a6a8-412c-8678-7c8c7141ddd1": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:32+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/84c638fd-38a3-4f59-966a-5839e06431bf/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/5a98fee7-a6a8-412c-8678-7c8c7141ddd1/",
+    "url": "https://my.idfa.nl/image-transforms/84c638fd-38a3-4f59-966a-5839e06431bf/400.jpeg"
+  },
   "TH-DOC-IDFA-5b7b7670-1269-4677-aea4-13415302deeb": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2500,6 +3600,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/5b7b7670-1269-4677-aea4-13415302deeb/",
     "url": "https://my.idfa.nl/image-transforms/7c76aa53-1094-4716-bd70-d8dd0ccb54fd/400.jpeg"
   },
+  "TH-DOC-IDFA-5c0f4bde-bb88-4c45-b02b-1bd9a41cad50": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:35+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d87b7354-897d-4f44-a655-2bb6a68531fe/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/5c0f4bde-bb88-4c45-b02b-1bd9a41cad50/",
+    "url": "https://my.idfa.nl/image-transforms/d87b7354-897d-4f44-a655-2bb6a68531fe/400.jpeg"
+  },
   "TH-DOC-IDFA-5d43c37e-0ee3-496f-9777-01e38b8080db": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2511,6 +3623,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/5d43c37e-0ee3-496f-9777-01e38b8080db/",
     "url": "https://my.idfa.nl/image-transforms/c717086e-4460-4025-868a-00479f64c753/400.jpeg"
+  },
+  "TH-DOC-IDFA-5e3fe14b-bece-4c42-8f98-da6c6725ab4b": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:36+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9a9d5112-29fc-47f4-8f39-383a59a7a8dc/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/5e3fe14b-bece-4c42-8f98-da6c6725ab4b/",
+    "url": "https://my.idfa.nl/image-transforms/9a9d5112-29fc-47f4-8f39-383a59a7a8dc/400.jpeg"
   },
   "TH-DOC-IDFA-5eab62ef-3802-4f31-9d38-71fb9f62d410": {
     "kind": "idfa_archive_image",
@@ -2560,6 +3684,54 @@
     "sourceUrl": "https://www.idfa.nl/en/film/6072847f-1f80-4a7c-91cc-b1bb55583e2a/",
     "url": "https://my.idfa.nl/image-transforms/af1b0002-0490-47bf-9017-34b6a9da1c2a/400.jpeg"
   },
+  "TH-DOC-IDFA-608e5be3-2436-47ea-a37f-11365a94b70e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:39+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/5dcdc6d6-5156-407d-bc7c-e8543c780703/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/608e5be3-2436-47ea-a37f-11365a94b70e/",
+    "url": "https://my.idfa.nl/image-transforms/5dcdc6d6-5156-407d-bc7c-e8543c780703/400.jpeg"
+  },
+  "TH-DOC-IDFA-609c7e73-58d2-4a7c-a29c-981a19a7ab68": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:40+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/5bd2e386-2ba9-4da4-a7f7-7d990b2e6e8d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/609c7e73-58d2-4a7c-a29c-981a19a7ab68/",
+    "url": "https://my.idfa.nl/image-transforms/5bd2e386-2ba9-4da4-a7f7-7d990b2e6e8d/400.jpeg"
+  },
+  "TH-DOC-IDFA-60b00d46-df80-40f2-8471-925f1c349c5b": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:42+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/4fe540c3-8d67-4255-84e7-97329446d0a2/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/60b00d46-df80-40f2-8471-925f1c349c5b/",
+    "url": "https://my.idfa.nl/image-transforms/4fe540c3-8d67-4255-84e7-97329446d0a2/400.jpeg"
+  },
+  "TH-DOC-IDFA-615a0c82-1b52-40bf-9e3b-edc01204b628": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:43+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/83ddbb4d-74b1-4f4f-9c20-5009efb63e85/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/615a0c82-1b52-40bf-9e3b-edc01204b628/",
+    "url": "https://my.idfa.nl/image-transforms/83ddbb4d-74b1-4f4f-9c20-5009efb63e85/400.jpeg"
+  },
   "TH-DOC-IDFA-6256a1d6-12fd-4a34-b585-4222d15d70f0": {
     "kind": "concept_poster",
     "provenance": {
@@ -2593,6 +3765,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/6489a535-203c-4a9e-ac91-b0aa97b25fd4/",
     "url": "https://my.idfa.nl/image-transforms/e418670c-0fbf-42ce-b4ea-f862844ffd45/400.jpeg"
+  },
+  "TH-DOC-IDFA-64bc736c-ef0f-4cd7-a945-68b3ef36a568": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:45+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/c37f3756-18fe-4e3e-8393-8ad199757ee7/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/64bc736c-ef0f-4cd7-a945-68b3ef36a568/",
+    "url": "https://my.idfa.nl/image-transforms/c37f3756-18fe-4e3e-8393-8ad199757ee7/400.jpeg"
   },
   "TH-DOC-IDFA-67412b0b-e00a-4b37-8309-0df42b9672c8": {
     "kind": "idfa_archive_image",
@@ -2630,6 +3814,66 @@
     "sourceUrl": "https://www.idfa.nl/en/film/67b9e93a-002f-4d01-a3e9-a6274f757d6d/",
     "url": "https://my.idfa.nl/image-transforms/53ccf00a-31d2-4f27-ba45-659e7b964797/400.jpeg"
   },
+  "TH-DOC-IDFA-6887aef5-6233-4659-b90d-24f22dbb18ac": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:46+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/df540c5f-4b14-4eb8-a072-08cf7f5af3ed/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/6887aef5-6233-4659-b90d-24f22dbb18ac/",
+    "url": "https://my.idfa.nl/image-transforms/df540c5f-4b14-4eb8-a072-08cf7f5af3ed/400.jpeg"
+  },
+  "TH-DOC-IDFA-68b37f6a-d4a9-49be-981f-186167f5ec35": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:49+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9487858d-10f9-4dc9-b421-947388d98be4/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/68b37f6a-d4a9-49be-981f-186167f5ec35/",
+    "url": "https://my.idfa.nl/image-transforms/9487858d-10f9-4dc9-b421-947388d98be4/400.jpeg"
+  },
+  "TH-DOC-IDFA-6f0afe95-aa32-41c1-8017-82fa68dbeac8": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:49+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/1b62b4db-f43b-4e24-88f3-fc238389020e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/6f0afe95-aa32-41c1-8017-82fa68dbeac8/",
+    "url": "https://my.idfa.nl/image-transforms/1b62b4db-f43b-4e24-88f3-fc238389020e/400.jpeg"
+  },
+  "TH-DOC-IDFA-7016343f-6e77-47b5-9a8a-a7929d76adb8": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:52+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/72df21e1-7d65-4d9d-aea8-4e2ef8f3b883/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/7016343f-6e77-47b5-9a8a-a7929d76adb8/",
+    "url": "https://my.idfa.nl/image-transforms/72df21e1-7d65-4d9d-aea8-4e2ef8f3b883/400.jpeg"
+  },
+  "TH-DOC-IDFA-70e6a613-73b0-4cb4-b689-4f84a9e2c29a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:53+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/db49704a-8f14-4752-8bf3-b00c0e847196/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/70e6a613-73b0-4cb4-b689-4f84a9e2c29a/",
+    "url": "https://my.idfa.nl/image-transforms/db49704a-8f14-4752-8bf3-b00c0e847196/400.jpeg"
+  },
   "TH-DOC-IDFA-70ed36ae-c20d-432f-a30c-d8fc8fcc60ed": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2641,6 +3885,54 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/70ed36ae-c20d-432f-a30c-d8fc8fcc60ed/",
     "url": "https://my.idfa.nl/image-transforms/31799442-3a3b-440f-8b6b-be4e68b77dd3/400.jpeg"
+  },
+  "TH-DOC-IDFA-71e7971b-4e25-44a2-a750-d83b1171cf43": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:56+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6a0068b3-7ef0-4fe3-ad94-37cc2b5d75c3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/71e7971b-4e25-44a2-a750-d83b1171cf43/",
+    "url": "https://my.idfa.nl/image-transforms/6a0068b3-7ef0-4fe3-ad94-37cc2b5d75c3/400.jpeg"
+  },
+  "TH-DOC-IDFA-727e3b55-1be6-49dc-81cf-6a5e8ac25d88": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:56+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/41777678-e182-462e-bbef-0b098f79cf60/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/727e3b55-1be6-49dc-81cf-6a5e8ac25d88/",
+    "url": "https://my.idfa.nl/image-transforms/41777678-e182-462e-bbef-0b098f79cf60/400.jpeg"
+  },
+  "TH-DOC-IDFA-73a37fbf-fa04-4b62-bb86-3cb9c1cb6537": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:11:59+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2e77fd4e-ed6a-4242-9c4e-2d412cc0193b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/73a37fbf-fa04-4b62-bb86-3cb9c1cb6537/",
+    "url": "https://my.idfa.nl/image-transforms/2e77fd4e-ed6a-4242-9c4e-2d412cc0193b/400.jpeg"
+  },
+  "TH-DOC-IDFA-74707b91-4d53-48dc-97e6-ca80a458ba5e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:00+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/0ac88ed1-0884-43e7-8e81-4fdcdce8fb18/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/74707b91-4d53-48dc-97e6-ca80a458ba5e/",
+    "url": "https://my.idfa.nl/image-transforms/0ac88ed1-0884-43e7-8e81-4fdcdce8fb18/400.jpeg"
   },
   "TH-DOC-IDFA-74f99965-ffde-4817-b771-fa53f43912c9": {
     "kind": "idfa_archive_image",
@@ -2678,6 +3970,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/77590ffb-340d-4cca-8503-26b65fcaceb8/",
     "url": "https://my.idfa.nl/image-transforms/7d248913-8495-4f81-b12e-904c1ead2dd4/400.jpeg"
   },
+  "TH-DOC-IDFA-779cabbd-2f93-4383-a9cc-2cc1e8a36c7a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:03+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/ffc114e1-e950-417c-8491-845d8d265cd3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/779cabbd-2f93-4383-a9cc-2cc1e8a36c7a/",
+    "url": "https://my.idfa.nl/image-transforms/ffc114e1-e950-417c-8491-845d8d265cd3/400.jpeg"
+  },
+  "TH-DOC-IDFA-77a17a19-0a09-4dc1-9523-9163199ca655": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:04+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/5c9e652e-5c07-41a1-bde0-1940191a4a4b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/77a17a19-0a09-4dc1-9523-9163199ca655/",
+    "url": "https://my.idfa.nl/image-transforms/5c9e652e-5c07-41a1-bde0-1940191a4a4b/400.jpeg"
+  },
   "TH-DOC-IDFA-77a501f6-6106-4126-89b7-1962b06249e7": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2689,6 +4005,30 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/77a501f6-6106-4126-89b7-1962b06249e7/",
     "url": "https://my.idfa.nl/image-transforms/8bc187bf-ae76-4b1e-87d1-efca821619dd/400.jpeg"
+  },
+  "TH-DOC-IDFA-77bfe79a-35d8-45b1-a9b5-ace125fd4abe": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:06+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b8627b1a-05ea-48c2-8741-fffaa975ce4a/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/77bfe79a-35d8-45b1-a9b5-ace125fd4abe/",
+    "url": "https://my.idfa.nl/image-transforms/b8627b1a-05ea-48c2-8741-fffaa975ce4a/400.jpeg"
+  },
+  "TH-DOC-IDFA-77d22f56-0159-4399-8207-63331ee340fe": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:07+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9f0883c4-6290-4215-8906-bfac70c6681e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/77d22f56-0159-4399-8207-63331ee340fe/",
+    "url": "https://my.idfa.nl/image-transforms/9f0883c4-6290-4215-8906-bfac70c6681e/400.jpeg"
   },
   "TH-DOC-IDFA-78648197-0ad3-4cd0-981b-96e018169dd9": {
     "kind": "idfa_archive_image",
@@ -2702,6 +4042,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/78648197-0ad3-4cd0-981b-96e018169dd9/",
     "url": "https://my.idfa.nl/image-transforms/b53ac8b1-ba31-4f87-8474-c3587277d681/400.jpeg"
   },
+  "TH-DOC-IDFA-78eb89f8-3752-41f3-a50d-9d01884785ad": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:10+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7fd24169-796c-4f8e-869e-e3fb6e6ba459/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/78eb89f8-3752-41f3-a50d-9d01884785ad/",
+    "url": "https://my.idfa.nl/image-transforms/7fd24169-796c-4f8e-869e-e3fb6e6ba459/400.jpeg"
+  },
   "TH-DOC-IDFA-792dd542-0433-48cb-b626-c6fe5df67545": {
     "kind": "concept_poster",
     "provenance": {
@@ -2712,6 +4064,78 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-792dd542-0433-48cb-b626-c6fe5df67545.webp"
+  },
+  "TH-DOC-IDFA-7a0594a5-0b68-4af3-a63a-98667cc91132": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:10+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/782848c5-6557-4deb-867d-6c436d42d480/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/7a0594a5-0b68-4af3-a63a-98667cc91132/",
+    "url": "https://my.idfa.nl/image-transforms/782848c5-6557-4deb-867d-6c436d42d480/400.jpeg"
+  },
+  "TH-DOC-IDFA-7b02c2fc-71ed-4eaa-9a3c-db77488f378b": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:19:17+00:00",
+      "field": "__NEXT_DATA__.film.publications.favoriteImage",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/30b80c65-ac9b-47a8-b3db-4efcf70d85b6/2500.webp",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/7b02c2fc-71ed-4eaa-9a3c-db77488f378b/",
+    "url": "https://my.idfa.nl/image-transforms/30b80c65-ac9b-47a8-b3db-4efcf70d85b6/400.webp"
+  },
+  "TH-DOC-IDFA-7b629805-8b60-496e-a459-d65c96a8840d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:14+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/963df10e-d294-4fdc-858a-0f0a77e73fd0/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/7b629805-8b60-496e-a459-d65c96a8840d/",
+    "url": "https://my.idfa.nl/image-transforms/963df10e-d294-4fdc-858a-0f0a77e73fd0/400.jpeg"
+  },
+  "TH-DOC-IDFA-7e1ba49f-083c-4934-bdd6-b2f0cbbc5edc": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:17+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/3d5ec8dc-d089-4a3f-8d3e-e5dd7417b10f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/7e1ba49f-083c-4934-bdd6-b2f0cbbc5edc/",
+    "url": "https://my.idfa.nl/image-transforms/3d5ec8dc-d089-4a3f-8d3e-e5dd7417b10f/400.jpeg"
+  },
+  "TH-DOC-IDFA-7e2fa069-d47b-4745-88d2-cb572524a435": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:18+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7362cac5-71f6-48d5-a73b-b5c323e4b9ac/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/7e2fa069-d47b-4745-88d2-cb572524a435/",
+    "url": "https://my.idfa.nl/image-transforms/7362cac5-71f6-48d5-a73b-b5c323e4b9ac/400.jpeg"
+  },
+  "TH-DOC-IDFA-7e5ab2bc-0b62-49f7-b09f-2d1bd8af813c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:21+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/35a4004e-0700-4f08-a6fa-6303bb4e55b6/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/7e5ab2bc-0b62-49f7-b09f-2d1bd8af813c/",
+    "url": "https://my.idfa.nl/image-transforms/35a4004e-0700-4f08-a6fa-6303bb4e55b6/400.jpeg"
   },
   "TH-DOC-IDFA-7f53d698-173e-4aec-97aa-7d793bca4dc6": {
     "kind": "idfa_archive_image",
@@ -2749,6 +4173,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/7fb48098-2538-4cb6-9207-b54d6b22f373/",
     "url": "https://my.idfa.nl/image-transforms/d250173b-48ee-421a-b92b-3f3048655e58/400.jpeg"
   },
+  "TH-DOC-IDFA-8079eb3a-b467-453b-b064-115e05e02e20": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:21+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/db35290e-3100-4f56-b7ae-9c6cfe19d7cd/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/8079eb3a-b467-453b-b064-115e05e02e20/",
+    "url": "https://my.idfa.nl/image-transforms/db35290e-3100-4f56-b7ae-9c6cfe19d7cd/400.jpeg"
+  },
+  "TH-DOC-IDFA-80d480fd-b1ce-44cd-be24-a8df862e0873": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:24+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/57e75c3f-daf9-4788-84c2-9be68cab1504/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/80d480fd-b1ce-44cd-be24-a8df862e0873/",
+    "url": "https://my.idfa.nl/image-transforms/57e75c3f-daf9-4788-84c2-9be68cab1504/400.jpeg"
+  },
   "TH-DOC-IDFA-814d9788-a4e1-4f8f-981b-b635a5f60540": {
     "kind": "concept_poster",
     "provenance": {
@@ -2759,6 +4207,42 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-814d9788-a4e1-4f8f-981b-b635a5f60540.webp"
+  },
+  "TH-DOC-IDFA-82600cfd-417c-4940-9307-47d7349bd437": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:24+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/26414edf-a632-428c-b3ec-23fac748b055/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/82600cfd-417c-4940-9307-47d7349bd437/",
+    "url": "https://my.idfa.nl/image-transforms/26414edf-a632-428c-b3ec-23fac748b055/400.jpeg"
+  },
+  "TH-DOC-IDFA-82880a53-1d32-4fbf-9650-95530a6b9538": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:27+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6f4334de-321d-48bc-bef1-5f61265e8d25/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/82880a53-1d32-4fbf-9650-95530a6b9538/",
+    "url": "https://my.idfa.nl/image-transforms/6f4334de-321d-48bc-bef1-5f61265e8d25/400.jpeg"
+  },
+  "TH-DOC-IDFA-837c2a7e-5d51-4621-a444-4a5d1e2e6222": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:28+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2478becd-d5a6-40ab-a94d-34f7d1094f53/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/837c2a7e-5d51-4621-a444-4a5d1e2e6222/",
+    "url": "https://my.idfa.nl/image-transforms/2478becd-d5a6-40ab-a94d-34f7d1094f53/400.jpeg"
   },
   "TH-DOC-IDFA-849a04c0-58fb-4df2-8281-8fe9b5acade1": {
     "kind": "idfa_archive_image",
@@ -2772,6 +4256,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/849a04c0-58fb-4df2-8281-8fe9b5acade1/",
     "url": "https://my.idfa.nl/image-transforms/c736547b-b86c-43a8-b0f5-d1f5ce461996/400.jpeg"
   },
+  "TH-DOC-IDFA-866ebb46-376a-422a-b11a-3fed9af57364": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:31+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/0bb4e647-2c3f-4f3f-bc5a-c5e81de032f3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/866ebb46-376a-422a-b11a-3fed9af57364/",
+    "url": "https://my.idfa.nl/image-transforms/0bb4e647-2c3f-4f3f-bc5a-c5e81de032f3/400.jpeg"
+  },
   "TH-DOC-IDFA-8741405c-dac8-47d0-a4f8-1dcdc2091997": {
     "kind": "concept_poster",
     "provenance": {
@@ -2782,6 +4278,54 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-8741405c-dac8-47d0-a4f8-1dcdc2091997.webp"
+  },
+  "TH-DOC-IDFA-8766cebc-f7fc-4928-84f3-fe9738459591": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:31+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/47b7d27b-d30c-445e-9cc8-5ac0226db38e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/8766cebc-f7fc-4928-84f3-fe9738459591/",
+    "url": "https://my.idfa.nl/image-transforms/47b7d27b-d30c-445e-9cc8-5ac0226db38e/400.jpeg"
+  },
+  "TH-DOC-IDFA-87c6117b-466b-4e46-94d6-55cf5369a0a4": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:35+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/fd396e29-e92a-4a48-829e-0c0741ccedb6/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/87c6117b-466b-4e46-94d6-55cf5369a0a4/",
+    "url": "https://my.idfa.nl/image-transforms/fd396e29-e92a-4a48-829e-0c0741ccedb6/400.jpeg"
+  },
+  "TH-DOC-IDFA-892cf7f8-232a-4f08-ac8e-6075dabb240c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:35+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/926d9626-2d4b-4ea9-8f0d-4fe10d43c96b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/892cf7f8-232a-4f08-ac8e-6075dabb240c/",
+    "url": "https://my.idfa.nl/image-transforms/926d9626-2d4b-4ea9-8f0d-4fe10d43c96b/400.jpeg"
+  },
+  "TH-DOC-IDFA-893fe5f5-f8a6-4ee4-9445-6710aa9f8d0a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:19:19+00:00",
+      "field": "__NEXT_DATA__.film.publications.favoriteImage",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9fb713a9-d694-41b6-a059-dc73fb13211b/2500.webp",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/893fe5f5-f8a6-4ee4-9445-6710aa9f8d0a/",
+    "url": "https://my.idfa.nl/image-transforms/9fb713a9-d694-41b6-a059-dc73fb13211b/400.webp"
   },
   "TH-DOC-IDFA-8942e7e1-634d-452d-96df-e0f3d302920c": {
     "kind": "idfa_archive_image",
@@ -2795,6 +4339,42 @@
     "sourceUrl": "https://www.idfa.nl/en/film/8942e7e1-634d-452d-96df-e0f3d302920c/",
     "url": "https://my.idfa.nl/image-transforms/d04d8be9-ce63-46d7-bcad-00cbbfba0724/400.jpeg"
   },
+  "TH-DOC-IDFA-8999decf-b09f-4f68-94d3-a6247fd5102b": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:39+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/78a659be-1d86-46fc-afd0-87bdad12b3c3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/8999decf-b09f-4f68-94d3-a6247fd5102b/",
+    "url": "https://my.idfa.nl/image-transforms/78a659be-1d86-46fc-afd0-87bdad12b3c3/400.jpeg"
+  },
+  "TH-DOC-IDFA-89f8dff7-69a8-44f6-8f27-8648c58f025e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:40+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/a5378528-499e-4806-8a71-4bb42ea6f7f8/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/89f8dff7-69a8-44f6-8f27-8648c58f025e/",
+    "url": "https://my.idfa.nl/image-transforms/a5378528-499e-4806-8a71-4bb42ea6f7f8/400.jpeg"
+  },
+  "TH-DOC-IDFA-8b89fab2-a18d-4f66-968b-1657fcc1279e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:42+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b113f70b-1aeb-4783-bcff-d5dff635e3a4/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/8b89fab2-a18d-4f66-968b-1657fcc1279e/",
+    "url": "https://my.idfa.nl/image-transforms/b113f70b-1aeb-4783-bcff-d5dff635e3a4/400.jpeg"
+  },
   "TH-DOC-IDFA-8b9f123f-8bb8-441d-a414-f3f44bb8c4f0": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2806,6 +4386,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/8b9f123f-8bb8-441d-a414-f3f44bb8c4f0/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/7c5c48f6-4f15-49af-b7ef-3d2fea8a9f86/400.jpeg"
+  },
+  "TH-DOC-IDFA-8cbd182d-853e-4c65-ab1c-e790a33d86a6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:44+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d667318d-4620-4410-abd8-934a676e244d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/8cbd182d-853e-4c65-ab1c-e790a33d86a6/",
+    "url": "https://my.idfa.nl/image-transforms/d667318d-4620-4410-abd8-934a676e244d/400.jpeg"
   },
   "TH-DOC-IDFA-8d919950-6c58-4d40-b410-b40203554d5c": {
     "kind": "idfa_archive_image",
@@ -2819,6 +4411,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/8d919950-6c58-4d40-b410-b40203554d5c/",
     "url": "https://my.idfa.nl/image-transforms/1da9bddf-79ed-4518-b4de-1e392ca2b46b/400.jpeg"
   },
+  "TH-DOC-IDFA-8dcbf102-23fe-4880-ab1e-d3a8ac4f467e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:45+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/abc8108e-d823-4859-bc66-62e6a4fb620f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/8dcbf102-23fe-4880-ab1e-d3a8ac4f467e/",
+    "url": "https://my.idfa.nl/image-transforms/abc8108e-d823-4859-bc66-62e6a4fb620f/400.jpeg"
+  },
   "TH-DOC-IDFA-8e37200f-d2b6-4416-9496-b3a24613c9b5": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2830,6 +4434,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/8e37200f-d2b6-4416-9496-b3a24613c9b5/",
     "url": "https://my.idfa.nl/image-transforms/15977015-b792-4179-9a9e-53bc8cb95339/400.jpeg"
+  },
+  "TH-DOC-IDFA-8f0927ce-b296-4c49-b386-f714c188f802": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:47+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6cf8f5e4-6e83-4656-be85-a70228314ffd/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/8f0927ce-b296-4c49-b386-f714c188f802/",
+    "url": "https://my.idfa.nl/image-transforms/6cf8f5e4-6e83-4656-be85-a70228314ffd/400.jpeg"
   },
   "TH-DOC-IDFA-8f9ea725-b676-4c10-a35a-d6fc7aa17a7a": {
     "kind": "idfa_archive_image",
@@ -2853,6 +4469,18 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-8fb26fb3-938c-47e4-b753-74ef1cce4665.webp"
+  },
+  "TH-DOC-IDFA-913b321c-6fd0-4d57-8f4e-f2579b1d266b": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:49+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d6188d1b-fa37-40de-b168-27a4a629585e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/913b321c-6fd0-4d57-8f4e-f2579b1d266b/",
+    "url": "https://my.idfa.nl/image-transforms/d6188d1b-fa37-40de-b168-27a4a629585e/400.jpeg"
   },
   "TH-DOC-IDFA-91ff9780-45ca-4064-b242-4a7e6fe4a650": {
     "kind": "idfa_archive_image",
@@ -2902,6 +4530,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/9440c482-4232-42c0-a1df-b85d0f2b998a/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/20c1924f-338f-44b1-88a9-a2e56699dd18/400.jpeg"
   },
+  "TH-DOC-IDFA-9455aa28-277f-42bd-a7d9-4cc5ad438cbd": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:50+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/a151ae7a-0741-4ec4-a312-394f29047bcf/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/9455aa28-277f-42bd-a7d9-4cc5ad438cbd/",
+    "url": "https://my.idfa.nl/image-transforms/a151ae7a-0741-4ec4-a312-394f29047bcf/400.jpeg"
+  },
   "TH-DOC-IDFA-94b85950-51ba-4f42-b93d-747a1fe08f45": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2913,6 +4553,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/94b85950-51ba-4f42-b93d-747a1fe08f45/",
     "url": "https://my.idfa.nl/image-transforms/b4be6421-b698-4bbe-b53d-5039ee01ef1d/400.jpeg"
+  },
+  "TH-DOC-IDFA-95e47425-355f-4100-82ae-e18c73d11f2a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:52+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2b475abc-cb33-4128-918c-bc47fa3b6cdf/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/95e47425-355f-4100-82ae-e18c73d11f2a/",
+    "url": "https://my.idfa.nl/image-transforms/2b475abc-cb33-4128-918c-bc47fa3b6cdf/400.jpeg"
   },
   "TH-DOC-IDFA-95f25480-4732-48dd-b9e7-cf1aae01a29a": {
     "kind": "idfa_archive_image",
@@ -2926,6 +4578,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/95f25480-4732-48dd-b9e7-cf1aae01a29a/",
     "url": "https://my.idfa.nl/image-transforms/0517818d-31a9-4561-9082-dce53bda9a2b/400.jpeg"
   },
+  "TH-DOC-IDFA-9624a713-470c-4ae9-a9b5-ca5098fa0987": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:54+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/c9e4b177-a3cb-41c7-85ca-18601f4d949e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/9624a713-470c-4ae9-a9b5-ca5098fa0987/",
+    "url": "https://my.idfa.nl/image-transforms/c9e4b177-a3cb-41c7-85ca-18601f4d949e/400.jpeg"
+  },
   "TH-DOC-IDFA-9644971d-1046-402f-9c0a-f64b54e3077f": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2937,6 +4601,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/9644971d-1046-402f-9c0a-f64b54e3077f/",
     "url": "https://my.idfa.nl/image-transforms/c813178f-a3e8-4d2d-9e03-0daaf7afc1d4/400.jpeg"
+  },
+  "TH-DOC-IDFA-979a332d-c638-4eba-9ad9-60aaee68efdf": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:56+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/af53c24d-596a-4b21-9dc6-394c29baa30b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/979a332d-c638-4eba-9ad9-60aaee68efdf/",
+    "url": "https://my.idfa.nl/image-transforms/af53c24d-596a-4b21-9dc6-394c29baa30b/400.jpeg"
   },
   "TH-DOC-IDFA-97cf3a1b-5e38-4c51-9f1b-8397887f25a3": {
     "kind": "idfa_archive_image",
@@ -2950,6 +4626,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/97cf3a1b-5e38-4c51-9f1b-8397887f25a3/",
     "url": "https://my.idfa.nl/image-transforms/5cb1c483-2843-4907-a12c-b1f022bce59f/400.jpeg"
   },
+  "TH-DOC-IDFA-97f513b7-a5c6-4055-a35b-964c9a66157d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:57+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6a54003f-3734-4036-93d5-1eeb563a14e3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/97f513b7-a5c6-4055-a35b-964c9a66157d/",
+    "url": "https://my.idfa.nl/image-transforms/6a54003f-3734-4036-93d5-1eeb563a14e3/400.jpeg"
+  },
   "TH-DOC-IDFA-9902d16e-319b-44f0-ac15-54bb64aedd30": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2962,6 +4650,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/9902d16e-319b-44f0-ac15-54bb64aedd30/",
     "url": "https://my.idfa.nl/image-transforms/12160b0e-f777-47be-8587-8e529dfd26d0/400.jpeg"
   },
+  "TH-DOC-IDFA-991c8d0a-be48-4dd3-a9b7-51244046f148": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:12:59+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/edd94171-e7e5-4414-89da-c2a23eab41c4/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/991c8d0a-be48-4dd3-a9b7-51244046f148/",
+    "url": "https://my.idfa.nl/image-transforms/edd94171-e7e5-4414-89da-c2a23eab41c4/400.jpeg"
+  },
   "TH-DOC-IDFA-997f9541-2705-452c-a4d1-fc19dc92cdeb": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2973,6 +4673,66 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/997f9541-2705-452c-a4d1-fc19dc92cdeb/",
     "url": "https://my.idfa.nl/image-transforms/de11cef4-353a-4ce8-9642-09e5e46e184f/400.jpeg"
+  },
+  "TH-DOC-IDFA-9aed0520-e41a-4b3b-9684-35b42eeec1d6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:19:20+00:00",
+      "field": "__NEXT_DATA__.film.publications.favoriteImage",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/0d79c7ee-2091-4c29-84f0-5aa160aa2e67/2500.webp",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/9aed0520-e41a-4b3b-9684-35b42eeec1d6/",
+    "url": "https://my.idfa.nl/image-transforms/0d79c7ee-2091-4c29-84f0-5aa160aa2e67/400.webp"
+  },
+  "TH-DOC-IDFA-9c1761b1-44ad-4a4b-8e9a-ee5bd5eea834": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:03+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9368a1a9-f983-425f-a70c-d0c2e1e62066/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/9c1761b1-44ad-4a4b-8e9a-ee5bd5eea834/",
+    "url": "https://my.idfa.nl/image-transforms/9368a1a9-f983-425f-a70c-d0c2e1e62066/400.jpeg"
+  },
+  "TH-DOC-IDFA-9c27585f-23da-4055-bb57-ec41a50d413c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:03+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9b22860a-9409-416c-9491-58b14e3d9f48/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/9c27585f-23da-4055-bb57-ec41a50d413c/",
+    "url": "https://my.idfa.nl/image-transforms/9b22860a-9409-416c-9491-58b14e3d9f48/400.jpeg"
+  },
+  "TH-DOC-IDFA-9d753a6d-4566-427b-b4e7-f497e0e547fb": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:06+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/06b0b74d-e71c-4962-8ab9-2950b752376e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/9d753a6d-4566-427b-b4e7-f497e0e547fb/",
+    "url": "https://my.idfa.nl/image-transforms/06b0b74d-e71c-4962-8ab9-2950b752376e/400.jpeg"
+  },
+  "TH-DOC-IDFA-9d8882ae-bff8-4337-82f7-a5ec2fbf4462": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:07+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6fec6625-f8c1-454e-a58f-ee4b8b837d96/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/9d8882ae-bff8-4337-82f7-a5ec2fbf4462/",
+    "url": "https://my.idfa.nl/image-transforms/6fec6625-f8c1-454e-a58f-ee4b8b837d96/400.jpeg"
   },
   "TH-DOC-IDFA-9f2ef45d-05fa-4e7c-b10c-330d433c09f9": {
     "kind": "idfa_archive_image",
@@ -2997,6 +4757,18 @@
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-a16d4756-9252-4976-ba41-745c68889958.webp"
   },
+  "TH-DOC-IDFA-a2da81b8-0267-4bdd-8049-1ef4aad1d09d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:10+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d0b8792f-6766-4e2e-ac64-0e0e1df6cd36/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/a2da81b8-0267-4bdd-8049-1ef4aad1d09d/",
+    "url": "https://my.idfa.nl/image-transforms/d0b8792f-6766-4e2e-ac64-0e0e1df6cd36/400.jpeg"
+  },
   "TH-DOC-IDFA-a3032841-6bc8-4360-ae46-032cabae9d05": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3009,6 +4781,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/a3032841-6bc8-4360-ae46-032cabae9d05/",
     "url": "https://my.idfa.nl/image-transforms/568d4d29-2196-49c6-b520-7bfc60c51419/400.jpeg"
   },
+  "TH-DOC-IDFA-a36f9524-2e4f-4e5c-aa50-2a5c5308078f": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:10+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b66f47cb-8989-4663-8de8-496fd8a54614/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/a36f9524-2e4f-4e5c-aa50-2a5c5308078f/",
+    "url": "https://my.idfa.nl/image-transforms/b66f47cb-8989-4663-8de8-496fd8a54614/400.jpeg"
+  },
+  "TH-DOC-IDFA-a3bca610-0910-4874-b70b-617ca2ba40dc": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:13+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/e920314d-f411-4a2b-bd24-aab50fb6eaf1/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/a3bca610-0910-4874-b70b-617ca2ba40dc/",
+    "url": "https://my.idfa.nl/image-transforms/e920314d-f411-4a2b-bd24-aab50fb6eaf1/400.jpeg"
+  },
   "TH-DOC-IDFA-a3c38cd2-c9a1-4a39-a2fb-77f67af49f12": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3020,6 +4816,42 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/a3c38cd2-c9a1-4a39-a2fb-77f67af49f12/",
     "url": "https://my.idfa.nl/image-transforms/481060c9-ccbe-443e-a21b-6f2b636ca4d5/400.jpeg"
+  },
+  "TH-DOC-IDFA-a403438e-4c8c-4201-ae78-0ab6b6274210": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:14+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/37bb2b3f-7ac6-4f44-9f97-21d5d1a157ed/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/a403438e-4c8c-4201-ae78-0ab6b6274210/",
+    "url": "https://my.idfa.nl/image-transforms/37bb2b3f-7ac6-4f44-9f97-21d5d1a157ed/400.jpeg"
+  },
+  "TH-DOC-IDFA-a5756269-b3e1-4f48-8a8f-5e085ab08df0": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:16+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f0fb284a-9cca-4db5-86f4-52de6d54644b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/a5756269-b3e1-4f48-8a8f-5e085ab08df0/",
+    "url": "https://my.idfa.nl/image-transforms/f0fb284a-9cca-4db5-86f4-52de6d54644b/400.jpeg"
+  },
+  "TH-DOC-IDFA-a60a4acf-e04e-4dd0-9ec4-a82b99ac51b9": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:17+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/055ddc27-8bad-4d36-a7f3-57780177d036/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/a60a4acf-e04e-4dd0-9ec4-a82b99ac51b9/",
+    "url": "https://my.idfa.nl/image-transforms/055ddc27-8bad-4d36-a7f3-57780177d036/400.jpeg"
   },
   "TH-DOC-IDFA-a7021ecb-b26a-4595-ab81-3f04e22224b1": {
     "kind": "idfa_archive_image",
@@ -3045,6 +4877,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/a711e59d-07a0-4952-a603-6c05fc9dddad/",
     "url": "https://my.idfa.nl/image-transforms/e5eb3d52-baa4-4259-a625-867c7757fb74/400.jpeg"
   },
+  "TH-DOC-IDFA-a7eaf307-0385-4ccc-90c4-38e95d7ca6b1": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:20+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2d578713-774f-4e06-a052-7626bde82d74/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/a7eaf307-0385-4ccc-90c4-38e95d7ca6b1/",
+    "url": "https://my.idfa.nl/image-transforms/2d578713-774f-4e06-a052-7626bde82d74/400.jpeg"
+  },
   "TH-DOC-IDFA-a9747f4a-b313-4c9b-b6ce-a7139d6de6c2": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3056,6 +4900,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/a9747f4a-b313-4c9b-b6ce-a7139d6de6c2/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/b75ea21a-a380-4cd3-8523-e2c73b499609/400.jpeg"
+  },
+  "TH-DOC-IDFA-aa69b2f6-efcb-4a8d-8f43-42c3b4e47ece": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:21+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/311c20fc-f32a-48e2-9737-3d4de1c53959/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/aa69b2f6-efcb-4a8d-8f43-42c3b4e47ece/",
+    "url": "https://my.idfa.nl/image-transforms/311c20fc-f32a-48e2-9737-3d4de1c53959/400.jpeg"
   },
   "TH-DOC-IDFA-ac0ac889-130d-4056-8b32-1e83bc4084a8": {
     "kind": "idfa_archive_image",
@@ -3069,6 +4925,54 @@
     "sourceUrl": "https://www.idfa.nl/en/film/ac0ac889-130d-4056-8b32-1e83bc4084a8/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/50b66c84-5c53-488d-b81f-4e2d545a8a22/400.jpeg"
   },
+  "TH-DOC-IDFA-acf0ded2-2183-4be6-b854-cb77f00ebb74": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:23+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2703b705-65db-4662-978f-fd66f8a9da72/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/acf0ded2-2183-4be6-b854-cb77f00ebb74/",
+    "url": "https://my.idfa.nl/image-transforms/2703b705-65db-4662-978f-fd66f8a9da72/400.jpeg"
+  },
+  "TH-DOC-IDFA-ad38d355-674f-4d48-87be-ff0fe0bdb98d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:24+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b7592219-287c-4c16-ab23-368603933ef5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/ad38d355-674f-4d48-87be-ff0fe0bdb98d/",
+    "url": "https://my.idfa.nl/image-transforms/b7592219-287c-4c16-ab23-368603933ef5/400.jpeg"
+  },
+  "TH-DOC-IDFA-ad9dfd5c-f1ca-4e42-a132-006bcb688f19": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:27+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7693017d-6fa2-4e52-94c2-20fd5d7415f3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/ad9dfd5c-f1ca-4e42-a132-006bcb688f19/",
+    "url": "https://my.idfa.nl/image-transforms/7693017d-6fa2-4e52-94c2-20fd5d7415f3/400.jpeg"
+  },
+  "TH-DOC-IDFA-adf6c00f-a98e-4e95-b8a3-b5af1419505f": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:27+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2c234628-c739-46fa-8f80-fe6b4839b5cf/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/adf6c00f-a98e-4e95-b8a3-b5af1419505f/",
+    "url": "https://my.idfa.nl/image-transforms/2c234628-c739-46fa-8f80-fe6b4839b5cf/400.jpeg"
+  },
   "TH-DOC-IDFA-ae94a75e-94e6-4942-b201-8341885bc721": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3080,6 +4984,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/ae94a75e-94e6-4942-b201-8341885bc721/",
     "url": "https://my.idfa.nl/image-transforms/5af863a1-484a-4cd4-a8c3-96dfb5d88778/400.jpeg"
+  },
+  "TH-DOC-IDFA-aec577c3-b2cb-49af-9fbc-c85afc1c6aee": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:30+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/01a886a8-24a2-49ec-9728-13bfda5bb4a3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/aec577c3-b2cb-49af-9fbc-c85afc1c6aee/",
+    "url": "https://my.idfa.nl/image-transforms/01a886a8-24a2-49ec-9728-13bfda5bb4a3/400.jpeg"
   },
   "TH-DOC-IDFA-aef6dc70-033b-48f8-a734-dbbd70250722": {
     "kind": "idfa_archive_image",
@@ -3104,6 +5020,30 @@
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-aefa10cf-8546-4fc3-87e9-a46204bca03c.webp"
   },
+  "TH-DOC-IDFA-afbd13c4-2fdb-4394-9188-cf5436e0b7ef": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:31+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9d3f77b8-76f8-4bcd-90ac-98302003dded/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/afbd13c4-2fdb-4394-9188-cf5436e0b7ef/",
+    "url": "https://my.idfa.nl/image-transforms/9d3f77b8-76f8-4bcd-90ac-98302003dded/400.jpeg"
+  },
+  "TH-DOC-IDFA-b09fdb0f-c9d9-4349-86ed-a5d36c8062c5": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:34+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f1bbe39c-5ea5-4c60-a737-e463884c07f2/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/b09fdb0f-c9d9-4349-86ed-a5d36c8062c5/",
+    "url": "https://my.idfa.nl/image-transforms/f1bbe39c-5ea5-4c60-a737-e463884c07f2/400.jpeg"
+  },
   "TH-DOC-IDFA-b1b69cbb-795c-4161-ac35-a975be067f56": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3115,6 +5055,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/b1b69cbb-795c-4161-ac35-a975be067f56/",
     "url": "https://my.idfa.nl/image-transforms/84f9e4f0-98e5-45bb-98d9-5f2eac9a386f/400.jpeg"
+  },
+  "TH-DOC-IDFA-b3579b06-d8e8-406b-a3f7-0cb2da5fc923": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:34+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7a1bc224-013a-4adf-9ba4-feb10b747e5d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/b3579b06-d8e8-406b-a3f7-0cb2da5fc923/",
+    "url": "https://my.idfa.nl/image-transforms/7a1bc224-013a-4adf-9ba4-feb10b747e5d/400.jpeg"
   },
   "TH-DOC-IDFA-b3f166e1-90af-49db-8c8e-78b7d110b603": {
     "kind": "idfa_archive_image",
@@ -3128,6 +5080,46 @@
     "sourceUrl": "https://www.idfa.nl/en/film/b3f166e1-90af-49db-8c8e-78b7d110b603/",
     "url": "https://my.idfa.nl/image-transforms/ab9bb39f-e7f3-4e42-811e-2ebb465c0679/400.jpeg"
   },
+  "TH-DOC-IDFA-b44c4543-7685-4983-ac80-bf610de2a269": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "f7efff2d5950417f2a538e9d7a6b44a1669887d8b8d8e370ec326d314fcff28f",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/b44c4543-7685-4983-ac80-bf610de2a269/",
+      "generatedAtUtc": "2026-12-07T09:28:36+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "e5b277967e7f16579d21ebf5bb5243e3f36735d9ae4ed1c6bdc753a80ce53a14",
+      "sourcePngSha256": "32a6aa6f42c5ca54e8e1a6195e595bb5b9795e0017709f098d0622b999705154",
+      "visualBasis": "IDFA describes a 2015 film constructed from news photographs around the Middle East peace process."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/b44c4543-7685-4983-ac80-bf610de2a269/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-b44c4543-7685-4983-ac80-bf610de2a269.webp"
+  },
+  "TH-DOC-IDFA-b44d71fe-45aa-4ec3-b21d-43d19c0a8a76": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:38+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/45d135fa-b123-43f0-bc56-c74b5e31dfff/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/b44d71fe-45aa-4ec3-b21d-43d19c0a8a76/",
+    "url": "https://my.idfa.nl/image-transforms/45d135fa-b123-43f0-bc56-c74b5e31dfff/400.jpeg"
+  },
+  "TH-DOC-IDFA-b4f08dac-a409-4d6e-b412-5aab3fba6f39": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:40+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f88a3b53-dbea-4f8b-825f-675b151e1106/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/b4f08dac-a409-4d6e-b412-5aab3fba6f39/",
+    "url": "https://my.idfa.nl/image-transforms/f88a3b53-dbea-4f8b-825f-675b151e1106/400.jpeg"
+  },
   "TH-DOC-IDFA-b5e5eef7-0177-43ed-b6ad-d6d6196bd892": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3139,6 +5131,58 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/b5e5eef7-0177-43ed-b6ad-d6d6196bd892/",
     "url": "https://my.idfa.nl/image-transforms/2b32d926-648c-4fc2-9c9d-8233c019b0e6/400.jpeg"
+  },
+  "TH-DOC-IDFA-b5ff036f-3db1-4d1b-ad63-1cd3e75c02d9": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:43+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b1323e20-3bbf-4201-9324-491dc3d2eb5d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/b5ff036f-3db1-4d1b-ad63-1cd3e75c02d9/",
+    "url": "https://my.idfa.nl/image-transforms/b1323e20-3bbf-4201-9324-491dc3d2eb5d/400.jpeg"
+  },
+  "TH-DOC-IDFA-b65cd9ea-ce3c-4975-800a-ff59d5e70792": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:44+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f1484de0-58f8-45f6-8663-4fd2638bbe17/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/b65cd9ea-ce3c-4975-800a-ff59d5e70792/",
+    "url": "https://my.idfa.nl/image-transforms/f1484de0-58f8-45f6-8663-4fd2638bbe17/400.jpeg"
+  },
+  "TH-DOC-IDFA-b6d1317e-d7c5-4716-8534-26ca68280b97": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:46+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/5f43b6ea-89b5-4d7c-8056-2065a9d90345/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/b6d1317e-d7c5-4716-8534-26ca68280b97/",
+    "url": "https://my.idfa.nl/image-transforms/5f43b6ea-89b5-4d7c-8056-2065a9d90345/400.jpeg"
+  },
+  "TH-DOC-IDFA-b839256a-0542-4ba5-93d2-8e01ff31642f": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "80d1afacbc5c6f230bfc8b1bb07a397abde9f48d1d9aa456472bb074881cd3ce",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/b839256a-0542-4ba5-93d2-8e01ff31642f/",
+      "generatedAtUtc": "2026-12-07T09:28:46+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "980b462bdc3b1ad4441b70e97b32fd523d86c95ca119ae0f17b4c3f00d59fce3",
+      "sourcePngSha256": "4375d18a814027b1943200050f51abd669bca5e6e8d488496b91693d09f6d7e8",
+      "visualBasis": "IDFA describes a 2015 Spanish film built from family home videos and the story of an ill sister; avoid portraying an identifiable patient."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/b839256a-0542-4ba5-93d2-8e01ff31642f/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-b839256a-0542-4ba5-93d2-8e01ff31642f.webp"
   },
   "TH-DOC-IDFA-b84328d7-3c20-4db5-b062-668347078c71": {
     "kind": "idfa_archive_image",
@@ -3164,6 +5208,90 @@
     "sourceUrl": "https://www.idfa.nl/en/film/b84c201a-b091-404f-b102-b2e2a7ed9aff/",
     "url": "https://my.idfa.nl/image-transforms/462d5d72-55cb-44c9-b6ed-7fdfb5f163e6/400.jpeg"
   },
+  "TH-DOC-IDFA-b857dd88-2afd-4be4-8de6-d03cbb528ab8": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:49+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7fcb6125-7d7e-4875-a390-74fa6d0e64d8/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/b857dd88-2afd-4be4-8de6-d03cbb528ab8/",
+    "url": "https://my.idfa.nl/image-transforms/7fcb6125-7d7e-4875-a390-74fa6d0e64d8/400.jpeg"
+  },
+  "TH-DOC-IDFA-baf768c4-6bc6-4aaf-92ad-955006bb18fd": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:52+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/3472e6ab-bd84-49be-ac33-6f0408aaf713/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/baf768c4-6bc6-4aaf-92ad-955006bb18fd/",
+    "url": "https://my.idfa.nl/image-transforms/3472e6ab-bd84-49be-ac33-6f0408aaf713/400.jpeg"
+  },
+  "TH-DOC-IDFA-bbd95012-8f1f-47f7-b7e0-c3318c904f9b": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:53+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/22da6b2e-4eef-4ba8-b583-f3f59068181d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/bbd95012-8f1f-47f7-b7e0-c3318c904f9b/",
+    "url": "https://my.idfa.nl/image-transforms/22da6b2e-4eef-4ba8-b583-f3f59068181d/400.jpeg"
+  },
+  "TH-DOC-IDFA-bc5213d6-f236-4a02-b556-e0f6a7b81b4d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:56+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/74614b43-ae06-4529-b4f7-239acbf6699b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/bc5213d6-f236-4a02-b556-e0f6a7b81b4d/",
+    "url": "https://my.idfa.nl/image-transforms/74614b43-ae06-4529-b4f7-239acbf6699b/400.jpeg"
+  },
+  "TH-DOC-IDFA-bd9b5c0a-e7af-4ee3-9edf-2687d5092a26": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:56+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/bb7ff094-897f-4bc5-8343-84e5701934ee/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/bd9b5c0a-e7af-4ee3-9edf-2687d5092a26/",
+    "url": "https://my.idfa.nl/image-transforms/bb7ff094-897f-4bc5-8343-84e5701934ee/400.jpeg"
+  },
+  "TH-DOC-IDFA-bdf07653-46d2-4a7f-b7a3-47615d660a9f": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:13:59+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/ccb47aec-bf08-415e-9bda-5fccb37561e7/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/bdf07653-46d2-4a7f-b7a3-47615d660a9f/",
+    "url": "https://my.idfa.nl/image-transforms/ccb47aec-bf08-415e-9bda-5fccb37561e7/400.jpeg"
+  },
+  "TH-DOC-IDFA-be2f3433-20fb-48f9-bfe1-852202a38c14": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:00+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/43b7ca63-9c9a-4cb4-b3d0-a496c94414e0/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/be2f3433-20fb-48f9-bfe1-852202a38c14/",
+    "url": "https://my.idfa.nl/image-transforms/43b7ca63-9c9a-4cb4-b3d0-a496c94414e0/400.jpeg"
+  },
   "TH-DOC-IDFA-be2fb98e-dd5f-4156-b3d0-cc55904a2915": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3187,6 +5315,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/beb5fbb2-80b6-4c2b-be18-4542addbd227/",
     "url": "https://my.idfa.nl/image-transforms/3ed7bc34-422c-4782-a3d9-af556d01697e/400.jpeg"
+  },
+  "TH-DOC-IDFA-bf0f8da3-1c68-4a0f-bc4c-36ffa2f7736c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:02+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/bdd828e3-ee02-4a0c-a685-a73d76545bd2/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/bf0f8da3-1c68-4a0f-bc4c-36ffa2f7736c/",
+    "url": "https://my.idfa.nl/image-transforms/bdd828e3-ee02-4a0c-a685-a73d76545bd2/400.jpeg"
   },
   "TH-DOC-IDFA-bf78d6fb-f5e5-4419-beb4-6e9060e35726": {
     "kind": "idfa_archive_image",
@@ -3212,6 +5352,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/c0781cf1-ed95-4081-a06c-97baa76c529e/",
     "url": "https://my.idfa.nl/image-transforms/36abbd5e-bdc9-4d52-aba8-179de42d794d/400.jpeg"
   },
+  "TH-DOC-IDFA-c11cada4-9e7f-4753-b259-c5c05146d3f9": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:03+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b205a840-c023-41ac-92f1-b233706941a6/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/c11cada4-9e7f-4753-b259-c5c05146d3f9/",
+    "url": "https://my.idfa.nl/image-transforms/b205a840-c023-41ac-92f1-b233706941a6/400.jpeg"
+  },
+  "TH-DOC-IDFA-c37fea6d-94a4-46b7-aa30-e9eb0ec493e0": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:06+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/258b5ccd-937d-47f3-bf7f-56a7841a3fc5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/c37fea6d-94a4-46b7-aa30-e9eb0ec493e0/",
+    "url": "https://my.idfa.nl/image-transforms/258b5ccd-937d-47f3-bf7f-56a7841a3fc5/400.jpeg"
+  },
   "TH-DOC-IDFA-c38d10b1-0c36-48a9-8763-99eacba5b2e8": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3223,6 +5387,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/c38d10b1-0c36-48a9-8763-99eacba5b2e8/",
     "url": "https://my.idfa.nl/image-transforms/c3f1f752-59b8-4847-98ae-04d6235245ca/400.jpeg"
+  },
+  "TH-DOC-IDFA-c3c0c98a-6811-41b0-8495-2947db1d8fae": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:06+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/fb94152d-7be9-4586-8adf-a5bf9b63f891/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/c3c0c98a-6811-41b0-8495-2947db1d8fae/",
+    "url": "https://my.idfa.nl/image-transforms/fb94152d-7be9-4586-8adf-a5bf9b63f891/400.jpeg"
   },
   "TH-DOC-IDFA-c5ad7d34-17af-4cb7-8013-6dfc4efd0980": {
     "kind": "idfa_archive_image",
@@ -3236,6 +5412,78 @@
     "sourceUrl": "https://www.idfa.nl/en/film/c5ad7d34-17af-4cb7-8013-6dfc4efd0980/",
     "url": "https://my.idfa.nl/image-transforms/abb278cc-cd20-461e-9028-1271b4bc4722/400.jpeg"
   },
+  "TH-DOC-IDFA-c7601fa3-0e49-4687-8292-1ba43a09648c": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:09+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/afbb412d-305a-4d44-95ec-340434bdf2db/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/c7601fa3-0e49-4687-8292-1ba43a09648c/",
+    "url": "https://my.idfa.nl/image-transforms/afbb412d-305a-4d44-95ec-340434bdf2db/400.jpeg"
+  },
+  "TH-DOC-IDFA-c7d91fd9-190d-43ac-9897-6c88fefaf96e": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:10+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/14901f4e-b431-44dd-96eb-26f892f5344b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/c7d91fd9-190d-43ac-9897-6c88fefaf96e/",
+    "url": "https://my.idfa.nl/image-transforms/14901f4e-b431-44dd-96eb-26f892f5344b/400.jpeg"
+  },
+  "TH-DOC-IDFA-c81a3d5a-ad24-468d-a109-89dad67390e0": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:13+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/2addc65c-228f-4950-ace2-518e6623c3f5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/c81a3d5a-ad24-468d-a109-89dad67390e0/",
+    "url": "https://my.idfa.nl/image-transforms/2addc65c-228f-4950-ace2-518e6623c3f5/400.jpeg"
+  },
+  "TH-DOC-IDFA-ca03931f-ed22-4612-88fd-1922d3803d22": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:13+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d48eab7e-1d8d-47c5-aaba-fd25f13ea62d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/ca03931f-ed22-4612-88fd-1922d3803d22/",
+    "url": "https://my.idfa.nl/image-transforms/d48eab7e-1d8d-47c5-aaba-fd25f13ea62d/400.jpeg"
+  },
+  "TH-DOC-IDFA-cab86caa-840f-4642-8ced-12e42b780a76": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:16+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/9f504656-4f08-43c7-85b1-094312a883d6/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/cab86caa-840f-4642-8ced-12e42b780a76/",
+    "url": "https://my.idfa.nl/image-transforms/9f504656-4f08-43c7-85b1-094312a883d6/400.jpeg"
+  },
+  "TH-DOC-IDFA-cb0e60ff-d05a-4ff2-ab88-1f05b7174b49": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:16+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/49cdc782-6b2a-4ab3-a479-1f12ab97b409/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/cb0e60ff-d05a-4ff2-ab88-1f05b7174b49/",
+    "url": "https://my.idfa.nl/image-transforms/49cdc782-6b2a-4ab3-a479-1f12ab97b409/400.jpeg"
+  },
   "TH-DOC-IDFA-cb8052ee-4683-46ea-9e57-89a188560522": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3248,6 +5496,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/cb8052ee-4683-46ea-9e57-89a188560522/",
     "url": "https://my.idfa.nl/image-transforms/e675faf5-062f-4b2d-961d-02f692dc25ab/400.jpeg"
   },
+  "TH-DOC-IDFA-cc492514-56fe-410b-99eb-3805df3db8ad": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:19+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f5870a9c-54fa-44b1-a88f-594e9e43ee97/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/cc492514-56fe-410b-99eb-3805df3db8ad/",
+    "url": "https://my.idfa.nl/image-transforms/f5870a9c-54fa-44b1-a88f-594e9e43ee97/400.jpeg"
+  },
+  "TH-DOC-IDFA-cc8045a4-c181-4ff8-bf62-6f6a953e89d8": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:20+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f03744bd-debf-44af-87dc-c472eaca6bd5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/cc8045a4-c181-4ff8-bf62-6f6a953e89d8/",
+    "url": "https://my.idfa.nl/image-transforms/f03744bd-debf-44af-87dc-c472eaca6bd5/400.jpeg"
+  },
   "TH-DOC-IDFA-cc9ef5fe-806a-4dfb-a330-9a34c8fb213a": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3259,6 +5531,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/cc9ef5fe-806a-4dfb-a330-9a34c8fb213a/",
     "url": "https://my.idfa.nl/image-transforms/a68457e6-3bec-49e9-bedb-ed1c61bb4aa4/400.jpeg"
+  },
+  "TH-DOC-IDFA-ce8725fb-bb74-450e-a171-504c57777b30": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:23+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b822569f-0362-438f-ba25-f975a634b091/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/ce8725fb-bb74-450e-a171-504c57777b30/",
+    "url": "https://my.idfa.nl/image-transforms/b822569f-0362-438f-ba25-f975a634b091/400.jpeg"
   },
   "TH-DOC-IDFA-ceb949e1-8185-4307-a031-4fd014b8cedd": {
     "kind": "idfa_archive_image",
@@ -3283,6 +5567,30 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/ced81d50-c50d-408d-b0aa-2f28b97c1a68/",
     "url": "https://my.idfa.nl/image-transforms/f8750343-3308-4172-b2f7-fa7cb04f0444/400.jpeg"
+  },
+  "TH-DOC-IDFA-d08d75f0-b88b-4961-9725-231e55746811": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:26+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/a215e0db-213b-4e9b-96dd-baaca91affb0/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/d08d75f0-b88b-4961-9725-231e55746811/",
+    "url": "https://my.idfa.nl/image-transforms/a215e0db-213b-4e9b-96dd-baaca91affb0/400.jpeg"
+  },
+  "TH-DOC-IDFA-d0ec296a-838c-4f6f-93ed-e14df9b8a871": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:26+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/8517927e-42d6-4897-8fb3-d92cb87e99e5/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/d0ec296a-838c-4f6f-93ed-e14df9b8a871/",
+    "url": "https://my.idfa.nl/image-transforms/8517927e-42d6-4897-8fb3-d92cb87e99e5/400.jpeg"
   },
   "TH-DOC-IDFA-d12651a6-0b20-4841-9174-f8b301d590c3": {
     "kind": "idfa_archive_image",
@@ -3367,6 +5675,54 @@
     "sourceUrl": "https://www.idfa.nl/en/film/d5846a8d-1e24-48aa-bb71-4af2381dfda7/",
     "url": "https://my.idfa.nl/image-transforms/f4478de6-ae3a-4061-8303-e9affc5f99c6/400.jpeg"
   },
+  "TH-DOC-IDFA-d5bc3766-de6e-4866-a231-8706e96775f4": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:29+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/ae4090ac-7dba-4266-9fb5-9555a61011d4/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/d5bc3766-de6e-4866-a231-8706e96775f4/",
+    "url": "https://my.idfa.nl/image-transforms/ae4090ac-7dba-4266-9fb5-9555a61011d4/400.jpeg"
+  },
+  "TH-DOC-IDFA-d5dd55bd-b757-463a-a191-0c2254576609": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:29+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/f7d31c79-edb0-48a9-a0c8-4b1f721acc2d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/d5dd55bd-b757-463a-a191-0c2254576609/",
+    "url": "https://my.idfa.nl/image-transforms/f7d31c79-edb0-48a9-a0c8-4b1f721acc2d/400.jpeg"
+  },
+  "TH-DOC-IDFA-d5fc0956-983c-4bc5-8789-07e501583ee5": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:32+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d8a4f135-f54a-4a17-b8d0-5c3c36ea1d94/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/d5fc0956-983c-4bc5-8789-07e501583ee5/",
+    "url": "https://my.idfa.nl/image-transforms/d8a4f135-f54a-4a17-b8d0-5c3c36ea1d94/400.jpeg"
+  },
+  "TH-DOC-IDFA-d6330c59-1f09-43c4-b4a4-196e2d496f53": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:33+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/1028a9b2-7b20-4e58-9d71-8812d124f661/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/d6330c59-1f09-43c4-b4a4-196e2d496f53/",
+    "url": "https://my.idfa.nl/image-transforms/1028a9b2-7b20-4e58-9d71-8812d124f661/400.jpeg"
+  },
   "TH-DOC-IDFA-d68ac092-5376-49e6-85f1-d30ca73905c3": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3389,6 +5745,18 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-d790b4f7-95ee-4204-9d87-e7683e1e1163.webp"
+  },
+  "TH-DOC-IDFA-d8049b8d-e19a-440d-bb6f-f4a178d93769": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:36+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/5ca86dfe-139f-4467-af48-b789b3481949/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/d8049b8d-e19a-440d-bb6f-f4a178d93769/",
+    "url": "https://my.idfa.nl/image-transforms/5ca86dfe-139f-4467-af48-b789b3481949/400.jpeg"
   },
   "TH-DOC-IDFA-d9204148-560a-4ef6-833c-812d428da0a7": {
     "kind": "idfa_archive_image",
@@ -3414,6 +5782,54 @@
     "sourceUrl": "https://www.idfa.nl/en/film/da933590-9332-455c-bb52-277bac1d6d98/",
     "url": "https://my.idfa.nl/image-transforms/23758e0d-8bc6-45d0-a178-cde0f35a3e87/400.jpeg"
   },
+  "TH-DOC-IDFA-dc0fff37-cc19-430b-bff2-2fea4303c235": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:36+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7dab6271-8608-46f0-a6c9-142a9dc334c2/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/dc0fff37-cc19-430b-bff2-2fea4303c235/",
+    "url": "https://my.idfa.nl/image-transforms/7dab6271-8608-46f0-a6c9-142a9dc334c2/400.jpeg"
+  },
+  "TH-DOC-IDFA-dc7ca526-d55d-41c4-bf4e-ce71c7e323a4": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:39+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/518f2bed-7149-4df2-9501-a0ae8ec4e1e8/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/dc7ca526-d55d-41c4-bf4e-ce71c7e323a4/",
+    "url": "https://my.idfa.nl/image-transforms/518f2bed-7149-4df2-9501-a0ae8ec4e1e8/400.jpeg"
+  },
+  "TH-DOC-IDFA-dcd240aa-bb79-4158-a474-c4c487bef9c7": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:40+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/3866020d-66a1-4958-acce-c6122346f75f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/dcd240aa-bb79-4158-a474-c4c487bef9c7/",
+    "url": "https://my.idfa.nl/image-transforms/3866020d-66a1-4958-acce-c6122346f75f/400.jpeg"
+  },
+  "TH-DOC-IDFA-dd448f2c-99b0-473e-aef8-cf47643e0c5d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:43+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/073bf974-1539-4ba3-8ffd-80ac6797ace8/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/dd448f2c-99b0-473e-aef8-cf47643e0c5d/",
+    "url": "https://my.idfa.nl/image-transforms/073bf974-1539-4ba3-8ffd-80ac6797ace8/400.jpeg"
+  },
   "TH-DOC-IDFA-dd8cb4e7-f60d-4409-b7fa-435bac364d35": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3425,6 +5841,30 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/dd8cb4e7-f60d-4409-b7fa-435bac364d35/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/d31952e7-001f-421d-8490-941300fa1222/400.jpeg"
+  },
+  "TH-DOC-IDFA-de3687b7-eaf2-4fa4-9000-2d92b0aa2746": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:43+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6a462df5-a634-4e35-a749-279a5b59b4e2/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/de3687b7-eaf2-4fa4-9000-2d92b0aa2746/",
+    "url": "https://my.idfa.nl/image-transforms/6a462df5-a634-4e35-a749-279a5b59b4e2/400.jpeg"
+  },
+  "TH-DOC-IDFA-de8bf029-e8d5-43ec-84a5-a87ca84804a6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:46+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/47fc82e8-5cc3-4335-a766-a25340611711/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/de8bf029-e8d5-43ec-84a5-a87ca84804a6/",
+    "url": "https://my.idfa.nl/image-transforms/47fc82e8-5cc3-4335-a766-a25340611711/400.jpeg"
   },
   "TH-DOC-IDFA-ded17054-aa77-4654-9045-9dd0be22a96d": {
     "kind": "idfa_archive_image",
@@ -3438,6 +5878,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/ded17054-aa77-4654-9045-9dd0be22a96d/",
     "url": "https://my.idfa.nl/image-transforms/c50d1c4b-c714-44d8-af5c-6873256f116c/400.jpeg"
   },
+  "TH-DOC-IDFA-df15d492-8804-457b-becd-1876117a226a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:19:27+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://idfa-core.prod.oberon.dev/image-transforms/7fadbe75-91e3-489e-8828-847af3444941/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/df15d492-8804-457b-becd-1876117a226a/",
+    "url": "https://my.idfa.nl/image-transforms/7fadbe75-91e3-489e-8828-847af3444941/400.jpeg"
+  },
+  "TH-DOC-IDFA-df16151f-e51a-4882-bd59-5e5cc7eb0aed": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:49+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d95908c3-d3d8-43c6-b377-3732a395d464/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/df16151f-e51a-4882-bd59-5e5cc7eb0aed/",
+    "url": "https://my.idfa.nl/image-transforms/d95908c3-d3d8-43c6-b377-3732a395d464/400.jpeg"
+  },
   "TH-DOC-IDFA-df8470ca-2ff7-448e-ae6e-06d58a4cd2e4": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3449,6 +5913,30 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/df8470ca-2ff7-448e-ae6e-06d58a4cd2e4/",
     "url": "https://my.idfa.nl/image-transforms/a733bffd-6f52-493b-9dc2-5c5b9aa5362a/400.jpeg"
+  },
+  "TH-DOC-IDFA-e0976e06-3fc5-4fe3-949a-9dba664d69b2": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:52+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/58028dd9-b38f-4357-b0af-13a0c87e1136/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/e0976e06-3fc5-4fe3-949a-9dba664d69b2/",
+    "url": "https://my.idfa.nl/image-transforms/58028dd9-b38f-4357-b0af-13a0c87e1136/400.jpeg"
+  },
+  "TH-DOC-IDFA-e0f0537d-d6b3-47c9-b27d-97451a91111b": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:52+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/aabc63d7-5d22-4d33-880f-541fd226f40d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/e0f0537d-d6b3-47c9-b27d-97451a91111b/",
+    "url": "https://my.idfa.nl/image-transforms/aabc63d7-5d22-4d33-880f-541fd226f40d/400.jpeg"
   },
   "TH-DOC-IDFA-e10769bc-9ca8-47d4-9e97-192b47a8f223": {
     "kind": "idfa_archive_image",
@@ -3474,6 +5962,42 @@
     "sourceUrl": "https://www.idfa.nl/en/film/e1112ab0-449f-43d4-8d49-92ea013778de/",
     "url": "https://my.idfa.nl/image-transforms/1bddc83b-4eb4-4753-b450-6561cd5cbd83/400.jpeg"
   },
+  "TH-DOC-IDFA-e204e1ff-1d3a-4c07-a746-477ae74acb4f": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:55+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/0f9ddaad-5784-41ca-ba2a-aa6a66ac3ad9/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/e204e1ff-1d3a-4c07-a746-477ae74acb4f/",
+    "url": "https://my.idfa.nl/image-transforms/0f9ddaad-5784-41ca-ba2a-aa6a66ac3ad9/400.jpeg"
+  },
+  "TH-DOC-IDFA-e2494d80-c52e-445b-9eb8-217efe4f2be0": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:56+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/5610f7b4-2f31-4011-9b63-fa99b241276f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/e2494d80-c52e-445b-9eb8-217efe4f2be0/",
+    "url": "https://my.idfa.nl/image-transforms/5610f7b4-2f31-4011-9b63-fa99b241276f/400.jpeg"
+  },
+  "TH-DOC-IDFA-e26c1b4b-12e0-4d22-aaf0-4078c8e1fccc": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:14:59+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/e26f8685-2b00-4807-9ace-42f91f96ce56/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/e26c1b4b-12e0-4d22-aaf0-4078c8e1fccc/",
+    "url": "https://my.idfa.nl/image-transforms/e26f8685-2b00-4807-9ace-42f91f96ce56/400.jpeg"
+  },
   "TH-DOC-IDFA-e3418fe2-b2da-4f77-a591-8e29c9ef16c8": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3485,6 +6009,30 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/e3418fe2-b2da-4f77-a591-8e29c9ef16c8/",
     "url": "https://my.idfa.nl/image-transforms/c499f25a-6172-4604-a0f4-5f329dd14f2a/400.jpeg"
+  },
+  "TH-DOC-IDFA-e3748b3d-087b-4b0b-a7ab-ac43b0067238": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:01+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/57e9ac16-9a69-48cb-ab24-695e6f380d61/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/e3748b3d-087b-4b0b-a7ab-ac43b0067238/",
+    "url": "https://my.idfa.nl/image-transforms/57e9ac16-9a69-48cb-ab24-695e6f380d61/400.jpeg"
+  },
+  "TH-DOC-IDFA-e5790785-9803-4b5d-be85-684c37fc865a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:02+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6cc4d4ba-018b-4c15-b3de-01120fac05b3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/e5790785-9803-4b5d-be85-684c37fc865a/",
+    "url": "https://my.idfa.nl/image-transforms/6cc4d4ba-018b-4c15-b3de-01120fac05b3/400.jpeg"
   },
   "TH-DOC-IDFA-e59b4d8e-92d0-423f-aa0f-a9cc02881e64": {
     "kind": "idfa_archive_image",
@@ -3498,6 +6046,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/e59b4d8e-92d0-423f-aa0f-a9cc02881e64/",
     "url": "https://my.idfa.nl/image-transforms/634ade9a-b488-4437-a6e0-3a53e2be7aad/400.jpeg"
   },
+  "TH-DOC-IDFA-e5e0d9a4-0e92-4566-9eab-648e0d7eaf19": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:06+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/6088c596-7335-42c6-8abb-eedc3a61f4db/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/e5e0d9a4-0e92-4566-9eab-648e0d7eaf19/",
+    "url": "https://my.idfa.nl/image-transforms/6088c596-7335-42c6-8abb-eedc3a61f4db/400.jpeg"
+  },
+  "TH-DOC-IDFA-e6c8a603-e865-412b-9ab8-0f1b7c7ed31a": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:05+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/a1776077-32a8-4ca5-bca8-53e1b4a83d09/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/e6c8a603-e865-412b-9ab8-0f1b7c7ed31a/",
+    "url": "https://my.idfa.nl/image-transforms/a1776077-32a8-4ca5-bca8-53e1b4a83d09/400.jpeg"
+  },
   "TH-DOC-IDFA-e7482803-8e2d-458f-a738-f4d7180bdae3": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3509,6 +6081,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/e7482803-8e2d-458f-a738-f4d7180bdae3/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/40ba972e-83d0-4dd3-8495-9bc0d86b527a/400.jpeg"
+  },
+  "TH-DOC-IDFA-ea50e9dc-2bd1-4293-aac9-fe0d8e2ed4c9": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:09+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/0f7e0109-7819-4d57-9d80-2de2ea0d29cb/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/ea50e9dc-2bd1-4293-aac9-fe0d8e2ed4c9/",
+    "url": "https://my.idfa.nl/image-transforms/0f7e0109-7819-4d57-9d80-2de2ea0d29cb/400.jpeg"
   },
   "TH-DOC-IDFA-eb885f5e-d7ab-4eb5-8af9-3b1d12fa3e13": {
     "kind": "idfa_archive_image",
@@ -3533,6 +6117,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/ecb255f2-05c5-4f26-a120-f476bd1c298a/",
     "url": "https://my.idfa.nl/image-transforms/c4a85b58-522a-4dc4-b5f4-711fddd32648/400.jpeg"
+  },
+  "TH-DOC-IDFA-eced6370-cedd-439c-90b0-4d08b7cb6998": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:09+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/b145217f-e593-4fdd-bdc9-67f148b7c107/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/eced6370-cedd-439c-90b0-4d08b7cb6998/",
+    "url": "https://my.idfa.nl/image-transforms/b145217f-e593-4fdd-bdc9-67f148b7c107/400.jpeg"
   },
   "TH-DOC-IDFA-ed0e7a79-9de7-4b82-bfdc-8b2c70b0d958": {
     "kind": "idfa_archive_image",
@@ -3594,6 +6190,66 @@
     "sourceUrl": "https://www.idfa.nl/en/film/eeada981-9a94-4bd7-826d-8d8c43351136/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/8973c7d8-0372-4a9b-946b-a8acc046cb3c/400.jpeg"
   },
+  "TH-DOC-IDFA-ef9dbf67-0e97-403e-8dbb-84a94cb250a1": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:12+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/513c840f-efa7-4c9e-a460-a32852eb2be2/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/ef9dbf67-0e97-403e-8dbb-84a94cb250a1/",
+    "url": "https://my.idfa.nl/image-transforms/513c840f-efa7-4c9e-a460-a32852eb2be2/400.jpeg"
+  },
+  "TH-DOC-IDFA-f006ff56-a80d-4d8d-acd7-bb3c9ef815df": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:13+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/80db7188-d5e5-42b4-9c95-4a354fbefff3/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/f006ff56-a80d-4d8d-acd7-bb3c9ef815df/",
+    "url": "https://my.idfa.nl/image-transforms/80db7188-d5e5-42b4-9c95-4a354fbefff3/400.jpeg"
+  },
+  "TH-DOC-IDFA-f03fdd6b-c027-4c57-9a34-b6abad4d79f6": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:16+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/4de911e5-4c60-4e59-a84b-b587de07421b/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/f03fdd6b-c027-4c57-9a34-b6abad4d79f6/",
+    "url": "https://my.idfa.nl/image-transforms/4de911e5-4c60-4e59-a84b-b587de07421b/400.jpeg"
+  },
+  "TH-DOC-IDFA-f08d9d8e-a5ff-40ec-9af2-090734cd0a49": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:17+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/24eb54b3-0bf5-4d0c-9907-f41e78e6e213/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/f08d9d8e-a5ff-40ec-9af2-090734cd0a49/",
+    "url": "https://my.idfa.nl/image-transforms/24eb54b3-0bf5-4d0c-9907-f41e78e6e213/400.jpeg"
+  },
+  "TH-DOC-IDFA-f12d6197-8b2a-44fa-8cdc-ec6944a86c79": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:19+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/8e67c53b-3aa6-438c-a288-708106eb813f/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/f12d6197-8b2a-44fa-8cdc-ec6944a86c79/",
+    "url": "https://my.idfa.nl/image-transforms/8e67c53b-3aa6-438c-a288-708106eb813f/400.jpeg"
+  },
   "TH-DOC-IDFA-f15a0245-8124-4a66-8da5-c7279a3b7209": {
     "kind": "concept_poster",
     "provenance": {
@@ -3609,6 +6265,30 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-f15a0245-8124-4a66-8da5-c7279a3b7209.webp"
+  },
+  "TH-DOC-IDFA-f182687c-762d-481e-9bac-736527ce0b07": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:19:31+00:00",
+      "field": "__NEXT_DATA__.film.publications.favoriteImage",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/575df664-0ec5-40f3-a51a-15345ec6c053/2500.webp",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/f182687c-762d-481e-9bac-736527ce0b07/",
+    "url": "https://my.idfa.nl/image-transforms/575df664-0ec5-40f3-a51a-15345ec6c053/400.webp"
+  },
+  "TH-DOC-IDFA-f300e71b-1e1b-424e-803b-b8a083474e24": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:25+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/cbcbec49-b92e-4525-83ee-599eeaab9447/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/f300e71b-1e1b-424e-803b-b8a083474e24/",
+    "url": "https://my.idfa.nl/image-transforms/cbcbec49-b92e-4525-83ee-599eeaab9447/400.jpeg"
   },
   "TH-DOC-IDFA-f3a098dc-ad2e-416c-827a-7718573cb0a1": {
     "kind": "concept_poster",
@@ -3645,6 +6325,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/f62541a2-bf72-4bee-b8fd-034beafd9d3a/",
     "url": "https://my.idfa.nl/image-transforms/e6f3170c-278d-4956-a408-669cb382d997/400.jpeg"
   },
+  "TH-DOC-IDFA-f6370d27-402e-4205-a12f-875a1a3eb867": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:25+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/06220b8c-b6c5-4088-8211-1d5787e2157a/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/f6370d27-402e-4205-a12f-875a1a3eb867/",
+    "url": "https://my.idfa.nl/image-transforms/06220b8c-b6c5-4088-8211-1d5787e2157a/400.jpeg"
+  },
+  "TH-DOC-IDFA-f70c377b-7b9e-436f-b1e8-a6486d9ff500": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:28+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7ff34601-79b9-4a6d-ae5d-16c1e74a6095/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/f70c377b-7b9e-436f-b1e8-a6486d9ff500/",
+    "url": "https://my.idfa.nl/image-transforms/7ff34601-79b9-4a6d-ae5d-16c1e74a6095/400.jpeg"
+  },
   "TH-DOC-IDFA-f8499ebe-ddd3-4fc7-81f6-80ed9e394277": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3656,6 +6360,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/f8499ebe-ddd3-4fc7-81f6-80ed9e394277/",
     "url": "https://my.idfa.nl/image-transforms/8a339ad1-e2b6-46d3-bf47-422285338995/400.jpeg"
+  },
+  "TH-DOC-IDFA-f88356f7-33a2-4b43-b66d-9abbeabc02a7": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:29+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/96894b88-6c05-4202-b2b1-b79d018ae599/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/f88356f7-33a2-4b43-b66d-9abbeabc02a7/",
+    "url": "https://my.idfa.nl/image-transforms/96894b88-6c05-4202-b2b1-b79d018ae599/400.jpeg"
   },
   "TH-DOC-IDFA-fa8d436c-1de5-4d73-993a-10996481130b": {
     "kind": "idfa_archive_image",
@@ -3669,6 +6385,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/fa8d436c-1de5-4d73-993a-10996481130b/",
     "url": "https://my.idfa.nl/image-transforms/eaae2e04-de5e-4d1f-95e9-f19b233fe127/400.jpeg"
   },
+  "TH-DOC-IDFA-fac89b7a-a965-414f-b039-e16344ed2473": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:32+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/e25699cc-e847-4de2-a94f-e0d7e2144a84/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/fac89b7a-a965-414f-b039-e16344ed2473/",
+    "url": "https://my.idfa.nl/image-transforms/e25699cc-e847-4de2-a94f-e0d7e2144a84/400.jpeg"
+  },
   "TH-DOC-IDFA-fb8a7543-484b-4a39-b7d7-5d45eafb0dc7": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3680,6 +6408,30 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/fb8a7543-484b-4a39-b7d7-5d45eafb0dc7/",
     "url": "https://my.idfa.nl/image-transforms/5e16e3e3-d13a-479c-b0a4-a8acf9582cf5/400.jpeg"
+  },
+  "TH-DOC-IDFA-fba4dc43-08ec-483c-b512-b7d1a7ef0ece": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:32+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/48e35089-0b4d-40ed-8d8b-e9d95f9d2b25/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/fba4dc43-08ec-483c-b512-b7d1a7ef0ece/",
+    "url": "https://my.idfa.nl/image-transforms/48e35089-0b4d-40ed-8d8b-e9d95f9d2b25/400.jpeg"
+  },
+  "TH-DOC-IDFA-fc519794-968d-47a1-bbd9-101f6df000e0": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:35+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/7e3eabd6-ee0c-4164-bbb1-24c05fcd794d/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/fc519794-968d-47a1-bbd9-101f6df000e0/",
+    "url": "https://my.idfa.nl/image-transforms/7e3eabd6-ee0c-4164-bbb1-24c05fcd794d/400.jpeg"
   },
   "TH-DOC-IDFA-fc6cfddb-ecb3-447b-a873-0135cb0081ce": {
     "kind": "idfa_archive_image",
@@ -3693,6 +6445,30 @@
     "sourceUrl": "https://www.idfa.nl/en/film/fc6cfddb-ecb3-447b-a873-0135cb0081ce/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/cd8ccbbe-a5dd-4fab-9928-c6c703379802/400.jpeg"
   },
+  "TH-DOC-IDFA-fd6fcccc-2ff7-4964-8e60-d2edacf36c03": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:36+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/d1934d60-db11-4e3a-9e7b-e50fbc6854b4/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/fd6fcccc-2ff7-4964-8e60-d2edacf36c03/",
+    "url": "https://my.idfa.nl/image-transforms/d1934d60-db11-4e3a-9e7b-e50fbc6854b4/400.jpeg"
+  },
+  "TH-DOC-IDFA-fdaab70a-b1d8-467b-9123-399dbc1d06fb": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:39+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/0cf29e51-535b-44f0-a17c-c13364d1567e/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/fdaab70a-b1d8-467b-9123-399dbc1d06fb/",
+    "url": "https://my.idfa.nl/image-transforms/0cf29e51-535b-44f0-a17c-c13364d1567e/400.jpeg"
+  },
   "TH-DOC-IDFA-fdac34b7-1703-4d9a-b706-a7412abcbc0c": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -3704,6 +6480,18 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/fdac34b7-1703-4d9a-b706-a7412abcbc0c/",
     "url": "https://my.idfa.nl/image-transforms/b9a6cbbe-f38f-4f1d-8c5d-fe712cad0e84/400.jpeg"
+  },
+  "TH-DOC-IDFA-fec835c2-86d8-4bc9-ad05-76508d71d3c7": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:15:39+00:00",
+      "field": "og:image or twitter:image",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/70ee902f-be23-46e0-94c7-f30385c1e5b7/2500.jpeg",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/fec835c2-86d8-4bc9-ad05-76508d71d3c7/",
+    "url": "https://my.idfa.nl/image-transforms/70ee902f-be23-46e0-94c7-f30385c1e5b7/400.jpeg"
   },
   "TH-DOC-IMDB-NEXT-tt0151611": {
     "kind": "imdb_title_image",
@@ -23263,6 +26051,19 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q33533740.webp"
+  },
+  "TH-DOC-WD-NEXT-Q33534253": {
+    "kind": "imdb_title_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T09:28:48+00:00",
+      "exactImdbId": "tt28495691",
+      "field": "d[].i.imageUrl",
+      "note": "Exact title ID image; may be a still rather than a theatrical poster.",
+      "provider": "IMDb suggestion",
+      "wikidataId": "Q33534253"
+    },
+    "sourceUrl": "https://www.imdb.com/title/tt28495691/",
+    "url": "https://m.media-amazon.com/images/M/MV5BYjBlZmY5NjQtMGNlYS00YmQ0LWI3NDQtZTZkZGZmYTY2ZTZkXkEyXkFqcGc@._V1_.jpg"
   },
   "TH-DOC-WD-NEXT-Q33534527": {
     "kind": "imdb_title_image",
