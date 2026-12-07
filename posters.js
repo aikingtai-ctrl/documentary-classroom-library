@@ -70,6 +70,10 @@
       }
       cover.classList.add('jt-has-image');
       kind.textContent = imageLabel(record);
+      var credit = record.provenance || {};
+      if (credit.author && credit.license) {
+        kind.textContent += ' · ' + credit.author + ' · ' + credit.license;
+      }
     });
     image.addEventListener('error', function () {
       image.remove();
@@ -128,6 +132,25 @@
         caption.appendChild(link);
       } else {
         caption.textContent = '图像来源：' + (record.provider || record.provenance && record.provenance.provider || '作品档案');
+      }
+      var credit = record.provenance || {};
+      if (credit.author || credit.license) {
+        caption.appendChild(document.createElement('br'));
+        if (credit.author) caption.appendChild(document.createTextNode('作者：' + credit.author));
+        if (credit.author && credit.license) caption.appendChild(document.createTextNode(' · '));
+        if (credit.license) {
+          var licenseUrl = safeImageUrl(credit.licenseUrl);
+          if (licenseUrl) {
+            var licenseLink = document.createElement('a');
+            licenseLink.href = licenseUrl;
+            licenseLink.target = '_blank';
+            licenseLink.rel = 'noopener noreferrer';
+            licenseLink.textContent = '许可：' + credit.license + ' ↗';
+            caption.appendChild(licenseLink);
+          } else {
+            caption.appendChild(document.createTextNode('许可：' + credit.license));
+          }
+        }
       }
     } else {
       figure.classList.add('jt-detail-fallback');
@@ -189,7 +212,7 @@
     else findInitialList();
   }
   new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
-  fetch(BASE + 'data/poster_catalog.json?v=20261208allr11', { cache: 'no-cache' })
+  fetch(BASE + 'data/poster_catalog.json?v=20261208allr12', { cache: 'no-cache' })
     .then(function (response) { if (!response.ok) throw Error('poster catalog unavailable'); return response.json(); })
     .then(function (data) { catalog = data.posters || data; schedule(); })
     .catch(function () { schedule(); });
