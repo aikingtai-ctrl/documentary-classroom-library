@@ -30,6 +30,7 @@ USER_AGENT = "JintaiDocumentaryPosterCollector/1.0 (catalogue source verificatio
 IDFA_ID = re.compile(r"^TH-DOC-IDFA-([0-9a-fA-F-]{36})$")
 WD_ID = re.compile(r"^TH-DOC-WD-NEXT-(Q[1-9][0-9]*)$")
 IMDB_ID = re.compile(r"tt[0-9]{7,10}")
+IDFA_GENERIC_IMAGE_IDS = {"52eee587-9bd4-4c1f-93c0-bff06e2ba4fd"}
 
 
 class RateLimited(RuntimeError):
@@ -182,6 +183,11 @@ def idfa_favorite_image(page: str, expected_uuid: str) -> tuple[str, str] | None
     return None
 
 
+def idfa_generic_image(url: str) -> bool:
+    path = parse.urlparse(url).path.lower()
+    return any(f"/image-transforms/{image_id}/" in path for image_id in IDFA_GENERIC_IMAGE_IDS)
+
+
 def idfa_image(film: dict, gate: RequestGate) -> tuple[dict | None, str]:
     film_id = str(film.get("id", ""))
     direct = IDFA_ID.fullmatch(film_id)
@@ -230,6 +236,8 @@ def idfa_image(film: dict, gate: RequestGate) -> tuple[dict | None, str]:
             except (error.HTTPError, error.URLError, TimeoutError, OSError):
                 pass
         field = "og:image or twitter:image"
+    if idfa_generic_image(card_image) or idfa_generic_image(original_image):
+        return None, "official IDFA metadata supplies a generic IDFA brand graphic"
     entry = {
         "url": card_image,
         "sourceUrl": source_url,
@@ -289,13 +297,22 @@ def imdb_image(imdb_id: str, gate: RequestGate, *, qid: str | None = None) -> tu
     parsed = parse.urlparse(image or "")
     if parsed.scheme != "https" or parsed.hostname != "m.media-amazon.com":
         return None, "IMDb exact match has no hosted image"
+    card_image = image
+    if re.search(r"\._V1_\.jpg$", parsed.path, re.I):
+        small_image = re.sub(r"\._V1_\.jpg$", "._V1_UX400_.jpg", image, flags=re.I)
+        try:
+            fetch(small_image, gate, method="HEAD")
+            card_image = small_image
+        except (error.HTTPError, error.URLError, TimeoutError, OSError):
+            pass
     return {
-        "url": image,
+        "url": card_image,
         "sourceUrl": f"https://www.imdb.com/title/{imdb_id}/",
         "kind": "imdb_title_image",
         "provenance": {
             "provider": "IMDb suggestion",
             "field": "d[].i.imageUrl",
+            "originalImageUrl": image,
             "exactImdbId": imdb_id,
             "wikidataId": qid,
             "checkedAt": now(),
