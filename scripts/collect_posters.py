@@ -36,6 +36,12 @@ IDFA_GENERIC_IMAGE_IDS = {
     "720af39d-bde7-4250-a3d2-402dd1db04d8",  # The One Minutes sponsor card
     "627c2075-bf0d-4545-8c28-e6a50bd864c3",  # The One Minutes sponsor card
     "2cf89053-009c-47ba-b74a-c75df2d882bf",  # The One Minutes sponsor card
+    "63c2ee10-056a-4590-b47d-305fa3cca092",  # The One Minutes sponsor card
+    "eb4f040b-5b9c-46fa-87fd-1536578c3d72",  # The One Minutes sponsor card
+    "72161328-aa34-432f-b83a-fbe935436736",  # The One Minutes sponsor card
+    "67d660b2-a98f-483c-bdf7-ea0cb2f9ca82",  # The One Minutes sponsor card
+    "1bc8595e-e546-48a7-8b61-1061c8e6a204",  # The One Minutes sponsor card
+    "8c635dfd-3d1c-47cc-b50f-3ed0b78b559e",  # The One Minutes sponsor card
 }
 
 
