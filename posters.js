@@ -189,7 +189,7 @@
     else findInitialList();
   }
   new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
-  fetch(BASE + 'data/poster_catalog.json?v=20261208allr9', { cache: 'no-cache' })
+  fetch(BASE + 'data/poster_catalog.json?v=20261208allr10', { cache: 'no-cache' })
     .then(function (response) { if (!response.ok) throw Error('poster catalog unavailable'); return response.json(); })
     .then(function (data) { catalog = data.posters || data; schedule(); })
     .catch(function () { schedule(); });
