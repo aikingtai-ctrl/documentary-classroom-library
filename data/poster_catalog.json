@@ -2727,6 +2727,22 @@
     "sourceUrl": "https://www.idfa.nl/en/film/0cb13ab8-265a-40d6-8c3f-ccddae7a649e/",
     "url": "https://my.idfa.nl/image-transforms/c64f49a1-798e-49f1-a169-dabf9983f51b/400.jpeg"
   },
+  "TH-DOC-IDFA-0cfd9f4c-bdac-411f-b3dc-42014dc66eec": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "696b463a5899c253fd530af073a31baa06dfffc2b063c5b54bb239ffc7947a80",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/0cfd9f4c-bdac-411f-b3dc-42014dc66eec/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "24da357564aeeca8ad2d743d74cf6d81e8bc36d3a45cac42335dd2a7f8dfe73e",
+      "sourcePngSha256": "82bb9239233a0725859cd4a10b1ae8079e0ba8e5786408132a2ed0a50721183a",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/0cfd9f4c-bdac-411f-b3dc-42014dc66eec/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-0cfd9f4c-bdac-411f-b3dc-42014dc66eec.webp"
+  },
   "TH-DOC-IDFA-0d128c65-9681-4071-9b73-c4926a84bb58": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -2738,6 +2754,22 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/0d128c65-9681-4071-9b73-c4926a84bb58/",
     "url": "https://my.idfa.nl/image-transforms/59a2fc34-8f35-456b-a278-77b0a3b303a5/400.webp"
+  },
+  "TH-DOC-IDFA-0d288ede-1a09-42c6-a796-c2516de23243": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "cb24611b4a294ff3cfd1de11617cb29b0726a817b7475aa3458d73f086b47f21",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/0d288ede-1a09-42c6-a796-c2516de23243/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "11cb9073bc8a212d7f8527eb27288139d9b973e7942fb87830a377d4768f0486",
+      "sourcePngSha256": "caf26f03a89d7d2e34161bb97fd94c73c0c88c09cc1f48dcfcafb6584da60235",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/0d288ede-1a09-42c6-a796-c2516de23243/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-0d288ede-1a09-42c6-a796-c2516de23243.webp"
   },
   "TH-DOC-IDFA-0d629f3f-2cec-4d37-b9f7-658017c696f9": {
     "kind": "idfa_archive_image",
@@ -2858,6 +2890,22 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/0e856b30-2601-4d7d-bf88-be4322224a61/",
     "url": "https://my.idfa.nl/image-transforms/762d0c7a-1292-4f6e-99e7-660b5bc4ae6d/400.jpeg"
+  },
+  "TH-DOC-IDFA-0ea29407-1f60-4745-ad6b-2cc737b2f0da": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "7531104980dd2d78a24cd59daca7669a2e23e5bc3a538eb949d6c25970d9707d",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/0ea29407-1f60-4745-ad6b-2cc737b2f0da/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "977dbef0d70c919487c5a9b7f3b5ff67ce36782695ce0c4ed857305c8ae2e1e3",
+      "sourcePngSha256": "4136b887dfd4db205dfe9d70f6d360ca157fcb85eeea4225c135d6d15bfba8d3",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/0ea29407-1f60-4745-ad6b-2cc737b2f0da/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-0ea29407-1f60-4745-ad6b-2cc737b2f0da.webp"
   },
   "TH-DOC-IDFA-0eb96e0c-32cf-4fdc-9fd1-2e6e874ef0a2": {
     "kind": "idfa_archive_image",
@@ -5928,6 +5976,22 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/4022a812-b26f-4217-91ed-e084cf74e861/",
     "url": "https://my.idfa.nl/image-transforms/e35bb69b-02f0-407c-8c9f-c0a9d9cf2ed7/400.jpeg"
+  },
+  "TH-DOC-IDFA-407daaa8-c348-4d26-82b8-5ba73b742c8d": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "da28daac788201756746345926de7c2bd57ba371666e9e45c574c2a68229fc9d",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/407daaa8-c348-4d26-82b8-5ba73b742c8d/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "236fdc370b3ae813f1c6a4840c64950659be2ea8528d4c7663ce27102eed382a",
+      "sourcePngSha256": "27fd2ac73988f78ac6e1bc19fcc32d44f9e029638a7d78fc9558a384c71e86fa",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/407daaa8-c348-4d26-82b8-5ba73b742c8d/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-407daaa8-c348-4d26-82b8-5ba73b742c8d.webp"
   },
   "TH-DOC-IDFA-40d4aea9-9a71-473c-ae17-66552cd5c81f": {
     "kind": "idfa_archive_image",
@@ -9955,6 +10019,22 @@
     "sourceUrl": "https://www.idfa.nl/en/film/87c6117b-466b-4e46-94d6-55cf5369a0a4/",
     "url": "https://my.idfa.nl/image-transforms/fd396e29-e92a-4a48-829e-0c0741ccedb6/400.jpeg"
   },
+  "TH-DOC-IDFA-8898c4fa-8d5c-4d97-8161-6943996db953": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "adb300614779c744a9528058fe22ab2d5510d871ae0e1b3a345589c5735f7f9b",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/8898c4fa-8d5c-4d97-8161-6943996db953/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "be43d5254d5129a4089209fbee2b7238e13fc3c80fb47872d0398346deddf885",
+      "sourcePngSha256": "7a9da07a08f63478242142d53f4de5303da516bb759cecc06deb037f2c25a6dc",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/8898c4fa-8d5c-4d97-8161-6943996db953/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-8898c4fa-8d5c-4d97-8161-6943996db953.webp"
+  },
   "TH-DOC-IDFA-88c54020-b5b7-452a-a6c3-d6419c09b913": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -10074,6 +10154,22 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/8a4ed807-5bdd-47b8-b3a8-45c9101c93bd/",
     "url": "https://my.idfa.nl/image-transforms/408e32a2-904d-4dfa-b673-dcc41496a918/400.webp"
+  },
+  "TH-DOC-IDFA-8aca4c8e-5c03-4f0e-8632-1ce5ddbf0be8": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "05241564dfeaf5ceef660d7a81cd75074146355f4c1d8bb393f5919f81b2bce4",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/8aca4c8e-5c03-4f0e-8632-1ce5ddbf0be8/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "7ebaf89d46be11c7d32f5d91da6a9a23316ef9163277af4c228dae6ec42a3111",
+      "sourcePngSha256": "34f8f2db93dcfa1fe478a9d4f4608303481aa4023edec542b3c3668e3a1c1212",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/8aca4c8e-5c03-4f0e-8632-1ce5ddbf0be8/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-8aca4c8e-5c03-4f0e-8632-1ce5ddbf0be8.webp"
   },
   "TH-DOC-IDFA-8aecb8f4-ff75-4b4c-8f42-28a01b4a2376": {
     "kind": "idfa_archive_image",
@@ -12552,6 +12648,22 @@
     "sourceUrl": "https://www.idfa.nl/en/film/b857dd88-2afd-4be4-8de6-d03cbb528ab8/",
     "url": "https://my.idfa.nl/image-transforms/7fcb6125-7d7e-4875-a390-74fa6d0e64d8/400.jpeg"
   },
+  "TH-DOC-IDFA-b89f1617-722a-4742-bf25-f72da1c78a76": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "fc40e1da1e19d52068a67b93817061dd0020f38a2aa873696e663e5b9caa3dc8",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/b89f1617-722a-4742-bf25-f72da1c78a76/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "6e81799a91e6329274f4dfdb20316cae9497fc7413572bbe283134401d09f91f",
+      "sourcePngSha256": "344c8b3bf2c6ca555e6dc7b673ca696f23d9f8bad4a95fd93eb11410a846f9db",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/b89f1617-722a-4742-bf25-f72da1c78a76/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-b89f1617-722a-4742-bf25-f72da1c78a76.webp"
+  },
   "TH-DOC-IDFA-b8d802ae-f76e-4ce0-8818-5fe974e63914": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -13668,6 +13780,22 @@
     "sourceUrl": "https://www.idfa.nl/en/film/cf242f9e-0dd6-4cb2-ac77-6cd321c59225/",
     "url": "https://my.idfa.nl/image-transforms/ed1646de-52ea-42d5-93e0-f35229b5b79f/400.jpeg"
   },
+  "TH-DOC-IDFA-cf2e49dc-f673-440b-a0c5-6e7c55b90f22": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "ef51642ff9142dbe65542531efd39b4657ce982e52822a5621c78697c3c76d8f",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/cf2e49dc-f673-440b-a0c5-6e7c55b90f22/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "256882d38ce28fd2e74042635b5a90087efe277def3de2cb622761dbec049313",
+      "sourcePngSha256": "01837157ad09f23cdfb467116d387bfcf40c6b8cbafed3b65b8b641bfade36a2",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/cf2e49dc-f673-440b-a0c5-6e7c55b90f22/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-cf2e49dc-f673-440b-a0c5-6e7c55b90f22.webp"
+  },
   "TH-DOC-IDFA-d04a1e9b-b7be-4c6f-87d5-f6b1ac2bbfa2": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -14590,6 +14718,22 @@
     "sourceUrl": "https://www.idfa.nl/en/film/e00ad467-6f3d-4530-b966-590eb9416600/",
     "url": "https://my.idfa.nl/image-transforms/d113ab50-aa1a-4e7e-b0c2-12c69239925b/400.webp"
   },
+  "TH-DOC-IDFA-e04cb165-9f9b-47ff-ae5a-d9d1bcc6a83d": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "80b0272b1add62a57fd67deaef2c4d9b2ee0fd1a935bcadfd6232e60894aa6a0",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/e04cb165-9f9b-47ff-ae5a-d9d1bcc6a83d/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "ec5d1f9718987d1ab9ba7cd8ff13a16dcf02edc7ad675e2c381bd86736d59f8f",
+      "sourcePngSha256": "ccda4da20997b3ccd9fa8156c263ebbba66ae72284ec1584406a8929f792a3bc",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/e04cb165-9f9b-47ff-ae5a-d9d1bcc6a83d/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-e04cb165-9f9b-47ff-ae5a-d9d1bcc6a83d.webp"
+  },
   "TH-DOC-IDFA-e08b40e0-5ef0-4a9b-a7b3-e7b12d1c0abf": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -14793,6 +14937,22 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/e3418fe2-b2da-4f77-a591-8e29c9ef16c8/",
     "url": "https://my.idfa.nl/image-transforms/c499f25a-6172-4604-a0f4-5f329dd14f2a/400.jpeg"
+  },
+  "TH-DOC-IDFA-e37468b6-923a-4f97-92aa-d6530c4f736d": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "fb01f0a95382faa589b992e04ab033ac5ae3dc597b35bfe8511d03ed4d5ec902",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/e37468b6-923a-4f97-92aa-d6530c4f736d/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "75bbe0544ed14ac4d5724cd464360d2317159f69e02258b84fafa39d0401a7c2",
+      "sourcePngSha256": "cf799d7571725bfc9e65cdd70e4836cdfd3c9d6c597f945ee18da90dfd8fd16d",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/e37468b6-923a-4f97-92aa-d6530c4f736d/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-e37468b6-923a-4f97-92aa-d6530c4f736d.webp"
   },
   "TH-DOC-IDFA-e3748b3d-087b-4b0b-a7ab-ac43b0067238": {
     "kind": "idfa_archive_image",
@@ -15554,6 +15714,22 @@
     "sourceUrl": "https://www.idfa.nl/en/film/f182687c-762d-481e-9bac-736527ce0b07/",
     "url": "https://my.idfa.nl/image-transforms/575df664-0ec5-40f3-a51a-15345ec6c053/400.webp"
   },
+  "TH-DOC-IDFA-f1c4124a-ddf0-4c84-a068-42e3b44890d4": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "ffd11f5e9ee08e3e3c8a214746b7dd0b1725b2c9419ee2fa729786d2b6c66377",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/f1c4124a-ddf0-4c84-a068-42e3b44890d4/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "fa376ff53389826bfd383dcc26812e07e35907757ee1d73d1fe47ac806d38c2f",
+      "sourcePngSha256": "a260ea919895da9ddc99f44eff5bbc711117c16b66c9e53573f7c35fecaed5b1",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/f1c4124a-ddf0-4c84-a068-42e3b44890d4/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-f1c4124a-ddf0-4c84-a068-42e3b44890d4.webp"
+  },
   "TH-DOC-IDFA-f1d8a369-5b6f-4697-b5c3-4610b7989aaa": {
     "kind": "idfa_archive_image",
     "provenance": {
@@ -15601,6 +15777,22 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/f2bcf6a0-b3ba-488f-a9d7-f70c79a16175/",
     "url": "https://my.idfa.nl/image-transforms/d988d619-9160-4126-b3f4-86f7d5090837/400.webp"
+  },
+  "TH-DOC-IDFA-f2bfe540-eb45-4ec4-a2fc-9f2636427343": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "29e7623afb54ded116e845116ffc575f1378894d211dc55b08d69d50f1609b3b",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/f2bfe540-eb45-4ec4-a2fc-9f2636427343/",
+      "generatedAtUtc": "2026-12-07T11:36:53+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "115036d8ab39baf73adf00a183d4fb00c475361c96d547ea5a5c5e9a188a3f0f",
+      "sourcePngSha256": "175b7586b275e06b675f2b8435f5cc2f7276aed9a66e54631b50377823a25b4a",
+      "visualBasis": "Exact IDFA film description; motifs and full source text recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/f2bfe540-eb45-4ec4-a2fc-9f2636427343/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-f2bfe540-eb45-4ec4-a2fc-9f2636427343.webp"
   },
   "TH-DOC-IDFA-f300e71b-1e1b-424e-803b-b8a083474e24": {
     "kind": "idfa_archive_image",
