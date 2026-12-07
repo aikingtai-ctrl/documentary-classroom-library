@@ -3594,6 +3594,22 @@
     "sourceUrl": "https://www.idfa.nl/en/film/eeada981-9a94-4bd7-826d-8d8c43351136/",
     "url": "https://idfa-core.prod.oberon.dev/image-transforms/8973c7d8-0372-4a9b-946b-a8acc046cb3c/400.jpeg"
   },
+  "TH-DOC-IDFA-f15a0245-8124-4a66-8da5-c7279a3b7209": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "4e93505c15d12a694df6f6a99b07e2ea363fb3d7ede12f9f0ffcb039b3c16f36",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/f15a0245-8124-4a66-8da5-c7279a3b7209/klezka-powodzi/",
+      "caution": "New concept image; no claim to reproduce a historical frame.",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "d31a4693b8206a364af4cc5cbd37087b50f2424861d5675f9bf1a92311b07ffd",
+      "sourcePngSha256": "347e8f64b1db8c910abbdf4975bb22b80724fe5dd7a0cd76ead8855d041d5d3f",
+      "visualBasis": "Polish postwar flood, evacuation and relief."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IDFA-f15a0245-8124-4a66-8da5-c7279a3b7209.webp"
+  },
   "TH-DOC-IDFA-f3a098dc-ad2e-416c-827a-7718573cb0a1": {
     "kind": "concept_poster",
     "provenance": {
@@ -14614,6 +14630,21 @@
     "sourceUrl": "https://www.imdb.com/title/tt0461149/",
     "url": "https://m.media-amazon.com/images/M/MV5BNzZjYmJmOWItYmUwNy00NjUwLTg1MGYtMjJlYzJkZmI1ZDJjXkEyXkFqcGc@._V1_.jpg"
   },
+  "TH-DOC-WD-NEXT-Q19827172": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "1fc9664ccf162cad7b47c8fa313de4c948905e335bc1f55769398468ff12990b",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/copenhagen-calling",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "48085f3867f03400132b2515a74cc9bdfec2c5f290c26886ce67abfa992a0027",
+      "sourcePngSha256": "5ac7d6ad448bbaa0b1f0b852b6df8b8afbcbd47d2c49a926a938aa93999f3f25",
+      "visualBasis": "A two-part documentary composition: at left an anonymous US serviceman seen from behind among the damaged 1940s streets of Bremen, at right the same anonymous traveler arriving on leave in a welcoming Copenhagen street. The contrast is the subject; avoid combat, flags, named faces and triumphal gestures."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q19827172.webp"
+  },
   "TH-DOC-WD-NEXT-Q19827177": {
     "kind": "imdb_title_image",
     "provenance": {
@@ -14742,6 +14773,21 @@
     "sourceUrl": "https://www.imdb.com/title/tt0378936/",
     "url": "https://m.media-amazon.com/images/M/MV5BNjZjNGNjYjktMGUzOC00NTQ2LWEzMzItYjc0YTA4N2FjMzVmXkEyXkFqcGc@._V1_.jpg"
   },
+  "TH-DOC-WD-NEXT-Q19827254": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "57a4dcb3e47d0eac3f8d4c58e1177d8afa1513a33dc0bd2349a02d5627d20f99",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/denmark-grows",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "531926d6fb16f13258a923f4d738b41b5a9373ee66d121d92dac7ba958725e64",
+      "sourcePngSha256": "67e8b9a143f1f2fb1c25c2b91eae999fe23e7216e68661bf3b01a5ae4a51f4ed",
+      "visualBasis": "A modest late-1940s Danish public health clinic, a nurse guiding a mother and infant in the foreground while a school doorway and children appear softly in the distance. Convey maternal care and social services without posing real historical people."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q19827254.webp"
+  },
   "TH-DOC-WD-NEXT-Q19827264": {
     "kind": "imdb_title_image",
     "provenance": {
@@ -14807,6 +14853,21 @@
     "sourceUrl": "https://www.imdb.com/title/tt0378470/",
     "url": "https://m.media-amazon.com/images/M/MV5BZjRhODk1ODMtYTQ0NS00MDRiLWE2YTItOTRhODUyYzQ1NjgzXkEyXkFqcGc@._V1_.jpg"
   },
+  "TH-DOC-WD-NEXT-Q19827623": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "9cc8b1812a8434680310a1e67ac495332a5c64665adc4797625530749fb94b39",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/paa-vagt-kongen",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "c2ba63d5d57b69c9bd53e8e8505e1037166c286a4a6d4582c2526fa4c603e0d6",
+      "sourcePngSha256": "859f3d0188808c419042ad4b99299557dae1cbbab9b45ce1974392b365ca585c",
+      "visualBasis": "A distant view of Copenhagen Amalienborg square during the 1940s, two anonymous uniformed Danish guards on watch at a palace entrance, quiet tension and architectural scale. No close-up faces or invented combat."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q19827623.webp"
+  },
   "TH-DOC-WD-NEXT-Q19827635": {
     "kind": "imdb_title_image",
     "provenance": {
@@ -14871,6 +14932,21 @@
     },
     "sourceUrl": "https://www.imdb.com/title/tt0316658/",
     "url": "https://m.media-amazon.com/images/M/MV5BY2JjNjRlOWMtMjFkZi00NDcxLWFhZDUtNzM1YzgwYWQ5ZGE2XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q19827719": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "1931ed01a5253fe65f4222a96dfdfea9f3c5ad110850fda248bfd6dd957a6866",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/stemning-i-april",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "e52223925b3973fcc8d826705853e60681cabb9842de25a475122719a978e24e",
+      "sourcePngSha256": "26e393846c64b4648903bb3aa077a618dbea93a92b53a7208fe5d1d247eeaa42",
+      "visualBasis": "A small 1947 Danish community ensemble tuning instruments around a conductor, with a modest unmarked ballot box subtly visible in the background. The musical metaphor for democratic participation should read clearly without invented politician portraits or campaign slogans."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q19827719.webp"
   },
   "TH-DOC-WD-NEXT-Q19827722": {
     "kind": "imdb_title_image",
@@ -15417,6 +15493,21 @@
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20495715.webp"
   },
+  "TH-DOC-WD-NEXT-Q20495733": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "6e7c76cb59bf4202650048b261e5b601c52e31fe4e13e1dc8cd0982bb134e773",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/kongen-er-dod-kongen-leve",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "1ca13c057a515fef4b1564d79653e361f61b1a26672f95dd38749d98cd788ee9",
+      "sourcePngSha256": "75e2793b25215c7a1a8acb4f05fc5cfdb72171c9dad9c1acb6afb50af9105164",
+      "visualBasis": "A respectful 1947 Danish state funeral impression: distant mourners and guards outside Roskilde Cathedral in soft rain, a restrained ceremonial procession receding from the camera. No identifiable royal likeness and no claim to reconstruct an exact frame."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20495733.webp"
+  },
   "TH-DOC-WD-NEXT-Q20495755": {
     "kind": "concept_poster",
     "provenance": {
@@ -15438,6 +15529,21 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20495798.webp"
+  },
+  "TH-DOC-WD-NEXT-Q20495804": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "c3b434a184b6371241df3c1a4ec5080ac5045e18abab567d9dd3fe35bf548759",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/det-danske-ar-og-jaegeren",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "b7700a108c72c03df13fd6817e84ba0ab97e3b28ddf6f521a1a35238a7b775ad",
+      "sourcePngSha256": "8df0b62a8dcfc6b0fb547aba7a63736190fa7bff4ed11edb81bafc90df12b21a",
+      "visualBasis": "A Danish hunter in 1940s outdoor clothing seen from behind at the edge of a winter forest, watching wild deer across a snowy clearing. The woodland and wildlife are the subject; no shot animal, trap, gore or posed trophy."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20495804.webp"
   },
   "TH-DOC-WD-NEXT-Q20495847": {
     "kind": "imdb_title_image",
@@ -15490,6 +15596,22 @@
     "provider": "Wikimedia Commons 原片画面",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sct._Clemensbro_i_Aarhus_01.jpg",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20496021.webp"
+  },
+  "TH-DOC-WD-NEXT-Q20496042": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "d4b65e7a60d79bcc3ebf783df35f6b9f1f3689748b9714b98302d2b61bfd373f",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/tor-de-tage-ansvaret",
+      "caution": "DFI dates this short uncertainly; site lists 1947.",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "44b3efecf5e2b839a3d548f6633032aad5ba865327176c32bc108eff0ad20e10",
+      "sourcePngSha256": "5ce63b0cae6c966604f6a84b9d8a2493cb3f1027a0cc5e11df08d7517499b200",
+      "visualBasis": "An anonymous adult entering a 1940s Copenhagen tuberculosis screening clinic, with a period chest radiography apparatus and medical staff seen at a respectful distance. Convey preventive public health without visible illness or diagnosis."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20496042.webp"
   },
   "TH-DOC-WD-NEXT-Q20496087": {
     "kind": "imdb_title_image",
@@ -15927,6 +16049,21 @@
     },
     "sourceUrl": "https://www.imdb.com/title/tt1308639/",
     "url": "https://m.media-amazon.com/images/M/MV5BN2U4NzViZjAtN2FjOS00OGU3LWI2NDEtNjA2ZDQxZGFlYTZiXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q20728340": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "bbc6ebe59a8b2995d46ce3866333a520d1e16c8124d57218db12ecc3f78743d9",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/danmark-bag-polarkredsen",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "10f91a0b9cf0e94b2a9d8c41ff1f7e920cb057ba44b5a8339ac3f1a8fdea4fc3",
+      "sourcePngSha256": "990c06d61594f1366dd592466a9f918bc633e53a1fc149f1667bc33e4f55028b",
+      "visualBasis": "A 1947 Greenland polar expedition seen across a broad Arctic ice field: a small vessel near sea ice, survey figures in the distance, and a Catalina flying boat as a small accurate silhouette overhead. Emphasize expedition geography without asserting an exact film frame."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20728340.webp"
   },
   "TH-DOC-WD-NEXT-Q20728345": {
     "kind": "imdb_title_image",
@@ -16535,6 +16672,21 @@
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20755938.webp"
   },
+  "TH-DOC-WD-NEXT-Q20755966": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "bc80edc3a5826c8c51bac3da2bf29903b8fe792639703c31cdb5ad3c8230ef99",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/bornholm-blade-af-jordens-dagbog",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "e9ad41c19c3cdec4804c879cf25e197392d36d73d3d65eba6c11602ba70b4b39",
+      "sourcePngSha256": "673532cb0e0d9deff7616d9fd872513a31edee9f8219739d089914df30e02afb",
+      "visualBasis": "The rocky coast of Bornholm with exposed geological layers in strong foreground, a lone anonymous field geologist examining a hand sample and the Baltic horizon beyond. A sober educational geology film impression."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20755966.webp"
+  },
   "TH-DOC-WD-NEXT-Q20755999": {
     "kind": "imdb_title_image",
     "provenance": {
@@ -16739,6 +16891,21 @@
     "sourceUrl": "https://www.imdb.com/title/tt10292920/",
     "url": "https://m.media-amazon.com/images/M/MV5BZjY1YTQ5NjAtMmFhNi00ZWVkLTk4M2UtMGFiNWY2MzM5NzNiXkEyXkFqcGc@._V1_.jpg"
   },
+  "TH-DOC-WD-NEXT-Q20756534": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "32b501ae21f2f88a6769386f5905426e970dadcd6a40218c17b26b7d96dcadad",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/health-denmark",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "bdcd7d1f3a5e99c9c53735cd123505beb1e19ee50731a8a145cbad642550baff",
+      "sourcePngSha256": "939e7b1c5318121d441e2f697022613ced36235db8b8b33b27347fd201e2728a",
+      "visualBasis": "An orderly late-1940s Danish hospital corridor, a nurse and physician assisting an anonymous family from behind, layered doors and soft daylight communicating the organization of public health care. No named family portrait or modern equipment."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20756534.webp"
+  },
   "TH-DOC-WD-NEXT-Q20756578": {
     "kind": "imdb_title_image",
     "provenance": {
@@ -16764,6 +16931,21 @@
     },
     "sourceUrl": "https://www.imdb.com/title/tt0295339/",
     "url": "https://m.media-amazon.com/images/M/MV5BODdhYWMzMWMtODEyOC00MTBlLWI4Y2EtMjE3YTc3OWU5Y2E1XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q20756650": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "7656354a7f4270dcf0b60b1ec10c0257016e69500a8f8ce4642329b19b60eff8",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/isfiskeri-paa-ringkobing-fjord",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "8e40bdc4ea22474fa47f262b572d1848c928aba8c94f35fe712d486c01f09244",
+      "sourcePngSha256": "8d5508af09b681efa928cd3ac5ad6b1487018b6a9f30b6b615712a91f008adb6",
+      "visualBasis": "Two Danish fishers in heavy 1940s clothing working a hand-cut ice opening on frozen Ringkøbing Fjord, low winter sunlight, reeds and distant flat shoreline. Show traditional tools and the cold landscape, not a modern ice-fishing shelter."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20756650.webp"
   },
   "TH-DOC-WD-NEXT-Q20756682": {
     "kind": "imdb_title_image",
@@ -16998,6 +17180,21 @@
     },
     "sourceUrl": "https://www.imdb.com/title/tt0245529/",
     "url": "https://m.media-amazon.com/images/M/MV5BNWZkYWQyYjItN2M4Mi00Yzg1LWFhNzEtMjFjNzU4MDcwZTk2XkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q20757411": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "6da0aff37281703129d500eddcb0f38bf4418403cb8b35faa762ec689dcd3452",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/vent-ikke-laenge",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "e6d5d45b08c5260cf6668ad9fe48501404956ae622573b23048e45a8c7b38d8c",
+      "sourcePngSha256": "d098589877b94ee054868e5a9ba87ac4b658bb6493ce88caac7a69e25e40d377",
+      "visualBasis": "A quiet 1940s Danish medical consultation: an anonymous patient seated opposite a physician in a simple clinic, an appointment card and window light implying timely cancer examination. No graphic disease imagery or false medical certainty."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q20757411.webp"
   },
   "TH-DOC-WD-NEXT-Q20757438": {
     "kind": "imdb_title_image",
@@ -19863,6 +20060,23 @@
     },
     "sourceUrl": "https://www.imdb.com/title/tt1179024/",
     "url": "https://m.media-amazon.com/images/M/MV5BMTk2MDAyOTktNzhkMy00ODdlLWFiZjktOTE2YzE5OWVhOGFkXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q25605883": {
+    "displayLabel": "原创概念图 · 场景推拟",
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "f36bba059d69f15b34293f1cd79f65c0ca7903a7c1b5d1c23e95665a2f9a07f1",
+      "basisSourceUrl": "https://tojikfilm.tj/en/kimyagarov-boris-alekseev/",
+      "caution": "Film production/release year and film scenes not independently confirmed; geographic visual is conjectural.",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "13f5a8692be3ad0b4f7fb5e4c48de35016384db9add743d328722f75ce2b16d4",
+      "sourcePngSha256": "ef10e8fa3776890850f5fdc9ba87babe25cf583c7508dd0b63559fb8564947b1",
+      "visualBasis": "A restrained geographical concept of Tajikistan: broad mountain ranges, a river valley and a distant small settlement, viewed with 1940s documentary photographic restraint. This is a place impression only because the surviving source confirms the film title and award but gives no verified shot list."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q25605883.webp"
   },
   "TH-DOC-WD-NEXT-Q25616459": {
     "kind": "imdb_title_image",
@@ -22878,6 +23092,22 @@
     "sourceUrl": "https://www.imdb.com/title/tt1930384/",
     "url": "https://m.media-amazon.com/images/M/MV5BNDcyMjRhZjItZGQ1OS00OThmLThlNjgtMWJmYmNlN2UzZTJjXkEyXkFqcGc@._V1_.jpg"
   },
+  "TH-DOC-WD-NEXT-Q33525211": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "bc5cf9533d00595ac5c4ebc01a7f3af8d05d28a9a134242bb332a35819638960",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/18-april",
+      "caution": "DFI classifies as propaganda film; treatment avoids endorsing its viewpoint.",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "a7b920721da626b7a9fbba3e4ca1033e02406cbdfa4c60b19b42d343e2c0c117",
+      "sourcePngSha256": "fafae6a856530512bb83539fd0dfccc7ac46ad600f45363f889a12426355bda9",
+      "visualBasis": "A solemn Dybbøl landscape in Denmark: historic earthwork and one distant nineteenth-century cannon in the foreground, the quiet border-region horizon beyond, suggesting reflection on the 1864 battle from a later documentary viewpoint. No invented battlefield action or nationalistic triumph."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q33525211.webp"
+  },
   "TH-DOC-WD-NEXT-Q33525259": {
     "kind": "concept_poster",
     "provenance": {
@@ -22952,6 +23182,23 @@
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q33527844.webp"
   },
+  "TH-DOC-WD-NEXT-Q33528681": {
+    "displayLabel": "原创概念图 · 片目资料待核",
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "770eac16aa8ccb6b4573c4516440d09a07387d3080045b5174980d21836ef569",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/pjerrot-0",
+      "caution": "Catalog lists Carl Pedersen / 1947 while DFI identifies Pjerrot / 1949 with Carl Pedersen as performer. Artwork is based on DFI identity; catalog year/title need review.",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "f0d670dae83fd1c34af9622e1fa890f78d4e373c6433da1762eb6f4dbcaf26e3",
+      "sourcePngSha256": "11db4c1ebdbac45c8b8291daad95c1a50366d1cf2892e038455c0c1e3eb8bf7e",
+      "visualBasis": "An empty 1940s Tivoli pantomime stage in Copenhagen, a simple white Pierrot costume resting on a chair under theater light, curtains and wooden floor as the clear focal point. No face, no actor likeness, no live performance claim."
+    },
+    "provider": "本项目原创概念图（片目资料待核）",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q33528681.webp"
+  },
   "TH-DOC-WD-NEXT-Q33529013": {
     "kind": "imdb_title_image",
     "provenance": {
@@ -23001,6 +23248,21 @@
     },
     "sourceUrl": "https://www.imdb.com/title/tt0285551/",
     "url": "https://m.media-amazon.com/images/M/MV5BNjc3NzNmZWQtYWE1NS00YmNjLWE1NDctMTVkYmY3NDFiMmNmXkEyXkFqcGc@._V1_.jpg"
+  },
+  "TH-DOC-WD-NEXT-Q33533740": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "ca8555b842708ad4bcb85952f218ef6762ee3e6b775421c1251d654275593e4b",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/folketingsvalget-1947",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "5144a9d336f9c89fae064e3f16d9f8d4442981a25786f87d77f0971b56227308",
+      "sourcePngSha256": "ecfbf1163d76acab8f6899b5f1e1684d6640a275fbf05838fb926a8b0242a667",
+      "visualBasis": "A 1947 Danish cinema projection booth left temporarily unattended, an old film projector paused while the anonymous projectionist walks toward a nearby polling place marked only by a plain ballot box. Gentle civic humor, no campaign text or party insignia."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q33533740.webp"
   },
   "TH-DOC-WD-NEXT-Q33534527": {
     "kind": "imdb_title_image",
@@ -23078,6 +23340,23 @@
     "sourceUrl": "https://www.imdb.com/title/tt0257784/",
     "url": "https://m.media-amazon.com/images/M/MV5BNmVkOTIxYTMtYmM4Yi00YmE3LWE2N2UtZmFiODc3NDcwMzIyXkEyXkFqcGc@._V1_.jpg"
   },
+  "TH-DOC-WD-NEXT-Q33541456": {
+    "displayLabel": "原创概念图 · 分类待核",
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "dd4687105b6321637eca9c57f852993a6c888e543072e36bd83e4d15c326f1cd",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/information-ii",
+      "caution": "DFI describes an advertisement for the Information newspaper; documentary catalog classification needs review.",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "faebcbc9fc33c0e37889d152ffc9c91d1a63a87c0160995a0bfbab9393bfa415",
+      "sourcePngSha256": "ec6ffa811ad9c29d956afdb02dc4002550f5eb2cc20417f80bd31f662bfaa5e4",
+      "visualBasis": "A 1940s Danish newspaper printing press rolling out fresh broadsheets, a vendor arranging the folded papers at a street kiosk for holiday readers. The sheets carry abstract unreadable marks rather than invented headlines; documentary-advertising short atmosphere."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q33541456.webp"
+  },
   "TH-DOC-WD-NEXT-Q33542354": {
     "kind": "concept_poster",
     "provenance": {
@@ -23151,6 +23430,21 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q33546506.webp"
+  },
+  "TH-DOC-WD-NEXT-Q33546530": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "b87499751f32720a431ba060b9faa9b250defa3c2addd8be7f8f04ef5ca9332e",
+      "basisSourceUrl": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/kod",
+      "generatedAtUtc": "2026-12-07T08:00:49.133165+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph, or actual film frame.",
+      "promptSha256": "b4de292ba6ce8864fc5f148b313aa02db6a44b01327f0bd890662f46a5e7e9ea",
+      "sourcePngSha256": "c4fd271d9ae73ad965b51861acb9ded35c9907dc86d560b81c244288250806b2",
+      "visualBasis": "A small group of Danish cattle of visibly different breeds grazing in a late-1940s pasture, with a farm gate and distant agricultural buildings. Documentary agricultural education, emphasizing the animals rather than slaughter or industrial claims."
+    },
+    "provider": "本项目原创概念海报",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-WD-NEXT-Q33546530.webp"
   },
   "TH-DOC-WD-NEXT-Q33552334": {
     "kind": "concept_poster",
