@@ -51753,6 +51753,18 @@
     "sourceUrl": "https://www.idfa.nl/en/film/deaac25b-0fd0-47b7-b61a-00649de07d7a/",
     "url": "https://my.idfa.nl/image-transforms/c709c5e5-7991-4bcc-8679-fa62d46e2e19/400.webp"
   },
+  "TH-DOC-IDFA-deba86ad-4666-4f03-8ba9-c322f4fd388d": {
+    "kind": "idfa_archive_image",
+    "provenance": {
+      "checkedAt": "2026-12-07T19:04:25+00:00",
+      "field": "__NEXT_DATA__.film.publications.favoriteImage",
+      "note": "Official archive image; not independently verified as an original poster.",
+      "originalImageUrl": "https://my.idfa.nl/image-transforms/cee5a27f-91f1-46a3-8573-65101f8b2339/2500.webp",
+      "provider": "IDFA"
+    },
+    "sourceUrl": "https://www.idfa.nl/en/film/deba86ad-4666-4f03-8ba9-c322f4fd388d/",
+    "url": "https://my.idfa.nl/image-transforms/cee5a27f-91f1-46a3-8573-65101f8b2339/400.webp"
+  },
   "TH-DOC-IDFA-ded17054-aa77-4654-9045-9dd0be22a96d": {
     "kind": "idfa_archive_image",
     "provenance": {
