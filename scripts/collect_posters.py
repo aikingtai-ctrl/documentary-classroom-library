@@ -42,6 +42,15 @@ IDFA_GENERIC_IMAGE_IDS = {
     "67d660b2-a98f-483c-bdf7-ea0cb2f9ca82",  # The One Minutes sponsor card
     "1bc8595e-e546-48a7-8b61-1061c8e6a204",  # The One Minutes sponsor card
     "8c635dfd-3d1c-47cc-b50f-3ed0b78b559e",  # The One Minutes sponsor card
+    "a94d3f6b-9e1e-41b3-9415-bb89cb59ed44",  # 26.000 gezichten junior shared classroom frame
+    "1617c20f-7ef1-4974-97bc-4281f3eb2747",  # 26.000 gezichten junior shared classroom frame
+    "5cf1ca61-b7e2-4797-8849-871de5d52d6f",  # 26.000 gezichten junior shared classroom frame
+    "d4b718d6-ae5d-4d5e-99d1-7b11471d6507",  # 26.000 gezichten junior shared classroom frame
+    "56abf1f7-ae98-47d3-b19b-bfda2bce753d",  # 26.000 gezichten junior shared classroom frame
+    "63addd09-df11-419e-b977-6033b9e9225d",  # 26.000 gezichten junior shared classroom frame
+    "b6cffe0f-6e68-4ab9-8b5c-c81d56db7efe",  # 26.000 gezichten junior shared classroom frame
+    "eb79a697-252e-4b79-a80b-d0d1a0297d30",  # unrelated-film duplicate frame
+    "dc099548-9fe8-4490-a260-4865fd2745f0",  # unrelated-film duplicate frame
 }
 
 
