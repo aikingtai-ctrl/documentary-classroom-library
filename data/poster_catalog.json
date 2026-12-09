@@ -1,4 +1,22 @@
 {
+  "NFB-WORK-1000094": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "b9854cb2156c7b8f620ed1f104b0f166aa435e4f68b2dd2e91c65006e729cbd3",
+      "basisSourceUrl": "https://www.nfb.ca/distribution/film/profil_amina",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "c25dfd5f066e6ff9c95290038407fffc27c8db9d49cf3bb873d991b75e206ef7",
+      "sourcePngSha256": "cb8cfc013cab9cd39edcc190cee8038da3fed9cce962d794c7be039216797676",
+      "sourceTextSha256": "67f99216bb9e4341060c46b02958b2cd8ebae619dfd692d960b697588b35255a",
+      "sourcePageSha256": "163266060dc27fe7eb5fe36d9097ebf8d511f7a2fbea539ad77b98e965f0c816",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.nfb.ca/distribution/film/profil_amina",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/NFB-WORK-1000094.webp"
+  },
   "TH-DOC-CL01": {
     "kind": "concept_poster",
     "provenance": {
@@ -9,6 +27,42 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-CL01.webp"
+  },
+  "TH-DOC-CL02": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "3399def0ec281ae8c72f133878b87e08e3aa23c05a95ffcd52690da3f0ec495a",
+      "basisSourceUrl": "https://mail.drewassociates.net/",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "ed9886f647e8dcf63103589d3da532fcd799b45c3d67b9a8edcfc0dd16308be0",
+      "sourcePngSha256": "473152da14d72a092b752ae3d11a5b1c8623976c26b4c959f5abe8919b431b5e",
+      "sourceTextSha256": "c4f2ff091432c209c9b82acf464e883b55d0c2e7eeb0c89c525ed42892ed27ba",
+      "sourcePageSha256": "4f8839616817d547a97ccdb3ae6ab22bad8d40c4ca75865f9ec3be286f542852",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://mail.drewassociates.net/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-CL02.webp"
+  },
+  "TH-DOC-CL03": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "57eef0eab3ebab1595cd59d592bde359d2de41f922c9f268603a974495f3ebbd",
+      "basisSourceUrl": "https://player.bfi.org.uk/rentals/film/watch-chronicle-of-a-summer-1961-online",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "d4f90485f9075234d0480dd692ede4bd26778feb0846beaac7f1368d351716ad",
+      "sourcePngSha256": "a5ebacbc2720af96f55810547eaa659c7a2056e04028217c4506843d519c069d",
+      "sourceTextSha256": "ef8abd5eb0617fa5ea72cd7843ba3da7cac524797dfdf2dad54fb3e6031a6f6a",
+      "sourcePageSha256": "c567412480dc1acc9503a27ce3701cfcb85beca971a01805729145226f15fc53",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://player.bfi.org.uk/rentals/film/watch-chronicle-of-a-summer-1961-online",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-CL03.webp"
   },
   "TH-DOC-EXT0001": {
     "kind": "concept_poster",
@@ -2720,6 +2774,96 @@
     },
     "sourceUrl": "https://www.idfa.nl/en/film/06982229-8bb5-48a3-a6e1-c94ee753490a/",
     "url": "https://my.idfa.nl/image-transforms/bea27935-b5fe-4848-a7f5-71df364757aa/400.jpeg"
+  },
+  "TH-DOC-HD03": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "0621dd31213ad3d2335f6f7d94bebe1491fe2faf1d893da8ff9dc2fb134d4bd9",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/0facc81e-c1dd-4f8a-a22f-74f75908a463/stray/",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "864acf090e03e14d0a6a672396749898d7b515eab5083631e0a670313b669924",
+      "sourcePngSha256": "bcdfcd075d066729ff208d985414c560ec98004a84aec5e342cbfa1543287f58",
+      "sourceTextSha256": "ebe0da7b612cc5fc7cbd08238f4981b9b3ae4518b5924d5d10d0307d37f735cf",
+      "sourcePageSha256": "ae79b17a52704d03bc4864bde9d91b7cf570b49fb749104e3cee8286257b8929",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/0facc81e-c1dd-4f8a-a22f-74f75908a463/stray/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-HD03.webp"
+  },
+  "TH-DOC-ID01": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "584ab9284d685c5e389067f81361cfdeb9b4c20602843b7889478033f0bb5be6",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/b6e3a6b3-0308-47ab-a1d5-cac2cf8e1b4b/last-train-home/",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "eac74a83876f8d96d54e3caba63dc34bd7c06ef75ecd6531b08b406b678af697",
+      "sourcePngSha256": "d9d1895673c7a54faedb8302764fd83a0e4170432eb31b9a58406eb20f8786fa",
+      "sourceTextSha256": "c47063d0883832365b69df2fa80081371859d27851bcfd3fd0e2af5e9bb89a96",
+      "sourcePageSha256": "9e5e83b5d6f91bbdc56a5ea6f1d0759c2d099d7d9581d4a63ad0d788bd75c7d6",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/b6e3a6b3-0308-47ab-a1d5-cac2cf8e1b4b/last-train-home/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-ID01.webp"
+  },
+  "TH-DOC-ID02": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "5dc9e2818d0002c5c43ef868f52be5941f2c3a4428bb7117a018f6ea5a82e609",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/660a95cd-dc82-45e8-8fa5-00538c9e5242/planet-of-snail/",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "d34bdae476faa1cea0f20cacdc1bcfa897bcdbe7304588e794184c5cbdf24c7c",
+      "sourcePngSha256": "f8bb5c2e88c29bd8256eb41977e27f8c186e0506bb55282fa998fb25f3ca8806",
+      "sourceTextSha256": "fd8bbe823633be4f3de25dca90399bfbb9eef80796a824a3003e964810f16cf8",
+      "sourcePageSha256": "013c80fbc355bd79bb946afaa0942b98a531ed465504d2123bc45603dbf111e2",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/660a95cd-dc82-45e8-8fa5-00538c9e5242/planet-of-snail/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-ID02.webp"
+  },
+  "TH-DOC-ID11": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "dd8d414f804810fad7081a44e286de3fd21066363e47d4b99acd31a2fc8d18af",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/959c4251-cdcd-4ca0-b585-bb0502786f03/apolonia-apolonia/",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "e17ec0bf36049c9051f43041902f4284fbafa270a7c72f6ec06f271fb3a8841e",
+      "sourcePngSha256": "c26103572cfdf6feecc337ceb370617a10d3fc4710bdbf6eb3cafa8f139af93a",
+      "sourceTextSha256": "72b05659f517d4cc496aa5b3c29242e764b0054ab97eb108ff0ec91aabb14ae2",
+      "sourcePageSha256": "87c2f3b7152af65c21b0b640b8c4aff28dc86e4bf851ba6d725778074be95596",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/959c4251-cdcd-4ca0-b585-bb0502786f03/apolonia-apolonia/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-ID11.webp"
+  },
+  "TH-DOC-ID14": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "550de23c313637901422d6fa53d49247e2e097a0eba0c767858f44cfe370c72c",
+      "basisSourceUrl": "https://www.idfa.nl/en/film/bdbcdb2f-f218-42f6-95d7-a6d69398be58/trains/",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "adc08564eb0ad16cbcd10ef4478d7b55282891ee18e3a9c445e6b688c963a0a3",
+      "sourcePngSha256": "7147c905283d43140c65736dab8ebf3dfd6c9e1aee40c84fd40aab570c61890a",
+      "sourceTextSha256": "cb114d0128b0931d43de8ed482ce1354a45f13493dd542dea206385a7ebdc28e",
+      "sourcePageSha256": "d53f94098b579961902cea611467d74d383375a5bc40cd24eadeadd46b49480f",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://www.idfa.nl/en/film/bdbcdb2f-f218-42f6-95d7-a6d69398be58/trains/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-ID14.webp"
   },
   "TH-DOC-IDFA-0008fc82-5835-4cc4-9a66-a5da870d4e2f": {
     "kind": "idfa_archive_image",
@@ -61354,6 +61498,42 @@
     },
     "provider": "本项目原创概念海报",
     "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-IMDB-tt0026337.webp"
+  },
+  "TH-DOC-OS06": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "c91515f1ea9eccc3b49f7e3f82b1e549aef2bd61db31226c0b5ff2c8704bbd3f",
+      "basisSourceUrl": "https://media.netflix.com/en/only-on-netflix/81090071",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "7e5b7bfc5590f9b79c2cf6743c35e7eada06af278ea0c7cb7e14654ac2fe85bb",
+      "sourcePngSha256": "b325c3c5bc67508066880e75f980a066569126b5b667cc08914c32708e3ab1b8",
+      "sourceTextSha256": "1e5d6a884e066bbb9ea428795c94c6026b9bdca5517974cc6f39ee4622d82ff2",
+      "sourcePageSha256": "42eeddeb2cff6c0c85c9cab3a4e206d1500bd59deaf008b187c5f90170479c56",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81090071",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-OS06.webp"
+  },
+  "TH-DOC-OS07": {
+    "kind": "concept_poster",
+    "provenance": {
+      "assetSha256": "719c59c463698da356d39e68168950113262c3713d1834310015270c096c9f89",
+      "basisSourceUrl": "https://seachangeproject.com/my-octopus-teacher/",
+      "generatedAtUtc": "2026-12-09T04:00:09+00:00",
+      "model": "MiniMax-H3-Image 33.1B (Machine A)",
+      "note": "AI concept artwork; not an official film poster, archival photograph or actual film frame.",
+      "promptSha256": "b401c45f27adb1789dfd88392e6ca7c93f7d66b2c14f0fcf598b85eb6356caa1",
+      "sourcePngSha256": "1064084a7cddeab01b16b387a40713b8a2ec871ff6a56abe9d961f1d238f2c2d",
+      "sourceTextSha256": "f2c87fc0b1dda3a73e152762032a814384dbec975324f9f557fb04f7ca76f970",
+      "sourcePageSha256": "549a682d0476f37d237f722466092798f1500e2e2e0310f08ad46d431e00fb83",
+      "visualBasis": "Exact official film descriptions; page hashes and synopsis paraphrases are recorded in the gallery manifest."
+    },
+    "provider": "本项目原创概念海报",
+    "sourceUrl": "https://seachangeproject.com/my-octopus-teacher/",
+    "url": "https://aikingtai-ctrl.github.io/documentary-classroom-library/posters/TH-DOC-OS07.webp"
   },
   "TH-DOC-WD-NEXT-Q10261453": {
     "kind": "imdb_title_image",
